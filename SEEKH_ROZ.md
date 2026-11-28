@@ -48,3 +48,16 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Mushkil:** In Valmiki’s Ramayan, Mandodari falls on his chest, right on the battlefield. And she doesn’t blame Shri Ram. She tells Ravan: you invited this dea
 - **Mod:** Then Vibhishan refused his brother the last rites. Shri Ram said: enmity ends with death. So Vibhishan lit the pyre, and Lakshman crowned him King of L
 - **Appeal:** So tell me: did Mandodari lose everything, or did she win? Because...
+
+## 2026-11-29
+- Chala: 1,132,850 views, 1,640 subs, score 690.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 seconds mein sawaal puchha gaya hai "What happen
+- Chala: 4,209,896 views, 8,180 subs, score 514.7: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | pehli line: "Pehle 3 
+- Pehla shabd ya line hamesha ek seedha sawaal ("Kya aap jaante hain?", "Pehle 3 seconds mein sawaal") ya un-dekha rahasya (Jaise: "Makardhwaj ki rahasyamayi janm katha") se shuru ho, jiska udaharan "Hanuman ji ka putra ka
+- Shuruat mein chote shabdon ka prayog ho jo kul 8 se 12 shabdon tak seemit hon, jiska udaharan "Lakshman 14 saal ek raat bhi nahi soye" hai.
+- Title ya pehle vakya mein 'kaun', 'kya', 'kyun' aur 'kahan' jaise prashnavachak shabdon ka baar-baar istamal ho, jiska udaharan "Urmila 14 saal kyon soyi?" hai.
+- Shuruat mein dhyan khinchne wale aur sankhyatmak (numerical) ankdon wale shabdon ka prayog ho, jiska udaharan "Pehle 3 seconds" ya "14 saal" hai.
+- Pehli line mein dharmik aur aitihasik paatron ke naam (Jaise: Hanuman, Sita, Lakshman, Mandodari) sidhe aur bina kisi jhoothe masala ke rakhe jayen, jiska udaharan "What Happened to Mandodari After Ravan Died?" hai.
+- Shuruaat: Ravan is dead. Lanka has a new king.
+- Mushkil: So what happened to his queen, Mandodari?
+- Mod: Nahi hai
+- Appeal: So tell me: did Mandodari lose everything, or did she win?
