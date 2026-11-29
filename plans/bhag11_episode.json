@@ -1,0 +1,281 @@
+{
+ "NAME": "Ramayan_Bhag11_Pushp_Vatika_mein_Ram_Sita",
+ "COVER_NAME": "Ramayan_Bhag11_Cover",
+ "TAG": "रामायण कथा",
+ "BHAG": 11,
+ "VERSION": 2,
+ "QUESTION": "राम और सीता पहली बार कहाँ मिले?",
+ "LINES": {
+  "n1": [
+   "राम और सीता की पहली मुलाकात कहाँ हुई थी?",
+   "+0%",
+   "+0Hz"
+  ],
+  "ram1": [
+   "हे भ्राता, यह महल का सुंदर बगीचा कितना मनमोहक है।",
+   "+2%",
+   "+10Hz"
+  ],
+  "n3": [
+   "उसी समय सीता वहाँ आईं।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n4": [
+   "जैसे ही राम और सीता की नज़रें मिलीं, दोनों एक-दूसरे को देखते रह गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "sita1": [
+   "यह कौन तेजस्वी राजकुमार हैं?",
+   "+0%",
+   "+8Hz"
+  ],
+  "n5": [
+   "पहले ही पल में दोनों के मन में अटूट प्रेम जाग उठा।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "क्या राम शिव का धनुष तोड़ पाएंगे? अगले भाग में! कमेंट में लिखिए: जय श्री राम। सब्सक्राइब कीजिए।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "ram1": "ram",
+  "sita1": "sita"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "मुलाकात"
+  ],
+  "ram1": [
+   "बगीचा"
+  ],
+  "n3": [
+   "सीता"
+  ],
+  "n4": [
+   "नज़रें"
+  ],
+  "sita1": [
+   "राजकुमार"
+  ],
+  "n5": [
+   "प्रेम"
+  ],
+  "n6": [
+   "धनुष"
+  ]
+ },
+ "NEW_CHARS": {
+  "sita": {
+   "name": "सीता",
+   "kind": "f",
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "saree": "#e2583e",
+   "blouse": "#f2c230",
+   "border": "#f2c230",
+   "jewel": true,
+   "tilak": true
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "palace",
+   "mood": "wonder",
+   "chip": "पहली मुलाकात",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 380,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 980,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "पुष्प वाटिका में राम और सीता एक-दूसरे के सामने मुस्कुराते हुए"
+  },
+  {
+   "line": "ram1",
+   "bg": "palace",
+   "mood": "joy",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 420,
+     "pose": "talk",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "lakshman",
+     "x": 940,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "राम लक्ष्मण की ओर देखकर वाटिका की सुंदरता की बात करते हुए"
+  },
+  {
+   "line": "n3",
+   "bg": "palace",
+   "mood": "joy",
+   "cam": "two",
+   "chip": "सीता का आगमन",
+   "cast": [
+    {
+     "who": "sita",
+     "x": 500,
+     "pose": "walk",
+     "face": "smile",
+     "look": "left",
+     "to_x": 350
+    },
+    {
+     "who": "ram",
+     "x": 920,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "सीता पुष्प वाटिका में प्रवेश करती हुई"
+  },
+  {
+   "line": "n4",
+   "bg": "palace",
+   "mood": "wonder",
+   "cam": "wide",
+   "chip": "नज़रें मिलीं",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 400,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 960,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "राम और सीता की नज़रें मिलती हैं, दोनों एक-दूसरे को देखते रह जाते हैं"
+  },
+  {
+   "line": "sita1",
+   "bg": "palace",
+   "mood": "joy",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "sita",
+     "x": 450,
+     "pose": "talk",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "ram",
+     "x": 950,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "सीता राम को देखकर मन ही मन आकर्षित होती हुई"
+  },
+  {
+   "line": "n5",
+   "bg": "palace",
+   "mood": "joy",
+   "cam": "two",
+   "chip": "अटूट प्रेम",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 420,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 940,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "राम और सीता एक-दूसरे को आदर और प्रेम से प्रणाम करते हुए"
+  },
+  {
+   "line": "n6",
+   "bg": "palace",
+   "mood": "wonder",
+   "cam": "wide",
+   "chip": "अगला भाग",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 350,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 680,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    },
+    {
+     "who": "lakshman",
+     "x": 1010,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "वाटिका में राम, सीता और लक्ष्मण; अगले भाग का प्रश्न"
+  }
+ ],
+ "COVER": {
+  "bg": "palace",
+  "tag": "पुष्प वाटिका में मिलन!",
+  "cast": [
+   {
+    "who": "ram",
+    "x": 380,
+    "pose": "stand",
+    "face": "smile",
+    "look": "right"
+   },
+   {
+    "who": "sita",
+    "x": 980,
+    "pose": "stand",
+    "face": "smile",
+    "look": "left"
+   }
+  ]
+ }
+}
