@@ -61,3 +61,16 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Mushkil: So what happened to his queen, Mandodari?
 - Mod: Nahi hai
 - Appeal: So tell me: did Mandodari lose everything, or did she win?
+
+## 2026-11-30
+- Chala: 1,153,066 views, 1,680 subs, score 686.3: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 second mein narrator poochhta hai ki Ravan ki ma
+- Chala: 196,600 views, 327 subs, score 601.2: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | desc: सीता हरण, सीता हरण प्रसं
+- Shuruaat hamesha ek seedhe aur chaukane wale sawaal se karo jo darshak ke mann mein turant jigyasa paida karde, jaise: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?"
+- Title ya pehli line mein sankhya ya ankda (jaise 14 saal, 3 second) aur ankahe raaz ya ankahee kahani ka zikr zaroor rakho, jaise: "Ravan ne Kailash uthaya, par ek kundal kyon nahi utha paya?"
+- Shabd seema choti rakho—shuruaat ki line ya title lagbhag 8 se 15 shabdon ke beech ki honi chahiye taaki mobile screen par ek baar mein saaf dikhe.
+- Baar-baar aane wale mukhya shabd (keywords) jaise Ramayan, Sita, Hanuman, Lakshman, aur Ravan ka upayog seedhe aur saral roop mein karo taaki log turant connect kar sakein.
+- Kahani ya katha ki shuruaat mein kisi anjaane ya kam sunye gaye prasang (jaise Maya Sita ya Makardhwaj) ka aabhas do, jaise: "Ravana Took the WRONG Sita?! The Untold Story of Maya Sita".
+- **Shuruaat:** Ravan is dead, Lanka has a new king.
+- **Mushkil:** What happened to his queen, Mandodari?
+- **Mod:** And Mandodari? After that, Valmiki never tells us what became of her.
+- **Appeal:** nahi hai
