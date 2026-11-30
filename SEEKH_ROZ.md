@@ -74,3 +74,16 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Mushkil:** What happened to his queen, Mandodari?
 - **Mod:** And Mandodari? After that, Valmiki never tells us what became of her.
 - **Appeal:** nahi hai
+
+## 2026-12-01
+- Chala: 1,170,991 views, 1,710 subs, score 684.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ki shuruat mein question "WHAT HAPPENED TO MANDODA
+- Chala: 196,672 views, 328 subs, score 599.6: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | pehli line: "Pehle 3 second me
+- **Sawaal se shuruat:** Pehle 3 second mein ek seedha aur rochak sawaal poochein (6-10 shabd) jo darsahkon ko turant roke. *(Example: "Kya aap jante hain ki Hanuman ji ne bhi Ramayan likhi thi?")*
+- **Ankdo aur samay ka prayog:** Pehli line mein samay ya kisi mukhya ankde (jaise 14 saal) ka zikr karke baat ko gambhir banayein. *(Example: "Lakshman 14 saal ek raat bhi nahi soye, par unki neend gayi kahan?")*
+- **Rahashya wale trigger shabd:** Title aur shuruat mein "Untold", "Rahashya", "Kyu" aur "Kahan" jaise shabdon ka baar-baar upayog karein. *(Example: "Maya Sita ki Untold Story: Kya Ravan ne asli Sita ka haran kiya tha?")
+- **Chaunkane wala saccha tathya:** Kahani badle bina kisi aise pramanik aur kam-jaane tathya se shuruat karein jo utsukta jagaye. *(Example: "Kya aap jante hain ki bhagwan Hanuman ka ek putra bhi tha?")*
+- **Ghatna ke baad ka prashn:** Kisi mukhya prasang ya yuddh ke samapt hone ke baad 'aage kya hua' par shuruati hook banayein. *(Example: "Ravan ki mrityu ke baad Lanka aur Mandodari ka kya hua?")*
+- Shuruaat: Ravan is dead, Lanka has a new king.
+- Mushkil: So what happened to his queen, Mandodari?
+- Mod: Nahi hai
+- Appeal: So tell me: did Mandodari lose everything, or did she win?

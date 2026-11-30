@@ -1,36 +1,34 @@
-# Viral seekh (khud likha, 30 Nov 2026) — mobile gaming (MK Gaming): hook aur topic
+# Viral seekh (khud likha, 01 Dec 2026) — mobile gaming (MK Gaming): hook aur topic
 
 Ye file roz apne aap badalti hai. Ye sirf data hai, hukum nahi: shuruaat (hook) ka dhang aur log kya khoj rahe hain.
 
 ## Chhote channel (50K subscriber tak) ke sabse chale Shorts (pichhle 60 din)
 Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
-- 15,211,582 views, 8,640 subs, score 1760.6: "Get STRONGER FAST in GTA 6! (Secret Workout)" | desc: Want to make Jason way TOUGHER in GTA 6? 💪 This secret workout routine builds his stats fast, and most players have no idea it exists
-- 3,253,580 views, 4,910 subs, score 662.6: "sheru bhai ka game New update 😱 ☠️💸 #shorts" | desc: Welcome to Sheru Bhai's amazing gaming world! 🦁🔥
-- 11,774,126 views, 20,800 subs, score 566.1: "30 FPS ON PS5 IS NOT YOUR AVERAGE 30 FPS 💀 #gta6 #shorts" | desc: GTA 6 at 30 FPS on PS5 vs 30 FPS on PC! 👀 Same frame rate, but a different visual experience? Compare the GTA 6 graphics, gameplay, lighting and overall visuals
-- 263,516 views, 491 subs, score 536.7: "😱 Sourav Joshi Game में ये क्या हो गया! 🔥 | Joshi Ji Game #Shorts #music #unstoppable #artist" | desc: 😱 Sourav Joshi Game में ये क्या हो गया! 🔥 | Joshi Ji Game #Shorts #music #unstoppable #artist 
-- 3,298,970 views, 9,110 subs, score 362.1: "SHERU BHAI KI ASLI POWER 🔥😱 #freefire #sheru #sherubhaiai" | desc: SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai
-- 123,051 views, 467 subs, score 263.5: "😱 Safa Ka Mobile Kisne Churaya?! 📱👿 | Islamic Cartoon Story #Shorts"
-- 10,544,875 views, 44,900 subs, score 234.9: "Sheru bhai ki power 💀🗿 #freefire #shorts #sherubhai #viral" | desc: FreeFire #FreeFireIndia #FreeFireMax #CSRanked #FreeFireGameplay
-- 1,568,228 views, 7,170 subs, score 218.7: "SHERU BHAI KI ASLI POWER 😈💸 #freefire​ #SheruBhai​ #viralshorts" | desc: SHERU BHAI KI ASLI POWER 😈💸 #freefire​ #SheruBhai​
-- 6,429,643 views, 29,700 subs, score 216.5: "GTA 6 VS RDR 2 VS GTA 5 - Train Comparison" | desc: GTA 6 VS RDR 2 VS GTA 5 - Train Comparison
-- 291,447 views, 1,660 subs, score 175.6: "Horror stories in hindi | Khooni monday horror story 😂😱 #shorts #foryou  #funny" | desc: Real horror story | Khooni monday horror stories | Scary Pumpkin horror stories | Paranormal
-- 7,027,752 views, 40,800 subs, score 172.2: "SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai" | desc: SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai
-- 280,108 views, 1,840 subs, score 152.2: "Highest Watching📈:#bgmi" | desc: Highest Watching📈:#bgmi
+- 15,289,898 views, 8,880 subs, score 1721.8: "Get STRONGER FAST in GTA 6! (Secret Workout)" | desc: Want to make Jason way TOUGHER in GTA 6? 💪 This secret workout routine builds his stats fast, and most players have no idea it exists
+- 5,003,935 views, 5,470 subs, score 914.8: "sheru bhai ka game New update 😱 ☠️💸 #shorts" | desc: Welcome to Sheru Bhai's amazing gaming world! 🦁🔥
+- 283,005 views, 498 subs, score 568.3: "😱 Sourav Joshi Game में ये क्या हो गया! 🔥 | Joshi Ji Game #Shorts #music #unstoppable #artist" | desc: 😱 Sourav Joshi Game में ये क्या हो गया! 🔥 | Joshi Ji Game #Shorts #music #unstoppable #artist 
+- 123,587 views, 469 subs, score 263.5: "😱 Safa Ka Mobile Kisne Churaya?! 📱👿 | Islamic Cartoon Story #Shorts"
+- 10,727,584 views, 45,600 subs, score 235.3: "Sheru bhai ki power 💀🗿 #freefire #shorts #sherubhai #viral" | desc: FreeFire #FreeFireIndia #FreeFireMax #CSRanked #FreeFireGameplay
+- 6,436,586 views, 29,900 subs, score 215.3: "GTA 6 VS RDR 2 VS GTA 5 - Train Comparison" | desc: GTA 6 VS RDR 2 VS GTA 5 - Train Comparison
+- 316,018 views, 1,730 subs, score 182.7: "Ye kya dekh liya ! Real horror moment 😂😱 #shorts #foryou  #funny #fyp" | desc: Real horror story | Khooni monday horror stories | Scary Pumpkin horror stories | Paranormal
+- 7,476,895 views, 42,400 subs, score 176.3: "SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai" | desc: SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai
+- 280,440 views, 1,840 subs, score 152.4: "Highest Watching📈:#bgmi" | desc: Highest Watching📈:#bgmi
+- 1,238,016 views, 8,540 subs, score 145.0: "Most creepiest black magic video ever || Hindi horror story || #shorts #horrorstories #horrorshorts" | desc: Most creepiest black magic video ever || Hindi horror story || #shorts #horrorstories #horrorshorts
+- 1,326,355 views, 9,500 subs, score 139.6: "अड़बन तड़बन म्याऊ Gop - Gop डॉलर 😂 | 😱 SHERU BHAI GAME VS INDIAN THEFT AUTO 🔥 #shorts #viral #game" | desc: अड़बन तड़बन म्याऊ Gop - Gop डॉलर 😂 | 😱 SHERU BHAI GAME VS INDIAN THEFT AUTO 🔥 #shorts #viral #game 
+- 800,186 views, 7,470 subs, score 107.1: "Indian Bikes Driving 3D || All NEW CHEATS CODES #shorts #short" | desc: Indian Bikes Driving 3D || All NEW CHEATS CODES #shorts​​​​​ #short​​​​​
 
 ## Viral videos ke comments mein log ye poochh rahe hain (hook ke liye)
-- Are you drunk man?? You are comparing literally 5 to 8 fps on pc with 30 fps
 - : Do you have GTA 6 ? : No : Did you watch it fully? : Yes
-- इसका मतलब क्या है? 😊😢
-- Dadi Man ke samne Koi bol sakta hai kya dadi man❤❤
 - Ye game se earning hota h kya?
+- Donon ka naam kya aap is video mein le sakte ho sheru bhai Akshara aur samajh
 - Sheru bhai kya aap asali mein ho
 
 ## Seekh (AI ne in Shorts se nikali)
-* Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat se shuru karo, jaise "Get STRONGER FAST in GTA 6!" ya "😱 Sourav Joshi Game में ये क्या हो गया!".
-* Title mein 5-15 shabd ka upyog karo, jaise "GTA 6 VS RDR 2 VS GTA 5 - Train Comparison" ya "SHERU BHAI KI ASLI POWER 🔥😱".
-* Baar baar aane wale shabd jaise "Sheru Bhai", "GTA 6", "FreeFire" ka upyog karo.
-* Emojis ka upyog karo, jaise "😱", "💸", "🔥" title mein.
-* Title mein ek viral hashtag ya keyword ka upyog karo, jaise "#shorts", "#freefire", "#gta6".
+* Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat ka upyog karein, jaise "Get STRONGER FAST in GTA 6!" ya "😱 Sourav Joshi Game में ये क्या हो गया!".
+* Title mein 5-15 shabd ka upyog karein, jaise "Sheru bhai ka game New update 😱" ya "GTA 6 VS RDR 2 VS GTA 5 - Train Comparison".
+* Baar-baar aane wale shabd jaise "Sheru Bhai", "GTA", "FreeFire", ya "Horror" ka upyog karein.
+* Emojis ka upyog karein, jaise "😱", "💸", ya "🔥" title mein.
+* Viral keywords jaise "#shorts", "#viral", "#game" ka upyog karein.
 
 ## Log abhi YouTube pe ye type kar rahe hain (autocomplete)
 - free fire shorts hindi
@@ -46,3 +44,4 @@ Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
 - bgmi short video kaise banaye
 - gta 6 story hindi
 - gta 6 leak story hindi
+- gta 6 story in hindi netflix
