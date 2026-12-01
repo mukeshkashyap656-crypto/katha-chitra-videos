@@ -1,12 +1,12 @@
 name: Blog daily (mobile gaming news, Hindi)
-# Backup: din mein zyada se zyada 1 post, 2 koshish: 5 tay vishayon ki taaza khabar -> verify -> apne shabdon mein post -> Blogger.
+# Din mein zyada se zyada 2 post (4 baje IST se pehle 1), 3 koshish: 5 tay vishayon ki taaza khabar -> verify -> apne shabdon mein post -> Blogger.
 # Pehle DRAFT mode (MODE=draft). Aap dekhkar manual run mein mode=live karo ya repo variable BLOG_MODE=live set karo.
 on:
   schedule:
-    # Backup raasta. Claude ki pehle se schedule ki hui post 10:30 IST par aati hai, isliye robot uske baad hi chalta hai
-    # (aaj ki post blog par ho to turant ruk jaata hai).
-    - cron: '37 8 * * *'    # dopahar 2:07 IST: aaj post na aayi ho tabhi
-    - cron: '0 13 * * *'    # shaam 6:30 IST: aakhri koshish
+    # Subah ki post, uska backup, aur shaam ki doosri post (seema poori ho to turant ruk jaata hai).
+    - cron: '17 4 * * *'    # subah 9:47 IST: pehli post
+    - cron: '37 8 * * *'    # dopahar 2:07 IST: subah wali na aayi ho tabhi
+    - cron: '0 13 * * *'    # shaam 6:30 IST: doosri post
   workflow_dispatch:
     inputs:
       mode:

@@ -6,6 +6,7 @@ Env: GEMINI_API_KEY (+ optional OPENROUTER_API_KEY), BLOG_ID, BLOGGER_CLIENT_ID,
      BLOGGER_REFRESH_TOKEN, MODE=draft|live (default draft), N_POSTS (default 2), DRY_RUN=1 (Blogger ko kuch nahi bhejta)
 """
 import email.utils
+import unicodedata
 import hashlib
 import datetime
 import html, json, os, re, sys, time, difflib
@@ -1093,6 +1094,25 @@ def publish(title, content, labels):
     raise RuntimeError(f"Blogger par nahi gayi: {last}")
 
 
+STOP_WORDS = set("""और का की के को में से पर है हैं था थे यह वह कैसे क्या कौन कब अब भी तक लिए लिये नया नई नए आया आई आए होगा होगी होंगे करें करे करने कर सकेंगे सकते सकता जानें जानिए मिलेगा मिलेगी मिलेंगे पहले साथ वाला वाली वाले दिन भारत लॉन्च तारीख आवेदन भर्ती पद पदों योजना सरकारी नौकरी फ़ोन फोन स्मार्टफोन मोबाइल अपडेट फीचर सुविधा
+the a an and or of to in on for with is are new now how what india launch launched feature update price date apply job jobs vacancy recruitment scheme 2025 2026 2027 mobile phone smartphone""".split())
+
+
+def key_words(title):
+    t = re.sub(r"#\S+", " ", unicodedata.normalize("NFC", title).lower())
+    return {w for w in re.findall(r"[a-z0-9\u0900-\u097f]+", t) if len(w) > 1 and w not in STOP_WORDS and not w.isdigit()}
+
+
+def same_story(a, b):
+    """Shabd badle hue hon tab bhi wahi khabar: 3 ya zyada khaas shabd mile."""
+    return similar(a, b) or len(key_words(a) & key_words(b)) >= 3
+
+
+def day_limit(now):
+    """Roz 2 post: dopahar 4 baje IST se pehle zyada se zyada 1, uske baad 2."""
+    return 1 if now.hour < 16 else 2
+
+
 def blog_feed():
     """Blog ki public list: [(IST tareekh, title)]. Padh na paaye to None."""
     for attempt in range(3):
@@ -1113,18 +1133,25 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     st = load_state()
     done_titles = [p["title"] for p in st["posted"]]
-    if os.environ.get("DRY_RUN") != "1":   # ek din mein ek hi post: blog par aaj ki post ho to kuch mat bhejo
+    today_cats = set()
+    if os.environ.get("DRY_RUN") != "1":   # din mein 2 post (subah 1, shaam 1): seema poori ho to kuch mat bhejo
         feed = blog_feed()
         if feed is None:
             log("blog ki list nahi padhi ja saki: dohri post se bachne ke liye aaj ruk rahe hain")
             return 2
-        if any(d == datetime.datetime.now(IST).date() for d, _ in feed):
-            log("aaj ki post blog par pehle se hai: nayi nahi banani")
+        now = datetime.datetime.now(IST)
+        today = [t for d, t in feed if d == now.date()]
+        if len(today) >= day_limit(now):
+            log("abhi tak ki post blog par pehle se hai (aaj", len(today), "): nayi nahi banani")
             return 0
         done_titles += [t for _, t in feed]   # doosre raaste se gayi khabar bhi dobara nahi
+        # aaj jo vishay aa chuka, woh dobara nahi (feed ke title se posted.json ya hashtag milaao)
+        for t in today:
+            today_cats |= {p["cat"] for p in st["posted"] if p.get("blog_title") and p["blog_title"] in t}
+            today_cats |= {c for c in CATS if "#" + c in t}
     cats = list(CATS)
     start = len(st["posted"]) % len(cats)
-    order = cats[start:] + cats[:start]
+    order = [c for c in cats[start:] + cats[:start] if c not in today_cats]
     made = held = 0
     dry = os.environ.get("DRY_RUN") == "1"
     web = os.environ.get("BLOG_POST_URL", "").strip().rstrip(";").strip().strip("'\"`").strip()
@@ -1135,7 +1162,7 @@ def main():
     late = lambda: time.time() - t0 > 18 * 60   # workflow 30 min par kat jaata hai
     for cat in order:
         if made >= N or held >= 4 or late(): break
-        items = [i for i in news_items(CATS[cat], cat) if not any(similar(i["title"], t) for t in done_titles)]
+        items = [i for i in news_items(CATS[cat], cat) if not any(same_story(i["title"], t) for t in done_titles)]
         log(cat, "- naye khabar:", len(items))
         items.sort(key=lambda i: urllib.parse.urlparse(i.get("link") or "").netloc in ("", "news.google.com"))
         tried = 0
@@ -1156,6 +1183,8 @@ def main():
                     item["retry_note"] = (f"Pichhli koshish bahut chhoti thi. body_html mein kam se kam {MIN_WORDS + 80} shabd likho: zyada subheading aur "
                                           "padhne wale ke kaam ki samjhaish do. Naya tathya ya ank mat banao.")
             if bad: continue
+            if any(same_story(post["title"], t) for t in done_titles):
+                log("yeh khabar blog par pehle aa chuki hai, chhod rahe hain -", post["title"][:60]); continue
             why = fact_check(post, srcs, item)
             if not why and cat in ("Sarkari Naukri", "Yojana"):   # niyam: official sarkari site zaroori
                 links = [item.get("link") or ""] + [u for _, u in srcs]
