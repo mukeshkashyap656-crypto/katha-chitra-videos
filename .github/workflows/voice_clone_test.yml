@@ -26,7 +26,8 @@ jobs:
       - name: Copy awaaz se naya dialog
         run: |
           cat > gen.py <<'PY'
-          import time, torch, torchaudio
+          import functools, time, torch, torchaudio
+          torch.load = functools.partial(torch.load, map_location="cpu")
           from chatterbox.mtl_tts import ChatterboxMultilingualTTS
           t = time.time()
           m = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu"))
