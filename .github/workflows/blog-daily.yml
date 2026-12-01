@@ -7,6 +7,8 @@ on:
     - cron: '17 4 * * *'    # subah 9:47 IST: pehli post
     - cron: '37 8 * * *'    # dopahar 2:07 IST: subah wali na aayi ho tabhi
     - cron: '0 13 * * *'    # shaam 6:30 IST: doosri post
+    - cron: '30 14 * * *'   # raat 8:00 IST: AI quota/busy se choot gayi post ki dobara koshish (seema poori ho to turant ruk jaata hai)
+    - cron: '30 16 * * *'   # raat 10:00 IST: aakhri koshish
   workflow_dispatch:
     inputs:
       mode:

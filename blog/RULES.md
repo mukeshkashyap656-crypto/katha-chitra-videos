@@ -76,3 +76,12 @@ Chhote vaakya, bolchaal ke shabd, mushkil/tech shabd ka aasan matlab, shuru mein
 
 ## Likhne ki seekh
 - Bot har post se pehle blog/SEEKH.md ki seekh padhta hai. RULES.md bot khud nahi padhta; ye insaanon aur sahayak ke liye hai.
+
+## Owner ka faisla, 1 Dec 2026 ("yeh sab daily hona chahiye")
+- Roz 2 post, alag vishay; din ki dono post apne aap, koi haath ka kaam nahi. Raat 8 aur 10 baje ki do aur koshish isliye jodi: 30 Nov aur 1 Dec ki shaam ki post AI ka quota/busy hone se nahi ban payi (Gemini 429/503, AWS 403, free models bhi vyast), chhoti post "sirf 296/342 shabd" par quality se ruki.
+- Title mein # hashtag kabhi nahi. Bot saaf title bhejta hai; agar blog par phir bhi hashtag dikhe to wo Apps Script (Owner ke Google account mein) jodta hai, repo se nahi.
+- Srot ka link asli page ka ho (company / sarkari vibhag / khabar ki asli site), Bing ya Google News redirect nahi.
+- Viral topic par likhna, par aise angle se jo badi sites kam likhti hain: daam, kaise, kya dhyan rakhein, scam se bachav. Jo topic chale (phone ki tulna, WhatsApp tips, sarkari form ki aakhri tareekh) unpar zyada.
+- Khoj mein GTA 6 aur "aane wale phone ki tareekh" jode gaye. Tareekh pakki na ho to "tay nahi/afwaah" likho.
+- Stock/IPO: rule 13 ke hisaab se bot abhi nahi likhta (code mein BLOCKED bhi hai). Owner ne IPO/share par likhne ki baat uthayi; faisla baaki: likhna ho to sirf tathya (tareekh, price band, apply kaise, asli NSE/BSE/company link), "kharido/becho" kabhi nahi, aur pehle Owner se pakka haan.
+- Roz ki jaanch (Claude): 2 post gayi ya nahi, title mein hashtag, srot link, aur kaun si post chali; jo galat ho wahi theek karna.

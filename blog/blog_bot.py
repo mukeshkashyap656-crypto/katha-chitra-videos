@@ -19,9 +19,9 @@ IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 BLOG_FEED = "https://mukeshnewsdaily.blogspot.com/feeds/posts/default?alt=json&max-results=25"
 OUT = os.path.join(HERE, "out")
 CATS = {   # label -> Google News sawaal. Sirf owner ke tay 5 vishay (26 Nov 2026).
-    "Mobile": ["नया स्मार्टफोन लॉन्च भारत", "नया मोबाइल फोन कीमत फीचर"],
+    "Mobile": ["नया स्मार्टफोन लॉन्च भारत", "नया मोबाइल फोन कीमत फीचर", "आने वाले स्मार्टफोन लॉन्च तारीख भारत"],
     "Tech": ["WhatsApp नया फीचर", "नया ऐप AI टूल भारत", "एंड्रॉयड आईफोन अपडेट"],
-    "Gaming": ["मोबाइल गेमिंग न्यूज़", "BGMI Free Fire नया अपडेट", "नया मोबाइल गेम लॉन्च"],
+    "Gaming": ["मोबाइल गेमिंग न्यूज़", "BGMI Free Fire नया अपडेट", "नया मोबाइल गेम लॉन्च", "GTA 6 भारत न्यूज़"],
     "Sarkari Naukri": ["सरकारी नौकरी भर्ती आवेदन शुरू", "भर्ती अधिसूचना आखिरी तारीख"],
     "Yojana": ["सरकारी योजना आवेदन शुरू", "भारत सरकार नई योजना पात्रता"],
 }

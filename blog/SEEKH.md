@@ -22,6 +22,10 @@ Bot har post likhne se pehle sirf "SEEKH SHURU" aur "SEEKH KHATAM" ke beech ki l
 - Aam aadmi ek baar padh kar samajh jaye: chhote vaakya, bolchaal ke shabd, mushkil ya tech shabd ka usi jagah aasan matlab; shuru mein seedha saar, kuch karna ho to 1-2-3 kadam.
 - Likhne se pehle socho ki search karne wala kya jaanna chahta hai, pehle subheading tay karo; kaam ke aam sawaal ka jawab sirf diye gaye source ke tathya se, apni bhasha mein.
 - Kisi ke lekh ko copy, translate ya shabd badal kar apna banana, AI-detector se bachne ki chaal, ya kisi site ki photo save karke badalna kabhi nahi.
+- Title mein kabhi # ya hashtag nahi; vishay ka naam label mein jaata hai, title mein nahi.
+- Srot ka link seedha asli page ka ho (company, sarkari vibhag, ya khabar ki asli site). Bing ya Google News ke redirect link ko srot ke roop mein mat do; asli page na mile to wo khabar chhod do.
+- Jab koi badi taaza khabar chal rahi ho (jaise bada game launch), to usse aise angle se likho jo aam bhartiya padhne wale ke kaam aaye: daam, kaise milega, kya dhyan rakhein, fake download ya scam se bachav. Sirf wahi tathya jo srot mein mile; andaza ho to saaf "andaza" likho.
+- Naye phone ya product ki post mein tareekh pakki na ho to saaf likho "tareekh tay nahi" ya "afwaah"; pakka bataakar mat likho.
 <!-- SEEKH KHATAM -->
 
 ## Code khud lagata hai
