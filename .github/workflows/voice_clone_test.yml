@@ -30,7 +30,7 @@ jobs:
           torch.load = functools.partial(torch.load, map_location="cpu")
           from chatterbox.mtl_tts import ChatterboxMultilingualTTS
           t = time.time()
-          m = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu"))
+          m = ChatterboxMultilingualTTS.from_pretrained(device="cpu")
           print("RESULT load_sec", int(time.time() - t))
           lines = ["राजा बहुत दुखी हुए और धीरे से बोले, अब हम क्या करेंगे?",
                    "गुरुजी ने मुस्कुराकर कहा, घबराइए मत, हर मुश्किल का एक रास्ता होता है।"]
