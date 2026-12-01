@@ -1,8 +1,8 @@
 import argparse, json, re, sys, time
 from composio_mcp import MCP
 
-IG_ACCOUNT = "instagram_metal-swain"
-IG_USER = "40092398070406737"
+IG_ACCOUNT = "instagram_ruelle-redive"
+IG_USER = "29917540487936935"
 REPO = "mukeshkashyap656-crypto/katha-chitra-videos"
 
 FIND_ID = '''
