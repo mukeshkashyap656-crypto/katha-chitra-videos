@@ -1,0 +1,45 @@
+name: voice-clone-test
+on:
+  push:
+    branches: [voice-test]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.7 edge-tts "setuptools<81"
+      - name: Namoona (computer ki awaaz, asli insaan nahi)
+        run: |
+          mkdir out
+          edge-tts --voice hi-IN-MadhurNeural --text "नमस्कार दोस्तों! आज मैं आपको एक अनोखी कहानी सुनाने जा रहा हूँ। क्या आप जानते हैं, आगे क्या हुआ?" --write-media out/namoona.mp3
+          ffmpeg -loglevel error -i out/namoona.mp3 -ar 24000 -ac 1 out/namoona.wav
+      - name: Copy awaaz se naya dialog
+        run: |
+          cat > gen.py <<'PY'
+          import time, torch, torchaudio
+          from chatterbox.mtl_tts import ChatterboxMultilingualTTS
+          t = time.time()
+          m = ChatterboxMultilingualTTS.from_pretrained(device=torch.device("cpu"))
+          print("RESULT load_sec", int(time.time() - t))
+          lines = ["राजा बहुत दुखी हुए और धीरे से बोले, अब हम क्या करेंगे?",
+                   "गुरुजी ने मुस्कुराकर कहा, घबराइए मत, हर मुश्किल का एक रास्ता होता है।"]
+          for i, s in enumerate(lines, 1):
+              t = time.time()
+              w = m.generate(s, language_id="hi", audio_prompt_path="out/namoona.wav")
+              torchaudio.save(f"out/line{i}.wav", w, m.sr)
+              print("RESULT line", i, "audio_sec", round(w.shape[-1] / m.sr, 1), "bana_sec", int(time.time() - t), "peak", round(float(w.abs().max()), 2))
+          PY
+          python gen.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voice-test
+          path: out
