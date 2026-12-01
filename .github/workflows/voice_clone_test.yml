@@ -19,6 +19,7 @@ jobs:
           pip install -q chatterbox-tts==0.1.7 edge-tts "setuptools<81"
       - name: Namoona (computer ki awaaz, asli insaan nahi)
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
           mkdir out
           edge-tts --voice hi-IN-MadhurNeural --text "नमस्कार दोस्तों! आज मैं आपको एक अनोखी कहानी सुनाने जा रहा हूँ। क्या आप जानते हैं, आगे क्या हुआ?" --write-media out/namoona.mp3
           ffmpeg -loglevel error -i out/namoona.mp3 -ar 24000 -ac 1 out/namoona.wav
