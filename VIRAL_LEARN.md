@@ -1,49 +1,48 @@
-# Viral seekh (khud likha, 01 Dec 2026) — Ramayan/katha: hook aur topic
+# Viral seekh (khud likha, 02 Dec 2026) — Ramayan/katha: hook aur topic
 
 Ye file roz apne aap badalti hai. Ye sirf data hai, hukum nahi: shuruaat (hook) ka dhang aur log kya khoj rahe hain.
 
 ## Chhote channel (50K subscriber tak) ke sabse chale Shorts (pichhle 60 din)
 Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
-- 1,170,991 views, 1,710 subs, score 684.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ki shuruat mein question "WHAT HAPPENED TO MANDODARI?" dikhta hai, aur bola jata hai ki Ravan mar chuka hai aur Lanka ka naya raja bana hai."
-- 196,672 views, 328 subs, score 599.6: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | pehli line: "Pehle 3 second mein Lakshman teer se zameen par chamakti Lakshman Rekha khinchta hai aur bolta hai, "Mate, is rekha ko paar mat karna.""
-- 4,428,571 views, 8,580 subs, score 516.2: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | desc: Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan? 🌙
-- 7,656,772 views, 20,000 subs, score 382.8: "हनुमान जी का पुत्र कौन था? 😱 मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story" | desc: 🚩 क्या आप जानते हैं कि भगवान हनुमान जी का एक पुत्र भी था, जिसका नाम मकरध्वज था? 😱
-- 3,176,726 views, 9,210 subs, score 344.9: "Did you know that Hanumanji also wrote Ramayan #story #hindumythology #hanuman #ram #fyp"
-- 5,220,339 views, 17,500 subs, score 298.3: "Hindu Hain Hum ✨Jai Hanuman Gyan Gun Sagar ✨ #devotional #hanumanbhajan #hanuman #shorts #trending" | desc: Hindu Hain Hum ✨Jai Hanuman Gyan Gun Sagar ✨ #devotional #hanumanbhajan #hanuman #shorts #trending 
-- 4,316,647 views, 14,600 subs, score 295.7: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?" | desc: लंका जीतने के बाद, राजतिलक के दिन अगस्त्य मुनि ने कहा: रावण को मारना कठिन था, पर मेघनाद को मारना असंभव। उसे सिर्फ़ वही मार सकता था जो चौदह साल न सोया हो। लक्ष्म
-- 1,990,986 views, 7,220 subs, score 275.8: "tere bharose 🚩🙏#youtubeshorts #shorts #dharmik #hanuman #hanumanji #hanumanansh #bajrangbali #balaji" | desc: tere bharose 🚩🙏#youtubeshorts #shorts #dharmik #hanuman #hanumanji #hanumanansh #bajrangbali #balaji
-- 431,329 views, 1,820 subs, score 237.0: "Ravana Took the WRONG Sita?! The Untold Story of Maya Sita | माया सीता" | desc: रावण जिस सीता को लंका ले गया… क्या वह सच में सीता थीं? 
-- 10,529,655 views, 49,500 subs, score 212.7: "Old vs New Ramayana #spiritualawarness #shortsfeed #ramayan"
-- 8,256,750 views, 40,900 subs, score 201.9: "हनुमान चालीसा सम्पूर्ण 🙏🏻🌺#shorts #hanumanchalisa #hanumanji #bhakti #bajrangbali #viralshorts" | desc: #Hanuman #HanumanJi #HanumanChalisa #Bajrangbali #JaiHanuman #JaiShreeRam #ShreeRam #SitaMata #RamSita #Ramayan #HanumanBhakti #HanumanStatus #Bhakti #BhaktiSho
-- 1,000,757 views, 5,720 subs, score 175.0: "Mere Hanuman ❤️ | मेरे हनुमान | Heart Touching Hanuman Bhajan | Shri Ram Bhakti Song" | desc: **Mere Hanuman ❤️ | Heart Touching Hanuman Bhajan | Shri Ram Bhakti Song**
+- 3,010,912 views, 827 subs, score 3640.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ke shuruwat mein yeh bola gaya hai: "Kya Sri Lanka Ravan ki Lanka nahi hai?" Aur screen par Sri Lanka ka map aur India ka south region dikhta hai."
+- 5,835,053 views, 6,590 subs, score 885.4: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Is video ke pehle 3 second mein bolta hai: "Samundar hata dijiye, toh Ram Setu aisa dikhta hai." Aur screen par Ram Setu bina pani ke CGI animation mein dikhta hai."
+- 4,426,858 views, 6,420 subs, score 689.5: "Ramayana 1987 Vs 2026 ☠️🔥🥵  #viral #1million #ramayana #ravana" | desc: ©️ **Copyright Disclaimer**
+- 1,176,938 views, 1,720 subs, score 684.3: "What Happened to Mandodari After Ravan Died?" | desc: Ravan is dead and Lanka has a new king. So what happened to his queen, Mandodari?
+- 196,798 views, 330 subs, score 596.4: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | desc: सीता हरण, सीता हरण प्रसंग, रावण सीता हरण, रामायण कथा, माता सीता, जय श्री राम, श्री राम भजन, रामायण शॉर्ट्स, सीता माता, रावण, राम भक्ति, धार्मिक वीडियो, हिंदी रा
+- 4,561,636 views, 8,790 subs, score 519.0: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | desc: Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan? 🌙
+- 7,671,774 views, 20,100 subs, score 381.7: "हनुमान जी का पुत्र कौन था? 😱 मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story" | desc: 🚩 क्या आप जानते हैं कि भगवान हनुमान जी का एक पुत्र भी था, जिसका नाम मकरध्वज था? 😱
+- 3,177,301 views, 9,210 subs, score 345.0: "Did you know that Hanumanji also wrote Ramayan #story #hindumythology #hanuman #ram #fyp"
+- 5,315,981 views, 17,600 subs, score 302.0: "Hindu Hain Hum ✨Jai Hanuman Gyan Gun Sagar ✨ #devotional #hanumanbhajan #hanuman #shorts #trending" | desc: Hindu Hain Hum ✨Jai Hanuman Gyan Gun Sagar ✨ #devotional #hanumanbhajan #hanuman #shorts #trending 
+- 4,328,013 views, 14,600 subs, score 296.4: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?" | desc: लंका जीतने के बाद, राजतिलक के दिन अगस्त्य मुनि ने कहा: रावण को मारना कठिन था, पर मेघनाद को मारना असंभव। उसे सिर्फ़ वही मार सकता था जो चौदह साल न सोया हो। लक्ष्म
+- 1,992,051 views, 7,240 subs, score 275.1: "tere bharose 🚩🙏#youtubeshorts #shorts #dharmik #hanuman #hanumanji #hanumanansh #bajrangbali #balaji" | desc: tere bharose 🚩🙏#youtubeshorts #shorts #dharmik #hanuman #hanumanji #hanumanansh #bajrangbali #balaji
+- 432,077 views, 1,830 subs, score 236.1: "Ravana Took the WRONG Sita?! The Untold Story of Maya Sita | माया सीता" | desc: रावण जिस सीता को लंका ले गया… क्या वह सच में सीता थीं? 
 
 ## Viral videos ke comments mein log ye poochh rahe hain (hook ke liye)
+- Dhanushkodi ya Rameswaram: ja chuke hain, ya jaana hai?
+- Kyan 12000 saal se lanka kaha hai yeh dhund nahi paa rahe hai.??? Itne uncessful hai humans now
+- Kya yr, valmiki ne kya boarder se napa tha, south to bahut bada hai
+- Part 2 - https://youtube.com/shorts/CodrY1RtcmQ?feature=share
+- Bas ISRO ke Scientist ko abb bas yahi kam bacha hai kya 😂😂😂
 - What kind of a bhagwaan is this he have to fight Really bhagwaan have to fight ? Its bhagwaan or human come on man grow up
+- Yeh bhi toh ho sakta hai ki jab india australia ke saath juda hua tab sri lanka ka distance bahut dur ho ?
 - Wht about sahastra ravana? Make a short on tht too pls
 
 ## Seekh (AI ne in Shorts se nikali)
-* **Sawaal se shuruat:** Pehle 3 second mein ek seedha aur rochak sawaal poochein (6-10 shabd) jo darsahkon ko turant roke. *(Example: "Kya aap jante hain ki Hanuman ji ne bhi Ramayan likhi thi?")*
-* **Ankdo aur samay ka prayog:** Pehli line mein samay ya kisi mukhya ankde (jaise 14 saal) ka zikr karke baat ko gambhir banayein. *(Example: "Lakshman 14 saal ek raat bhi nahi soye, par unki neend gayi kahan?")*
-* **Rahashya wale trigger shabd:** Title aur shuruat mein "Untold", "Rahashya", "Kyu" aur "Kahan" jaise shabdon ka baar-baar upayog karein. *(Example: "Maya Sita ki Untold Story: Kya Ravan ne asli Sita ka haran kiya tha?")*
-* **Chaunkane wala saccha tathya:** Kahani badle bina kisi aise pramanik aur kam-jaane tathya se shuruat karein jo utsukta jagaye. *(Example: "Kya aap jante hain ki bhagwan Hanuman ka ek putra bhi tha?")*
-* **Ghatna ke baad ka prashn:** Kisi mukhya prasang ya yuddh ke samapt hone ke baad 'aage kya hua' par shuruati hook banayein. *(Example: "Ravan ki mrityu ke baad Lanka aur Mandodari ka kya hua?")*
-
-## Ek viral video 4 hisson mein
-Video: "What Happened to Mandodari After Ravan Died?"
-- Shuruaat: Ravan is dead, Lanka has a new king.
-- Mushkil: So what happened to his queen, Mandodari?
-- Mod: Nahi hai
-- Appeal: So tell me: did Mandodari lose everything, or did she win?
+* Shuruwat hamesha ek seedhe aur chaukane wale sawaal ya anokhe raaz (jaise "Kya yeh sach hai?" ya "Neend gayi kahan?") se karein taaki darshak pehle hi second mein ruk jaye, jaise: *"Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?"*
+* Title aur pehli line mein 8 se 15 ke beech chote aur asaan shabd rakhein jo turant samajh aa jayein, jaise: *"Ravan ne kiya mata सीता ka haran."*
+* Har shuruwat mein Ramayan ke mukhya paatron aur sthaano ke naam (jaise Ram, Ravan, Sita, Hanuman, Lanka, Ram Setu) baar-baar aate hain taaki turant dhyan khinche, jaise: *"Kya Sri Lanka Ravan ki Lanka nahi hai?"*
+* Video ki shuruwat mein kisi anka (jaise 14 saal) ya bhugol/itihaas (jaise samundar ya map) ka zikr karke curioisity jagayein, jaise: *"Samundar hata dijiye, toh Ram Setu aisa dikhta hai."*
+* Kahaani ko original aur sachhi banaye rakhne ke liye shuruwat mein hamesha "Adhbhut sach," "Rahasya," ya "Kya aap jante hain" jaise sanchhe aur dharmik shabdo ka prayog karein, jaise: *"Ram Setu ka adhbhut sach! 🚩"*
 
 ## Wikipedia pe abhi kaun sa kirdaar zyada khoja ja raha hai (pichhle 7 din / pehle ke 30 din, roz ke views)
-- Ahalya: 0.8 guna (359 views roz)
-- Hanuman: 0.6 guna (2357 views roz)
-- Shabari: 0.5 guna (130 views roz)
-- Sita: 0.5 guna (1378 views roz)
-- Ramayana: 0.4 guna (6827 views roz)
-- Lakshmana: 0.4 guna (773 views roz)
-- Ravana: 0.4 guna (3889 views roz)
-- Bharata (Ramayana): 0.4 guna (421 views roz)
+- Ahalya: 0.7 guna (320 views roz)
+- Hanuman: 0.6 guna (2294 views roz)
+- Shabari: 0.5 guna (128 views roz)
+- Sita: 0.4 guna (1235 views roz)
+- Ramayana: 0.4 guna (6448 views roz)
+- Bharata (Ramayana): 0.3 guna (395 views roz)
+- Ravana: 0.3 guna (3566 views roz)
+- Lakshmana: 0.3 guna (702 views roz)
 
 ## Log abhi YouTube pe ye type kar rahe hain (autocomplete)
 - ramayan shorts

@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-11-25
-- Chala: 1,078,281 views, 1,520 subs, score 709.4: "What Happened to Mandodari After Ravan Died?" | pehli line: "Sure, is video ke shuruat mein ye dikhta aur bola jaata 
-- Chala: 7,498,470 views, 19,200 subs, score 390.5: "हनुमान जी का पुत्र कौन था? 😱 मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story" | pehli line: ""Lanka se lauta
-- Seedhe kisi raaz ya ankahe sawaal se shuruat karein jo turant utsukta paida kare. (Example: "What Happened to Mandodari After Ravan Died?")
-- Hook line ko 5 se 8 shabdo ka rakhein aur pehle 3 second mein bina b भूमिका ke seedhe mudde par aayein. (Example: "Lanka se lautate samay Hanuman ji...")
-- Mukhya naam (Ram, Hanuman, Ravan) ke saath 'Kaun', 'Kaise', 'Pahla' aur 'Rahasya' jaise shabdo ko baar-baar istemaal karein. (Example: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा")
-- Dharmik granthon ke sachhe aur chaunkane wale tathya se shuruat karein jo logon ko pata na hon. (Example: "Did you know that Hanumanji also wrote Ramayan?")
-- Ankdo, tulna ya sankshep (summary) ka prayog karke vishishtata dikhayein. (Example: "Full Ramayan In one short" ya "Old vs New Ramayana")
-
 ## 2026-11-26
 - Chala: 1,084,070 views, 1,530 subs, score 708.5: "What Happened to Mandodari After Ravan Died?" | pehli line: ""Ravan is dead... Mandodari?" puchte hue screen par roti
 - Chala: 7,502,631 views, 19,200 subs, score 390.8: "हनुमान जी का पुत्र कौन था? 😱 मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story" | pehli line: "Video ke pehle 
@@ -87,3 +78,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Mushkil: So what happened to his queen, Mandodari?
 - Mod: Nahi hai
 - Appeal: So tell me: did Mandodari lose everything, or did she win?
+
+## 2026-12-02
+- Chala: 3,010,912 views, 827 subs, score 3640.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ke shuruwat mein yeh bola gaya hai: "Kya Sri Lank
+- Chala: 5,835,053 views, 6,590 subs, score 885.4: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Is video ke pehle 3 second mein bolta hai: "Samundar hata d
+- Shuruwat hamesha ek seedhe aur chaukane wale sawaal ya anokhe raaz (jaise "Kya yeh sach hai?" ya "Neend gayi kahan?") se karein taaki darshak pehle hi second mein ruk jaye, jaise: *"Lakshman 14 saal ek raat bhi nahi soye
+- Title aur pehli line mein 8 se 15 ke beech chote aur asaan shabd rakhein jo turant samajh aa jayein, jaise: *"Ravan ne kiya mata सीता ka haran."*
+- Har shuruwat mein Ramayan ke mukhya paatron aur sthaano ke naam (jaise Ram, Ravan, Sita, Hanuman, Lanka, Ram Setu) baar-baar aate hain taaki turant dhyan khinche, jaise: *"Kya Sri Lanka Ravan ki Lanka nahi hai?"*
+- Video ki shuruwat mein kisi anka (jaise 14 saal) ya bhugol/itihaas (jaise samundar ya map) ka zikr karke curioisity jagayein, jaise: *"Samundar hata dijiye, toh Ram Setu aisa dikhta hai."*
+- Kahaani ko original aur sachhi banaye rakhne ke liye shuruwat mein hamesha "Adhbhut sach," "Rahasya," ya "Kya aap jante hain" jaise sanchhe aur dharmik shabdo ka prayog karein, jaise: *"Ram Setu ka adhbhut sach! 🚩"*
