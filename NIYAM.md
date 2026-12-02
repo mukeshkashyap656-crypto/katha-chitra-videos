@@ -7,6 +7,8 @@ Ye file kisi bhi AI (Gemini, DeepSeek, ChatGPT, Claude...) ko do aur bolo:
 
 > Dhyan: **Katha Chitra** (@kathachitra_123, Ramayan) aur **Katha** (roz ke auto Bhakti Shorts, `auto-youtube` repo) **do alag channel** hain. Ye kitaab sirf **Katha Chitra** ke liye hai. Dono ka kaam, video, title ya upload kabhi aapas mein mat milao.
 
+> Naya (2 Dec 2026, owner ka hukm): Ramayan ab HAFTE MEIN 1 (ravivaar). Baaki din roz NAYA TOPIC: mahine ke tyohar/vrat + bhagwan aur granth ki kahani + jo viral chal raha ho. `plans/STORY_QUEUE.json` mein `source: "topic"` (bhag 101+), `facts` hi source hain, `granth` ka naam `src` patta mein. Topic ke video mein Ramayan ke kirdaar/naam nahi, style `STYLE_NAYA.md`. Har mahine ke aakhir mein agle mahine ke topic panchang (2 jagah milakar) + viral radar se isi queue mein jodo; naya topic facts ke bina mat jodo.
+
 ---
 
 ## Sabse pehle ye samjho (aasaan bhasha mein)

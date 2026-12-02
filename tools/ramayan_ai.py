@@ -133,7 +133,7 @@ def context_files(task="", code=False):
     """Sirf zaroori cheezein: chhote niyam, aaj ki yaad, kahani ki list, chalu episode aur ek namoona."""
     tracked = sorted(p for p in run(["git", "ls-files", "plans", "episodes"]).splitlines() if p.endswith((".json", ".md")))
     if os.path.exists(SHORT_RULES):
-        paths = [SHORT_RULES, "YAAD.md", "SEEKH_ROZ.md", "tools/engine/README.md",
+        paths = [SHORT_RULES, "STYLE_NAYA.md", "YAAD.md", "SEEKH_ROZ.md", "tools/engine/README.md",
                  "plans/STORY_QUEUE.json", "plans/SERIAL_REF.md", "plans/SERIAL_CHARACTERS.md"]
         if re.search(r"tyohar|festival|jayanti|त्योहार|जयंती", task, re.I):
             paths.append("FESTIVAL.md")
@@ -664,7 +664,7 @@ RULES = """You are the film director of the "Katha Chitra" YouTube channel (Rama
 2D Indian folk-art storybook style). AI_NIYAM.md in FILES holds the owner's rules: follow all of them strictly.
 Each episode has ONE story source, set in plans/STORY_QUEUE.json (NIYAM.md section 2): "source": "serial1987" means only the
 listed facts (1987 TV Ramayan, new dialogue, original character designs, never actors' faces or the serial's dialogue or songs);
-no "source" means Valmiki Ramayan. Nothing added, nothing changed in the story. Hindi lines in today's simple spoken Hindi.
+"source": "topic" is a stand-alone festival/god/scripture Short (only its facts, new style STYLE_NAYA.md, never Ramayan characters); no "source" means Valmiki Ramayan. Nothing added, nothing changed in the story. Hindi lines in today's simple spoken Hindi.
 
 An episode is ONLY data: episodes/<bhagN>/episode.json in the scene-list format of tools/engine/README.md
 (follow the example episode.json given in FILES). A fixed engine turns it into the video. You never write code.
@@ -927,11 +927,30 @@ def fetch_valmiki(sargas):
     return "\n".join(out)
 
 
+def topic_brief(b, it):
+    """Naya topic wala video (tyohar / bhagwan / viral): sirf facts, naya style (STYLE_NAYA.md)."""
+    return ("\n\nAUTOPOST: the owner already approved everything; the strict director review and the story check will judge "
+            "the result, so do NOT ask for an OK. In ONE answer write plans/bhag{b}_PLAN.md, plans/bhag{b}_episode.json AND "
+            "episodes/bhag{b}/episode.json (action change, render true). THIS IS NOT A RAMAYAN EPISODE: it is a stand-alone Katha Chitra "
+            "Short on a festival / god / scripture story. Episode id (BHAG): {b}; topic: {t}; scripture: {g}. Set \"NAME\": \"Katha{b}_<Title_Words>\", "
+            "\"COVER_NAME\": \"Katha{b}_Cover\", \"TAG\": \"{g}\". The FACTS below are the ONLY events allowed; add no other event, person, boon, "
+            "curse detail or twist, even if you think you know it. Write new narration and dialogue in simple spoken Hindi. Follow "
+            "STYLE_NAYA.md (deep set with front/middle/back, moving camera, big faces with clear feeling, name chip on a new big "
+            "character, `src` scripture tag on 1-2 shots, karaoke subtitle with KEYWORDS). Decide each new god/devi/rishi look from the "
+            "scripture first and put it in NEW_CHARS (gods big with glow). Never use the Ramayan characters for another story, and never write "
+            "'Ramayan' or 'Valmiki' unless the scripture above says so. 40-75 seconds, no dead second, hook in the first line, QUESTION banner, "
+            "the last narrator line is a comment call that fits the topic (for example the god's name or a Jai call), then the subscribe line; "
+            "no 'next part' question.\nFACTS:\n- {f}\n"
+            ).format(b=b, t=it.get("topic", "?"), g=it.get("granth", "पुराण"), f="\n- ".join(it.get("facts") or []))
+
+
 def autopost_brief():
     b = title_bhag()
     if not (autopost_on() and b):
         return ""
     it = queue_item(b) or {}
+    if it.get("source") == "topic":
+        return topic_brief(b, it)
     serial = it.get("source") == "serial1987"
     text = "" if serial else fetch_valmiki(it.get("sargas", ""))
     radar = {}
@@ -982,7 +1001,7 @@ def story_check(ep_json, bhag):
     except ValueError:
         return [{"line": "?", "what": "episode.json padhi nahi gayi", "fix": "episode.json theek karo"}]
     txt = "\n".join(f"{k}: {v[0] if isinstance(v, list) else v}" for k, v in lines.items())
-    serial = it.get("source") == "serial1987"
+    serial = it.get("source") in ("serial1987", "topic")
     if serial and not it.get("facts"):      # source hi nahi to andaza nahi: ruko
         return [{"line": "?", "what": "Is bhaag ka source (facts) nahi mila, isliye jaanch nahi ho sakti", "fix": "STORY_QUEUE mein facts jodo"}]
     source = " ".join(it.get("facts") or [])
@@ -1002,7 +1021,7 @@ def story_check(ep_json, bhag):
               '{{"problems":[{{"line":"<line id>","confidence":"high","what":"Hinglish","fix":"exact change"}}]}}. '
               "If nothing is certainly wrong: {{\"problems\":[]}}\n\nLINES:\n{l}").format(t=it.get("topic", "?"), s=it.get("sargas", "?"), l=txt)
     prompt = valmiki_prompt
-    if it.get("source") == "serial1987":
+    if it.get("source") in ("serial1987", "topic"):
         prompt = ("Below are the allowed FACTS and the narration lines of a short Hindi Ramayan video. Judge ONLY against the "
                   "FACTS, not your own knowledge of any Ramayan. Flag lines that CONTRADICT the FACTS, or add an event, cause, "
                   "person, boon or twist that the FACTS do not state. Do NOT flag: simple wording, description of feelings or "
@@ -1011,6 +1030,8 @@ def story_check(ep_json, bhag):
                   'words: {{"problems":[{{"line":"<line id>","confidence":"high","what":"Hinglish","fix":"exact change"}}]}}. '
                   "If nothing is wrong: {{\"problems\":[]}}\n\nTopic: {t}\nFACTS:\n- {f}\n\nLINES:\n{l}"
                   ).format(t=it.get("topic", "?"), f="\n- ".join(it.get("facts") or []), l=txt)
+    if it.get("source") == "topic":
+        prompt = prompt.replace("Hindi Ramayan video", "Hindi video on a god/festival story").replace("any Ramayan", "any scripture")
     for _ in range(3):
         raw = ask(prompt, want_json=False, hard=True, aws=check_aws)
         mt = re.search(r"\{.*\}", raw, re.DOTALL)
@@ -1039,7 +1060,7 @@ def mode_daily():
         elif not (today <= d <= today + datetime.timedelta(days=ahead)):
             continue
         n = it["bhag"]
-        if it.get("source") == "serial1987" and not it.get("facts"):
+        if it.get("source") in ("serial1987", "topic") and not it.get("facts"):
             print(f"Bhag {n}: pakki jaankari nahi, nahi banega")
             continue
         found = json.loads(run(["gh", "issue", "list", "--repo", REPO, "--state", "all", "--limit", "100",
@@ -1049,7 +1070,7 @@ def mode_daily():
             continue
         title = f"Bhag {n} [AUTOPOST]"
         url = run(["gh", "issue", "create", "--repo", REPO, "--title", title,
-                   "--body", f"@ai Bhag {n} apne aap: {it['topic']} ({'1987 serial' if it.get('source') == 'serial1987' else 'Valmiki ' + it['sargas']}). Post: {it['date']} shaam 7 baje."]).strip()
+                   "--body", f"@ai Bhag {n} apne aap: {it['topic']} ({'naya topic: ' + it.get('granth', '') if it.get('source') == 'topic' else ('1987 serial' if it.get('source') == 'serial1987' else 'Valmiki ' + it['sargas'])}). Post: {it['date']} shaam 7 baje."]).strip()
         num = re.search(r"/issues/(\d+)", url).group(1)
         os.environ.update(ISSUE_NUMBER=num, ISSUE_TITLE=title, REQUEST=f"Bhag {n} banao")
         run(["git", "checkout", "-q", "-f", base])

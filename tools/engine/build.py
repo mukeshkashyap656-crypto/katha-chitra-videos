@@ -398,7 +398,7 @@ for si, sh in enumerate(SHOTS):
         if not alt and odd and not action and len(cast) <= 1: z *= 1.18        # nobody to cut to: gentle push-in instead
         if last and g == n - 1 and z < 2:                     # last framing: feet above the subscribe widget
             y = WH - VH / (S0 * z) / 2
-        cam_js.append(f'tl.set("#cam",{{{cam(x, y, z)}}},{a:.3f});tl.to("#cam",{{{cam(x, y - 6, z * 1.05)},duration:{max(0.1, b - a - 0.02):.3f},ease:"none"}},{a:.3f});')
+        cam_js.append(f'tl.set("#cam",{{{cam(x, y, z)}}},{a:.3f});tl.to("#cam",{{{cam(x, y - 6, z * 1.09)},duration:{max(0.1, b - a - 0.02):.3f},ease:"none"}},{a:.3f});')
 
 # ---------- shots switch, mood colour, chips, birds ----------
 TINT = {"none": "rgba(0,0,0,0)", "joy": "rgba(255,190,80,.12)", "sorrow": "rgba(60,80,130,.32)", "anger": "rgba(200,25,10,.26)",
@@ -411,6 +411,9 @@ for si, sh in enumerate(SHOTS):
     if sh.get("chip"):
         chip_html.append(f'<div class="chip" id="chip{si}">{html.escape(sh["chip"])}</div>')
         shot_js.append(f'tl.fromTo("#chip{si}",{{opacity:0,x:-40}},{{opacity:1,x:0,duration:0.25,immediateRender:false}},{t0 + 0.1:.3f});tl.set("#chip{si}",{{opacity:0}},{t1:.3f});')
+    if sh.get("src"):      # granth ka hawala (jaise "श्रीमद्भागवत 10.89.14–17"), upar beech mein patta (naya style, 2 Dec 2026)
+        chip_html.append(f'<div class="srcp" id="src{si}">{html.escape(sh["src"])}</div>')
+        shot_js.append(f'tl.fromTo("#src{si}",{{opacity:0,y:-30}},{{opacity:1,y:0,duration:0.3,immediateRender:false}},{t0 + 0.15:.3f});tl.set("#src{si}",{{opacity:0}},{t1:.3f});')
     if sh["bg"] in ("morning", "cloudvan", "ashram", "ashram_soona", "river") and (si == 0 or SHOTS[si - 1]["bg"] != sh["bg"]):
         shot_js.append(f'tl.fromTo("#birds",{{x:0,y:0,opacity:1}},{{x:1750,y:-120,opacity:1,duration:5,ease:"none",immediateRender:false}},{t0:.3f});')
 
@@ -505,6 +508,7 @@ doc = f"""<!DOCTYPE html>
 <style>{CSS % {"nm": nm, "qfs": QFS}}
 #birds{{position:absolute;left:-320px;top:250px;width:300px;height:120px;opacity:0}}
 #tint{{position:absolute;left:0;top:0;width:1008px;height:1228px;pointer-events:none}}
+.srcp{{position:absolute;left:50%;transform:translateX(-50%);top:196px;background:#2a1408;border:4px solid #f5c542;border-radius:24px;color:#ffe9a8;font-size:38px;font-weight:800;padding:2px 26px;white-space:nowrap;box-shadow:0 0 22px rgba(245,197,66,.6);opacity:0}}
 .chip{{position:absolute;left:70px;top:262px;background:#1a0a06;border:5px solid #ffcf3a;border-radius:30px;color:#fff;font-size:46px;font-weight:800;padding:4px 30px;box-shadow:0 0 30px #ff7a00;opacity:0}}
 #qbox{{position:absolute;left:{680 - 200}px;top:{555 - 240}px;width:400px;height:480px;opacity:0}}
 #qbox img{{position:absolute;left:0;top:0;width:400px;height:480px}}

@@ -191,6 +191,7 @@ def check(epi):
         if sh.get("bg") not in BGS: P.append(f"shot {i}: bg '{sh.get('bg')}' nahi hai; inme se chuno: {list(BGS)}")
         if sh.get("cam", "auto") not in CAMS: P.append(f"shot {i}: cam inme se: {CAMS}")
         if sh.get("mood", "none") not in MOODS: P.append(f"shot {i}: mood inme se: {MOODS}")
+        if len(str(sh.get("src", ""))) > 40: P.append(f"shot {i}: src (granth ka hawala) 40 akshar se chhota ho")
         if len(str(sh.get("chip", ""))) > 22: P.append(f"shot {i}: chip 2-3 shabd ka ho")
         if "at_word" in sh and sh["at_word"] not in lines[ln][0]: P.append(f"shot {i}: at_word '{sh['at_word']}' us line mein nahi hai")
         cast = sh.get("cast", [])
