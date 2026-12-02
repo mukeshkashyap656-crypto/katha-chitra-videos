@@ -9,6 +9,7 @@ import spec as SP
 
 P = os.environ.get("EP", "/tmp/ep") + "/proj"
 EPI = SP.load(os.path.join(os.environ["EPDIR"], "episode.json"))
+FULL = EPI.get("STYLE") == "full"       # naya style (2 Dec 2026): poori 1080x1920 screen, frame/dibba nahi (STYLE_NAYA.md)
 lip = json.load(open(f"{P}/lip.json"))
 FPS = 30
 SHOTS = EPI["SHOTS"]; ORDER = list(EPI["LINES"])
@@ -322,11 +323,16 @@ for si, sh in enumerate(SHOTS):
     if parts: fx_html[si] = "".join(parts)
 for si, extra in behind.items():          # background ke baad, logon se pehle
     cut = layers[si].index('<div class="char"'); layers[si] = layers[si][:cut] + "".join(extra) + layers[si][cut:]
+if FULL:       # aage ki parat (khamba/patte): kamera ke saath thoda tez badhti hai, gehraai ka ehsaas
+    for si, sh in enumerate(SHOTS):
+        kind = "temple" if sh["bg"] in ("palace", "divine", "ashram", "ashram_soona") else "nature"
+        layers[si] = layers[si][:-len("</div>")] + f'<img class="lay fgp" id="fg{si}" src="assets/fg_{kind}.png"></div>'
 for si, extra in fx_html.items():
     l = layers[si]; layers[si] = l[:-len("</div>")] + extra + "</div>"
 
 # ---------- camera: world 1360x1660 seen through a 1008x1228 window ----------
 WW, WH, VW, VH = 1360, 1660, 1008, 1228; S0 = VW / WW
+if FULL: VW, VH = 1080, 1920; S0 = VH / WH
 def cam(px, py, z):
     s = S0 * z; x = VW / 2 - s * px; y = VH / 2 - s * py
     x = min(0, max(VW - WW * s, x)); y = min(0, max(VH - WH * s, y))
@@ -338,11 +344,12 @@ def wide(cast, z_max=1.25):
     # walkers: the whole path (start and end) stays in frame; lifted (flying) people: their raised top too
     lo = min(min(e["x"], e.get("to_x", e["x"])) - ehw(e) for e in cast) - 70
     hi = max(max(e["x"], e.get("to_x", e["x"])) + ehw(e) for e in cast) + 70
-    z = max(1.0, min(z_max, WW / max(1, hi - lo)))
+    z = max(1.0, min(z_max, (VW / S0) / max(1, hi - lo)))
     vh = VH / (S0 * z); top_need = min((BTOP if is_big(e["who"]) else DTOP + 180) - e.get("lift", 0) for e in cast)   # whole body + crown inside
     cy = min(1480 + 60 - vh / 2, max(top_need - 40 + vh / 2, 830))
     return ((lo + hi) / 2, cy, z)
 def closeup(e, cast, zs=(2.6, 2.8, 3.0, 3.3, 3.6, 3.9)):
+    if FULL and zs[0] == 2.6: zs = (2.0, 2.2, 2.4, 2.6, 2.8, 3.0)      # poori screen mein kirdaar pehle se bade; mukut/sir kate nahi
     big = is_big(e["who"]); u, hy = (U_B, HEAD_B) if big else (U_H, HEAD_H)
     sx, sb = e["x"], half_w(e["who"])
     if e.get("lie"): sx, sb, hy = e["x"] + LIE_HEAD_DX, 100, 1480 - 150     # head of a lying person: left end of the body, near the ground
@@ -359,7 +366,7 @@ def closeup(e, cast, zs=(2.6, 2.8, 3.0, 3.3, 3.6, 3.9)):
             else: lo = max(lo, o["x"] + ob + hw)             # neighbour on the left fully out
         if lo <= hi:
             cx = min(max(sx, lo), hi)
-            cy = hy + 0.17 * vh                        # eyes near the upper third
+            cy = hy + (0.27 if FULL else 0.17) * vh      # eyes near the upper third (poori screen mein upar ka sawaal/patta bhi hai: sir neeche)
             cy = max(cy, hy - 1.75 * u + vh / 2)       # headroom: a forehead of space above crown / jata
             return (cx, cy, z)
     return None
@@ -503,6 +510,23 @@ body{background:#000}
 #t2 b{display:inline-block;color:#ffcf3a;text-shadow:0 0 24px #ff9a00,0 0 50px #ff6a00}
 #logo{position:absolute;right:56px;top:246px;width:104px;height:104px;border-radius:50%%}
 """
+FULL_CSS = """
+#win{left:0;top:0;width:1080px;height:1920px;background:#1a0f0a}
+#tint{width:1080px;height:1920px}
+#frame,#t1{display:none}
+#grad{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;background:linear-gradient(180deg,rgba(20,8,4,.62) 0%,rgba(20,8,4,0) 17%,rgba(20,8,4,0) 58%,rgba(20,8,4,.72) 100%)}
+#t2{top:64px;text-shadow:0 4px 0 #3a1408,0 0 18px #000}
+#logo{right:40px;top:170px;width:92px;height:92px}
+.srcp{top:176px}
+.chip{top:250px;left:40px}
+.name{top:1330px;font-size:46px;text-shadow:0 3px 0 #2a0f06,0 0 14px #000}
+.chunk{top:1400px;font-size:84px;line-height:1.2;-webkit-text-stroke:9px #22100a;paint-order:stroke fill;text-shadow:0 5px 0 #22100a,0 0 20px #000}
+.w{opacity:.45}
+.w.key{color:#ffd23a;text-shadow:0 5px 0 #22100a,0 0 24px #ff9a00}
+#sub{top:1640px}
+#finger{top:1689px}
+.fgp{pointer-events:none}
+"""
 doc = f"""<!DOCTYPE html>
 <html><head><meta charset="utf-8">
 <style>{CSS % {"nm": nm, "qfs": QFS}}
@@ -528,6 +552,7 @@ doc = f"""<!DOCTYPE html>
 #bell{{position:absolute;left:684px;top:18px;width:64px;height:64px;border-radius:50%;background:#3a3a40}}
 #bell svg{{position:absolute;left:13px;top:12px;width:38px;height:40px}}
 #finger{{position:absolute;left:669px;top:1511px;width:70px;height:100px;opacity:0}}
+{FULL_CSS if FULL else ''}
 </style></head>
 <body>
 <div id="root" data-composition-id="root" data-width="1080" data-height="1920" data-start="0" data-duration="{END}">
@@ -537,6 +562,7 @@ doc = f"""<!DOCTYPE html>
   <div class="lay" id="qbox"><img src="assets/q_glow.png"><div>?</div></div>
  </div><div id="tint"></div></div>
  <img id="frame" src="assets/frame_b3.png">
+ {'<div id="grad"></div>' if FULL else ''}
  <div id="t1">{html.escape(EPI.get("SERIES", "रामायण"))} · {EPI.get("PART_WORD", "भाग")} {EPI["BHAG"]}</div>
  <div id="t2">{html.escape(Q)}<b>?</b></div>
  <img id="logo" src="assets/katha_chitra_logo.png">

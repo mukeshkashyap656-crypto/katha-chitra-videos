@@ -308,6 +308,44 @@ for bx, by, sc in ((40, 60, 1.0), (140, 30, 0.8), (230, 75, 0.9)):
     c.set_source_rgb(0.25, 0.18, 0.12); c.set_line_width(6 * sc); c.stroke()
 s.write_to_png(f"{OUT}/birds.png")
 
+# ---------------- aage ki parat (naya style, STYLE "full"): khambe + haar / patte; sirf ye kinaron par, beech khaali ----------------
+import math
+def _line_fill(c, fill, w=7, line="#3a1a08"):
+    c.set_source_rgb(*fill); c.fill_preserve(); c.set_source_rgb(*[int(line[i:i + 2], 16) / 255 for i in (1, 3, 5)]); c.set_line_width(w); c.stroke()
+def fg_temple():
+    s, c = surf(1360, 1660)
+    for cx in (200, 1160):
+        c.rectangle(cx - 52, 110, 104, 1440); _line_fill(c, (0.94, 0.69, 0.13))
+        c.rectangle(cx - 52, 110, 26, 1440); c.set_source_rgba(0.75, 0.45, 0.05, 0.55); c.fill()
+        for yy in range(260, 1450, 220):
+            c.rectangle(cx - 60, yy, 120, 26); _line_fill(c, (0.78, 0.16, 0.14), 6)
+        c.rectangle(cx - 82, 40, 164, 90); _line_fill(c, (0.78, 0.16, 0.14))
+        c.rectangle(cx - 68, 0, 136, 50); _line_fill(c, (0.94, 0.69, 0.13))
+        c.rectangle(cx - 80, 1550, 160, 110); _line_fill(c, (0.78, 0.16, 0.14))
+    n = 15                                           # genda phool ka haar: do khambon ke beech jhulta hua
+    for i in range(n + 1):
+        u = i / n; x = 200 + 960 * u; y = 150 + 120 * math.sin(math.pi * u)
+        c.arc(x, y, 26, 0, 6.3); _line_fill(c, (0.97, 0.55, 0.10) if i % 2 else (0.99, 0.74, 0.12), 5)
+        c.arc(x, y, 9, 0, 6.3); c.set_source_rgb(0.62, 0.2, 0.05); c.fill()
+    s.write_to_png(f"{OUT}/fg_temple.png")
+def fg_nature():
+    s, c = surf(1360, 1660)
+    for sx, dirn in ((150, 1), (1210, -1)):
+        for k in range(7):                           # upar se latakte patte
+            a_ = dirn * (0.25 + 0.16 * k); x = sx + dirn * k * 34; y = -20
+            c.save(); c.translate(x, y); c.rotate(a_); c.scale(1, 1)
+            c.move_to(0, 0); c.curve_to(60, 90, 50, 250 + 40 * (k % 3), 0, 330 + 30 * (k % 2)); c.curve_to(-50, 250, -60, 90, 0, 0)
+            _line_fill(c, (0.12, 0.42, 0.24) if k % 2 else (0.18, 0.55, 0.30), 6); c.restore()
+        for k in range(9):                           # neeche ghaas ke gucche
+            x = sx + dirn * (k * 30 - 60); base = 1660
+            c.move_to(x - 22, base); c.curve_to(x - 10, base - 90, x + dirn * 12, base - 150 - 14 * (k % 4), x + dirn * 26, base - 170 - 10 * (k % 3))
+            c.curve_to(x + 22, base - 100, x + 30, base - 40, x + 24, base); _line_fill(c, (0.20, 0.60, 0.28), 5)
+        for k in range(3):
+            fx = sx + dirn * (k * 62 - 10); fy = 1560 - 22 * k
+            c.arc(fx, fy, 24, 0, 6.3); _line_fill(c, (0.88, 0.20, 0.20), 5); c.arc(fx, fy, 8, 0, 6.3); c.set_source_rgb(1, 0.85, 0.2); c.fill()
+    s.write_to_png(f"{OUT}/fg_nature.png")
+fg_temple(); fg_nature()
+
 # ---------------- voices: same loudness, short pauses, mouth shapes from the sound ----------------
 z = zipfile.ZipFile(os.environ["VOICE_ZIP"]); z.extractall(f"{B}/audio2")
 words = json.load(open(f"{B}/audio2/words.json"))
