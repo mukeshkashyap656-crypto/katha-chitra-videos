@@ -23,3 +23,15 @@ Sirf ANDAAZ seekho. Us channel ka naam, logo, handle ya uske kirdaar kabhi mat l
 ## Jahan lagana hai (kaam baaki)
 - tools/engine: set ko parat-wale (aage/beech/peeche) banana, kamera chalna (zoom/pan/parallax), naam chip, granth patta, shabd-highlight subtitle.
 - Naye kirdaar (bhagwan, devi, rishi, bhakt) ka roop pehle tay karna (BODY.md / character bible), phir banana.
+
+## Tasveerein (seekhne ke liye): `style_ref/`
+- `reference_18_frames.jpg` — reference video ke 18 frame (har 10 sec). `reference_3_close_frames.jpg` — 3 bade frame (set, kirdaar, subtitle). `reference_12_sec_flow.jpg` — 12 sec ka flow (0.5 sec ke frame, kamera kaise chalta hai).
+- `hamara_abhi_ka_look_Bhag9.jpg` — hamara abhi ka look (Bhag 9) taaki farak dikhe.
+
+## Reference aur hamare mein farak (2 Dec 2026, dono tasveer dekh kar)
+1. Reference POORI screen (1080x1920) bharta hai, koi sajaawati frame/dibba nahi; hamare mein bada frame + chhoti khidki (kirdaar chhote).
+2. Reference mein kirdaar screen ki aadhi se zyada oonchai lete hain (kamar se upar bade); hamare 25% ke aas-paas.
+3. Reference mein set ki 3 parat: aage khamba/mehraab/patte, beech mein kirdaar, peeche pahaad/ped/mandir/aasmaan. Hamare mein ek hi samtal tasveer.
+4. Reference mein subtitle tasveer ke upar (neeche), mote safed akshar, bola jaane wala shabd peela; koi alag dibba nahi. Hamare mein alag gehra dibba.
+5. Reference mein naam ka chip kirdaar ke upar uske saath; granth ka hawala upar patte mein.
+Isliye engine ko naya mod chahiye: episode.json mein `"STYLE": "full"` (poori screen, bade kirdaar, 3 parat ka set, subtitle tasveer ke upar). Purana mod (`STYLE` na ho) jaisa hai waisa chalta rahe, taaki purane episode na bigdein. Helper ko engine badalne ki azadi hai (CLAUDE.md "Code ki azadi"); naye mod ki jaanch pehle ek chhote test episode par karo.
