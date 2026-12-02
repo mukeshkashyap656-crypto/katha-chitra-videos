@@ -42,6 +42,13 @@ if item and item.get("source") == "serial1987":   # serial wale bhaag par Valmik
                "👉 कमेंट करें: जय श्री राम 🚩\n🔔 Follow करें — रोज़ शाम 7 बजे रामायण का नया भाग!\n\n"
                "#ramayan #ramayankatha #jaishriram #ramayanshorts #kathachitra")
     tags[0] = "ramayan katha"
+if item and item.get("source") == "topic":   # naya topic: tyohar/bhagwan ki kahani, Ramayan ka naam kahin nahi (2 Dec 2026)
+    granth = item.get("granth", "पुराण")
+    tg = [x for x in item.get("tags", []) if x]
+    caption = (f"🎬 {item.get('topic', '')}\n{question} 😱\n\n{first}\n\n📖 {granth}\n"
+               "👉 कमेंट में अपने भगवान का नाम लिखिए 🙏\n🔔 Follow करें — रोज़ शाम 7 बजे नई कथा!\n\n"
+               + " ".join("#" + x.replace(" ", "") for x in tg) + " #kathachitra #shorts #bhakti")
+    tags = tg + ["katha chitra", "hindu katha", "bhakti shorts", "pauranik katha"]
 eps = json.load(open("episodes.json", encoding="utf-8"))
 old = eps.get(bhag, {})
 if old.get("status") == "posted" or old.get("youtube_id") or old.get("instagram_id"):
