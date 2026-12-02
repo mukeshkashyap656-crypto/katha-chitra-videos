@@ -1,5 +1,7 @@
 # Katha Chitra — Niyam ki Kitaab (Ramayan videos)
 
+> Naya style (2 Dec 2026, owner ka hukm): ab se SAARE videos `STYLE_NAYA.md` ke andaaz mein (gehra 3D-jaisa set, chalta kamera, bade bhaav, naam/granth chip, shabd-highlight subtitle). Ye style ke liye sabse upar maano.
+
 Ye file kisi bhi AI (Gemini, DeepSeek, ChatGPT, Claude...) ko do aur bolo:
 **"Is file ke saare niyam maan kar kaam karo."**
 
