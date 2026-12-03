@@ -17,8 +17,14 @@ def now_ist():
     return datetime.datetime.now(IST)
 
 
-def at_seven(day):
-    return datetime.datetime.combine(day, POST_TIME, IST)
+def at_seven(day, hhmm="19:00"):
+    h, m = (int(x) for x in (hhmm or "19:00").split(":"))
+    return datetime.datetime.combine(day, datetime.time(h, m), IST)
+
+
+def slot_of(e):
+    """Is episode ka post-samay: episodes.json ka "time" (jaise "09:00"), na ho to shaam 7 baje."""
+    return at_seven(episode_day(e), e.get("time") or "19:00")
 
 
 def save(eps, msg):
@@ -47,7 +53,7 @@ def pending(eps):
 
 def youtube_early(m, eps, k, e, now, dry):
     """YouTube upload. True = theek."""
-    slot = at_seven(episode_day(e))
+    slot = slot_of(e)
     checked, vid = post_youtube.find_existing(m, e["title"])
     if not checked:
         print(f"Bhag {k}: channel ki list nahi mili, dohri video se bachne ke liye upload roka")
@@ -115,7 +121,7 @@ def main():
 
     def clock():
         if a.dry_run and a.date:
-            return at_seven(datetime.date.fromisoformat(a.date)) - datetime.timedelta(hours=6)
+            return at_seven(datetime.date.fromisoformat(a.date)) - datetime.timedelta(hours=11)
         return now_ist()
 
     failed = []
@@ -129,27 +135,30 @@ def main():
     # 2) 7 baje wala kaam paas ho to ruko
     if not a.dry_run:
         now = now_ist()
-        slot = at_seven(now.date())
-        due_today = any(
-            (e.get("youtube_pending") and episode_day(e) == now.date()) or
-            (e.get("youtube_id") and not e.get("instagram_id")
-             and episode_day(e) + datetime.timedelta(days=1) == now.date())
-            for _, e in pending(eps))
-        wait = (slot - now).total_seconds()
-        if due_today and 0 < wait <= MAX_WAIT:
-            print(f"7 baje tak {int(wait // 60)} minute ruk rahe hain")
+        waits = []
+        for _, e in pending(eps):
+            sl = slot_of(e)
+            if e.get("youtube_pending") and episode_day(e) == now.date():
+                waits.append((sl - now).total_seconds())
+            if (e.get("youtube_id") and not e.get("instagram_id")
+                    and episode_day(e) + datetime.timedelta(days=1) == now.date()):
+                waits.append((sl + datetime.timedelta(days=1) - now).total_seconds())
+        waits = [w for w in waits if 0 < w <= MAX_WAIT]
+        if waits:
+            wait = min(waits)
+            print(f"post ke samay tak {int(wait // 60)} minute ruk rahe hain")
             time.sleep(wait + 20)
 
     # 3) YouTube public pakka karo, aur 1 din purane bhaag Instagram par
     for k, e in pending(eps):
         now = clock()
-        if e.get("youtube_pending") and now >= at_seven(episode_day(e)) and not a.dry_run:
+        if e.get("youtube_pending") and now >= slot_of(e) and not a.dry_run:
             if post_youtube.make_public(client(), e["youtube_id"]):
                 e.pop("youtube_pending", None)
                 save(eps, f"Bhag {k}: YouTube par public")
             else:
                 failed.append(f"Bhag {k}: YouTube public nahi hua")
-        ig_due = at_seven(episode_day(e) + datetime.timedelta(days=1))
+        ig_due = slot_of(e) + datetime.timedelta(days=1)
         if e.get("youtube_id") and not e.get("youtube_pending") and not e.get("instagram_id") and now >= ig_due:
             if not instagram(eps, k, e, a.dry_run):
                 failed.append(f"Bhag {k}: Instagram")

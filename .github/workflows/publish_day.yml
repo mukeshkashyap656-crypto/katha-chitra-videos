@@ -4,6 +4,7 @@ name: publish-day
 # GitHub ki ghadi aksar 1 ghanta tak der se chalti hai, isliye kai ghadiyan hain.
 on:
   schedule:
+    - cron: '37 2 * * *'   # 08:07 IST - subah 9 baje wale (ravivaar) ka upload + schedule
     - cron: '7 5 * * *'    # 10:37 IST - upload + schedule
     - cron: '7 8 * * *'    # 13:37 IST - dobara koshish
     - cron: '7 12 * * *'   # 17:37 IST - 7 baje tak rukkar Instagram / public jaanch

@@ -34,12 +34,12 @@ title = question + suffix
 if len(title) > 100:
     title = question[: max(10, 100 - len(suffix) - 1)] + "…" + suffix
 caption = (f"🎬 रामायण भाग {bhag} (वाल्मीकि रामायण)\n{question} 😱\n\n{first}\n\n📖 वाल्मीकि रामायण (बालकाण्ड) | भाग {bhag}\n"
-           "👉 कमेंट करें: जय श्री राम 🚩\n🔔 Follow करें — रोज़ शाम 7 बजे रामायण का नया भाग!\n\n"
+           "👉 कमेंट करें: जय श्री राम 🚩\n🔔 Follow करें — हर रविवार सुबह 9 और शाम 7 बजे रामायण के नए भाग!\n\n"
            "#ramayan #valmikiramayan #jaishriram #ramayanshorts #kathachitra")
 tags = ["valmiki ramayan", "ramayana facts", "ramayan story", "ramayan in hindi", "jai shri ram", "katha chitra", "ramayan shorts", f"ramayan bhag {bhag}"]
 if item and item.get("source") == "serial1987":   # serial wale bhaag par Valmiki ka naam nahi
     caption = (f"🎬 रामायण भाग {bhag}\n{question} 😱\n\n{first}\n\n📖 रामायण कथा | भाग {bhag}\n"
-               "👉 कमेंट करें: जय श्री राम 🚩\n🔔 Follow करें — रोज़ शाम 7 बजे रामायण का नया भाग!\n\n"
+               "👉 कमेंट करें: जय श्री राम 🚩\n🔔 Follow करें — हर रविवार सुबह 9 और शाम 7 बजे रामायण के नए भाग!\n\n"
                "#ramayan #ramayankatha #jaishriram #ramayanshorts #kathachitra")
     tags[0] = "ramayan katha"
 if item and item.get("source") == "topic":   # naya topic: tyohar/bhagwan ki kahani, Ramayan ka naam kahin nahi (2 Dec 2026)
@@ -55,6 +55,6 @@ if old.get("status") == "posted" or old.get("youtube_id") or old.get("instagram_
     print(f"Bhag {bhag} pehle se post ho chuka hai, kuch nahi badla")
 else:
     eps[bhag] = {"file": "videos/" + vname, "size": size, "cover": cover, "title": title, "caption": caption,
-                 "tags": tags, "date": date, "auto": True, "status": "ready"}
+                 "tags": tags, "date": date, "time": (item or {}).get("time", "19:00"), "auto": True, "status": "ready"}
     json.dump(eps, open("episodes.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Bhag {bhag} tayyar: {vname}, post tithi {date} (shaam 7 baje IST)")
