@@ -288,6 +288,17 @@ def bg_kurukshetra(file):
 BG_FUNCS = {"morning": bglib.bg_morning, "divine": bglib.bg_divine, "cloudvan": bglib.bg_cloudvan,
             "ghorvan": lambda f: bglib.forest(f), "ashram": bg_ashram, "ashram_soona": lambda f: bg_ashram(f, kund=False), "river": bg_river, "palace": bg_palace, "kurukshetra": bg_kurukshetra}
 
+def _plate(name, fallback):
+    """3D set se bani tasveer (tools/engine/plates/<name>.png, banane ka tareeka make_plate.py) ho to wahi background; nahi to purana banaya hua."""
+    def f(file):
+        pth = os.path.join(HERE, "plates", name + ".png")
+        if os.path.exists(pth):
+            import shutil; shutil.copy(pth, f"{OUT}/{file}.png")
+        else:
+            fallback(file)
+    return f
+BG_FUNCS["divine"] = _plate("hall", BG_FUNCS["divine"])
+
 # ---------------- what has to be drawn (from the shot list) ----------------
 for bg in sorted({sh["bg"] for sh in EPI["SHOTS"]} | {EPI["COVER"]["bg"]}):
     BG_FUNCS[bg](f"bg_{bg}")

@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script></head><body>
+<script type="module">
+// Mehel/mandir ka haal: 3D set se ek tasveer (plate) banti hai. Dekho make_plate.py. Kirdaar iske upar 2D rakhe jaate hain.
+import * as THREE from 'three';
+const W=1360,H=1660;
+const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H); r.setPixelRatio(2); document.body.appendChild(r.domElement);
+r.shadowMap.enabled=true; r.shadowMap.type=THREE.PCFSoftShadowMap; r.outputColorSpace=THREE.SRGBColorSpace;
+const sc=new THREE.Scene(); sc.fog=new THREE.Fog(0xf3c796,40,140);
+const cam=new THREE.PerspectiveCamera(40,W/H,0.1,300); cam.position.set(0,2.4,11); cam.lookAt(0,2.4,0);
+function cv(w,h,f){const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t}
+const M=(o)=>new THREE.MeshStandardMaterial(Object.assign({roughness:.6,metalness:0},o));
+const gold=M({color:0xf2b72a,roughness:.35,metalness:.35}), gold2=M({color:0xd99a1c,roughness:.5,metalness:.3}), cream=M({color:0xf7ead0}), white=M({color:0xfbf3e0,roughness:.7}), red=M({color:0xc3262e}), teal=M({color:0x1f8a8a});
+const box=(w,h,d,m,x,y,z,p=sc)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;p.add(o);return o};
+// aasmaan (door)
+const sky=cv(512,1024,(g,w,h)=>{const gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,'#5d58a8');gr.addColorStop(.35,'#e8808a');gr.addColorStop(.62,'#f9c58e');gr.addColorStop(1,'#fde8b4');g.fillStyle=gr;g.fillRect(0,0,w,h);
+ for(const [x,y,s,a] of [[110,330,70,.8],[390,250,90,.85],[300,470,60,.7],[70,560,50,.6],[430,610,55,.6]]){g.fillStyle=`rgba(255,244,230,${a})`;for(let k=0;k<5;k++){g.beginPath();g.ellipse(x+k*s*.42-s*.8,y+Math.sin(k*1.7)*10,s*.5,s*.27,0,0,7);g.fill()}}});
+const skyM=new THREE.Mesh(new THREE.PlaneGeometry(220,330),new THREE.MeshBasicMaterial({map:sky,fog:false})); skyM.position.set(0,50,-90); sc.add(skyM);
+// door ke pahad aur mandir
+for(let i=0;i<14;i++){const c=new THREE.Mesh(new THREE.ConeGeometry(6+Math.random()*7,6+Math.random()*7,5),new THREE.MeshStandardMaterial({color:new THREE.Color().setHSL(.78,.25,.55-Math.random()*.1),flatShading:true}));c.position.set(-60+i*9+Math.random()*4,3,-70-Math.random()*8);sc.add(c)}
+for(let i=0;i<36;i++){const x=(Math.random()-.5)*50,z=-40-Math.random()*20;const t=new THREE.Group();const tr=new THREE.Mesh(new THREE.CylinderGeometry(.2,.3,2.4,6),M({color:0x7a4326}));tr.position.y=1.2;t.add(tr);const cr=new THREE.Mesh(new THREE.IcosahedronGeometry(2+Math.random()*1.2,0),new THREE.MeshStandardMaterial({color:new THREE.Color().setHSL(.28+Math.random()*.06,.5,.34),flatShading:true}));cr.position.y=3.8;t.add(cr);t.position.set(x,-.5,z);sc.add(t)}
+{const tw=new THREE.Group();for(let i=0;i<6;i++){const b=new THREE.Mesh(new THREE.BoxGeometry(5-i*.7,1.3,5-i*.7),M({color:i%2?0xf2b72a:0xf7ead0}));b.position.y=.65+i*1.3;tw.add(b)}const sp=new THREE.Mesh(new THREE.ConeGeometry(1.2,2.2,8),gold);sp.position.y=9;tw.add(sp);tw.position.set(8,0,-45);sc.add(tw)}
+// peechhe ki deewar + bada mehraab
+const WALLZ=-19;
+const wallTex=cv(512,512,(g,w,h)=>{g.fillStyle='#f4e2bb';g.fillRect(0,0,w,h);g.strokeStyle='rgba(190,140,70,.35)';g.lineWidth=2;for(let i=0;i<8;i++){g.strokeRect(i*64+6,6,52,500)}});wallTex.wrapS=wallTex.wrapT=THREE.RepeatWrapping;wallTex.repeat.set(4,2);
+const wallM=new THREE.MeshStandardMaterial({map:wallTex,roughness:.8});
+// deewar ke teen tukde (beech mein khula mehraab)
+box(12,26,1,wallM,-11,9,WALLZ); box(12,26,1,wallM,11,9,WALLZ); box(10,9,1,wallM,0,17.5,WALLZ);
+// mehraab ka frame
+for(const s of [-1,1]){box(1.5,13,1.8,gold,s*5.4,6.5,WALLZ+.2)}
+{const ar=new THREE.Mesh(new THREE.TorusGeometry(5.4,.75,16,64,Math.PI),gold);ar.position.set(0,9.4,WALLZ+.2);ar.castShadow=true;sc.add(ar);const ar2=new THREE.Mesh(new THREE.TorusGeometry(4.5,.25,12,64,Math.PI),red);ar2.position.set(0,9.4,WALLZ+.9);sc.add(ar2)}
+box(15,1.8,2,gold,0,16.6,WALLZ+.3);
+for(let i=0;i<11;i++){const d=new THREE.Mesh(new THREE.OctahedronGeometry(.34),M({color:0xffffff,roughness:.15,metalness:.2}));d.position.set(-6+i*1.2,16.6,WALLZ+1.4);sc.add(d)}
+// surya-chakra (sajaawat)
+{const g=new THREE.Group();const disc=new THREE.Mesh(new THREE.CylinderGeometry(2.6,2.6,.4,48),M({color:0xe8a626}));disc.rotation.x=Math.PI/2;g.add(disc);const d2=new THREE.Mesh(new THREE.CylinderGeometry(1.7,1.7,.5,48),M({color:0xd8343a}));d2.rotation.x=Math.PI/2;g.add(d2);
+ for(let i=0;i<14;i++){const a=i/14*Math.PI*2;const p=new THREE.Mesh(new THREE.ConeGeometry(.42,1.6,4),M({color:i%2?0xf2c230:0xd8343a}));p.position.set(Math.cos(a)*3.6,Math.sin(a)*3.6,0);p.rotation.z=a-Math.PI/2;g.add(p)}
+ g.position.set(0,21,WALLZ+.8);sc.add(g)}
+// farsh
+const fl=cv(512,512,(g,w,h)=>{for(let i=0;i<8;i++)for(let j=0;j<8;j++){g.fillStyle=(i+j)%2?'#f6e2b4':'#ecd09a';g.fillRect(i*64,j*64,64,64);g.strokeStyle='#c8964e';g.lineWidth=3;g.strokeRect(i*64,j*64,64,64);g.fillStyle='rgba(200,120,50,.35)';g.beginPath();g.arc(i*64+32,j*64+32,8,0,7);g.fill()}});
+fl.wrapS=fl.wrapT=THREE.RepeatWrapping; fl.repeat.set(7,12);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(30,52),new THREE.MeshStandardMaterial({map:fl,roughness:.55,metalness:.05})); floor.rotation.x=-Math.PI/2; floor.position.set(0,0,-10); floor.receiveShadow=true; sc.add(floor);
+const cp=new THREE.Mesh(new THREE.PlaneGeometry(3.6,52),M({color:0xb5222c,roughness:.85})); cp.rotation.x=-Math.PI/2; cp.position.set(0,.012,-10); cp.receiveShadow=true; sc.add(cp);
+for(const s of [-1,1]){const b=new THREE.Mesh(new THREE.PlaneGeometry(.22,52),M({color:0xf2c230}));b.rotation.x=-Math.PI/2;b.position.set(s*1.9,.02,-10);sc.add(b)}
+// rangoli
+{const rg=new THREE.Mesh(new THREE.CircleGeometry(2.4,48),new THREE.MeshBasicMaterial({map:cv(256,256,(g,w,h)=>{g.translate(128,128);const cols=['#e8453c','#f6c32e','#fff','#2a9d8f'];for(let k=0;k<4;k++){g.fillStyle=cols[k];for(let i=0;i<12;i++){g.rotate(Math.PI/6);g.beginPath();g.ellipse(0,-(110-k*24),14-k*2,26-k*4,0,0,7);g.fill()}}}),transparent:true}));rg.rotation.x=-Math.PI/2;rg.position.set(0,.03,-6);sc.add(rg)}
+// khambe
+function pillar(x,z,hgt=11){const g=new THREE.Group();
+ const sh=new THREE.Mesh(new THREE.CylinderGeometry(.5,.55,hgt,28),white);sh.position.y=hgt/2+.3;sh.castShadow=true;sh.receiveShadow=true;g.add(sh);
+ for(let i=0;i<12;i++){const fl=new THREE.Mesh(new THREE.BoxGeometry(.05,hgt-.6,.05),M({color:0xe7d8b8}));const a=i/12*Math.PI*2;fl.position.set(Math.cos(a)*.52,hgt/2+.3,Math.sin(a)*.52);g.add(fl)}
+ const b=new THREE.Mesh(new THREE.CylinderGeometry(.95,1.05,.6,28),gold);b.position.y=.3;b.castShadow=true;g.add(b);
+ const b2=new THREE.Mesh(new THREE.CylinderGeometry(.7,.9,.35,28),gold2);b2.position.y=.78;g.add(b2);
+ const c=new THREE.Mesh(new THREE.CylinderGeometry(1.1,.6,.9,28),gold);c.position.y=hgt+.6;c.castShadow=true;g.add(c);
+ const c2=new THREE.Mesh(new THREE.BoxGeometry(2.4,.5,2.4),gold2);c2.position.y=hgt+1.25;g.add(c2);
+ for(const y of [2,hgt-1.2]){const rg=new THREE.Mesh(new THREE.TorusGeometry(.56,.1,10,28),gold);rg.rotation.x=Math.PI/2;rg.position.y=y;g.add(rg)}
+ g.position.set(x,0,z);sc.add(g)}
+for(const z of [-3,-10]){pillar(-5.6,z,12);pillar(5.6,z,12)}
+// chhat ki patti aur latakte jhande / mala
+box(12.4,1,20,M({color:0xe9a926}),0,13.4,-8); 
+for(const z of [-3,-10]){for(let k=0;k<21;k++){const u=k/20,x=-5.6+u*11.2,y=11.2-Math.sin(u*Math.PI)*1.8;const m=new THREE.Mesh(new THREE.SphereGeometry(.2,12,12),M({color:k%2?0xf5c52b:0xd9342b,roughness:.4}));m.position.set(x,y,z);m.castShadow=true;sc.add(m)}}
+for(const z of [-3,-10]){for(const s of [-1,1]){for(let k=0;k<6;k++){const m=new THREE.Mesh(new THREE.SphereGeometry(.17,10,10),M({color:k%2?0xf5c52b:0xd9342b}));m.position.set(s*5.6,10.2-k*.45,z+.7);sc.add(m)}}}
+// diye (deep) farsh par
+for(const [x,z] of [[-3.6,-4],[3.6,-4],[-3.6,-9],[3.6,-9]]){const d=new THREE.Mesh(new THREE.CylinderGeometry(.25,.18,.18,16),M({color:0xc27a2a}));d.position.set(x,.1,z);sc.add(d);const f=new THREE.Mesh(new THREE.SphereGeometry(.14,12,12),new THREE.MeshBasicMaterial({color:0xffe27a}));f.scale.set(.7,1.5,.7);f.position.set(x,.4,z);sc.add(f);const gl=new THREE.PointLight(0xffb040,6,6);gl.position.set(x,.6,z);sc.add(gl)}
+// roshni
+sc.add(new THREE.AmbientLight(0xfff0d8,1.05)); const dl=new THREE.DirectionalLight(0xfff0c8,2.4);dl.position.set(-8,14,10);dl.castShadow=true;dl.shadow.mapSize.set(2048,2048);Object.assign(dl.shadow.camera,{left:-25,right:25,top:25,bottom:-25,near:1,far:70});sc.add(dl);
+const hl=new THREE.HemisphereLight(0xffe2b0,0xc27a50,.6);sc.add(hl);
+// mehraab ke peechhe chamak
+{const gl=new THREE.Mesh(new THREE.PlaneGeometry(18,18),new THREE.MeshBasicMaterial({map:cv(256,256,(g,w,h)=>{const gr=g.createRadialGradient(128,128,10,128,128,128);gr.addColorStop(0,'rgba(255,245,200,.55)');gr.addColorStop(1,'rgba(255,210,120,0)');g.fillStyle=gr;g.fillRect(0,0,w,h)}),transparent:true,fog:false,depthWrite:false}));gl.position.set(0,8,-23);sc.add(gl)}
+window.draw=()=>{r.render(sc,cam)}; window.draw(); window.ready=true;
+</script></body></html>
