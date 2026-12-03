@@ -749,9 +749,6 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         for _s in (-1, 1):
             face(ctx, c, hx + _s * 0.62 * u, hy + 0.03 * u, u * 0.86, "X", False, emo, 0.0, _s)
     face(ctx, c, hx, hy, u, mouth, blink, emo, look, turn)
-    if c.get("third_eye"):                         # Shiv ki teesri aankh (khadi, laal)
-        ellipse(ctx, hx, hy - 0.2 * u, 0.034 * u, 0.085 * u); fill_stroke(ctx, "#d0261f", 2.5)
-        ctx.arc(hx, hy - 0.2 * u, 0.012 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.fill()
     if c.get("fangs"):                             # bahar nikle daant
         for _s in (-1, 1):
             poly(ctx, [(hx + _s * 0.045 * u, hy + 0.285 * u), (hx + _s * 0.105 * u, hy + 0.285 * u), (hx + _s * 0.075 * u, hy + 0.37 * u)]); fill_stroke(ctx, "#ffffff", 2)
@@ -780,6 +777,9 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         for s_ in (-1, 1):  # locks falling behind ears
             ctx.move_to(hx + s_ * 0.4 * u, hy - 0.05 * u); ctx.curve_to(hx + s_ * 0.5 * u, hy + 0.3 * u, hx + s_ * 0.46 * u, hy + 0.6 * u, hx + s_ * 0.52 * u, hy + 0.9 * u)
             ctx.set_source_rgb(*OL); ctx.set_line_width(0.1 * u + 6); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc(jc)); ctx.set_line_width(0.1 * u); ctx.stroke()
+    if c.get("third_eye"):                         # Shiv ki teesri aankh (khadi, laal)
+        ellipse(ctx, hx, hy - 0.22 * u, 0.04 * u, 0.095 * u); fill_stroke(ctx, "#d0261f", 2.5)
+        ctx.arc(hx, hy - 0.22 * u, 0.014 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.fill()
     if c.get("crown"):
         cy = hy - 0.36 * u
         poly(ctx, [(hx - 0.36 * u, cy + 0.08 * u), (hx - 0.4 * u, cy - 0.3 * u), (hx - 0.18 * u, cy - 0.15 * u), (hx, cy - 0.62 * u),

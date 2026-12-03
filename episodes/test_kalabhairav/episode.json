@@ -394,7 +394,7 @@
     {
      "who": "kalabhairav",
      "x": 800,
-     "pose": "raise",
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     }
@@ -530,5 +530,5 @@
    }
   ]
  },
- "VERSION": 2
+ "VERSION": 3
 }
