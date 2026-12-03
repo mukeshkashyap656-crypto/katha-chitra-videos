@@ -302,24 +302,6 @@
   },
   {
    "line": "n2",
-   "at_word": "पाँच",
-   "bg": "divine",
-   "mood": "wonder",
-   "cam": "speaker",
-   "cast": [
-    {
-     "who": "brahma",
-     "x": 680,
-     "pose": "stand",
-     "face": "firm",
-     "look": "auto",
-     "spin": true
-    }
-   ],
-   "show": "ब्रह्मा जी धीरे-धीरे घूमते हैं और उनके पाँचों सिर एक-एक कर दिखते हैं"
-  },
-  {
-   "line": "n2",
    "at_word": "खुद",
    "bg": "divine",
    "cam": "speaker",
@@ -609,5 +591,5 @@
    }
   ]
  },
- "VERSION": 8
+ "VERSION": 9
 }
