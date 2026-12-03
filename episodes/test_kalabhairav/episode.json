@@ -410,8 +410,8 @@
    "cast": [
     {
      "who": "kalabhairav",
-     "x": 450,
-     "pose": "angry",
+     "x": 400,
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     },
@@ -433,14 +433,14 @@
    "cam": "speaker",
    "cast": [
     {
-     "who": "kalabhairav",
-     "x": 450,
-     "pose": "angry",
+     "who": "kalabhairav2",
+     "x": 400,
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     },
     {
-     "who": "brahma",
+     "who": "brahma4",
      "x": 800,
      "pose": "stand",
      "face": "shock",
@@ -530,5 +530,5 @@
    }
   ]
  },
- "VERSION": 3
+ "VERSION": 4
 }
