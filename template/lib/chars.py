@@ -928,7 +928,7 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         ctx.set_source_rgb(*OL); ctx.set_line_width(0.06 * u + 5); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc("#5a3a1e")); ctx.set_line_width(0.06 * u); ctx.stroke()
         ctx.arc(kx, ky - 0.06 * u, 0.14 * u, math.pi, 0); ctx.set_source_rgb(*OL); ctx.set_line_width(4); ctx.stroke()
         ctx.arc(kx, ky - 0.18 * u, 0.11 * u, 0, 6.3); fill_stroke(ctx, c["skin"], 4)
-    if c.get("trishul") and prop != "none" and len(hands) > 1:
+    if c.get("trishul") and prop != "none" and len(hands) > 1 and part == "all":
         _prop_in_hand(ctx, "trishul", hands[1][0], hands[1][1], u, 1)
     if c.get("kapala") and prop != "none" and hands:
         _prop_in_hand(ctx, "kapala", hands[0][0], hands[0][1] + 0.05 * u, u, -1)
