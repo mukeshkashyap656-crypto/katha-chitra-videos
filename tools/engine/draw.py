@@ -364,6 +364,29 @@ def fg_nature():
     s.write_to_png(f"{OUT}/fg_nature.png")
 fg_temple(); fg_nature()
 
+def fx_dog():   # Bhairava ka vahan: kaala kutta (side se, daayein dekhta), laal phoolon ki mala
+    s, c = surf(420, 300)
+    K = (0.09, 0.08, 0.10)
+    def part(fn, w=6):
+        fn(); _line_fill(c, K, w)
+    for lx, up in ((92, 0), (150, 1), (262, 1), (320, 0)):      # chaar taangein
+        c.rectangle(lx - 15, 170 + 8 * up, 30, 100 - 8 * up); _line_fill(c, K if up else (0.16, 0.14, 0.17), 6)
+        c.rectangle(lx - 19, 262, 44, 20); _line_fill(c, K, 6)
+    c.move_to(70, 150); c.curve_to(60, 120, 90, 100, 130, 108); c.curve_to(230, 95, 320, 100, 345, 135)   # peeth ka ghera
+    c.curve_to(360, 190, 300, 215, 210, 212); c.curve_to(130, 215, 76, 200, 70, 150); _line_fill(c, K, 7)
+    c.move_to(76, 130); c.curve_to(40, 90, 22, 70, 14, 40); c.curve_to(34, 50, 62, 80, 96, 112); _line_fill(c, K, 6)   # poonchh
+    c.arc(348, 105, 64, 0, 6.3); _line_fill(c, K, 7)                                                     # sir
+    c.move_to(385, 95); c.curve_to(430, 98, 438, 140, 392, 146); c.curve_to(368, 140, 366, 108, 385, 95); _line_fill(c, K, 7)   # thuthni
+    c.arc(424, 108, 9, 0, 6.3); c.set_source_rgb(0.02, 0.02, 0.03); c.fill()
+    c.move_to(318, 66); c.curve_to(300, 20, 340, 6, 358, 52); c.curve_to(345, 66, 330, 70, 318, 66); _line_fill(c, (0.16, 0.12, 0.15), 6)   # kaan
+    c.arc(374, 92, 11, 0, 6.3); c.set_source_rgb(1, 0.95, 0.85); c.fill(); c.arc(377, 92, 6, 0, 6.3); c.set_source_rgb(0.8, 0.1, 0.05); c.fill()   # laal aankh
+    c.move_to(392, 140); c.line_to(400, 166); c.line_to(410, 140); c.set_source_rgb(1, 1, 1); c.fill_preserve(); c.set_source_rgb(0.1, 0.05, 0.06); c.set_line_width(3); c.stroke()  # daant
+    for i in range(7):                                                                                     # laal phool ki mala
+        x = 300 + i * 10; y = 150 + 14 * math.sin(i / 6 * math.pi)
+        c.arc(x, y, 11, 0, 6.3); _line_fill(c, (0.85, 0.12, 0.12), 3)
+    s.write_to_png(f"{OUT}/fx_dog.png")
+fx_dog()
+
 # ---------------- voices: same loudness, short pauses, mouth shapes from the sound ----------------
 z = zipfile.ZipFile(os.environ["VOICE_ZIP"]); z.extractall(f"{B}/audio2")
 words = json.load(open(f"{B}/audio2/words.json"))

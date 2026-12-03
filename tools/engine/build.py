@@ -277,6 +277,12 @@ for si, sh in enumerate(SHOTS):
                 sets.append(f'tl.set("#{cid}-{prev}",{{opacity:0}},{f / FPS:.3f});tl.set("#{cid}-{s_}",{{opacity:1}},{f / FPS:.3f});'); prev = s_
         if p["pose"] == "walk":
             moves.append(f'tl.fromTo("#{cid}",{{x:0}},{{x:{e["to_x"] - e["x"]},duration:{(t1 - t0) * 0.9:.3f},ease:"none",immediateRender:false}},{t0:.3f});')
+    for _ci, _e in enumerate(sh.get("cast", [])):      # Bhairava ke saath kaala kutta (vahan)
+        if str(_e["who"]).startswith("kalabhairav"):
+            _dxl = max(20, _e["x"] - 250 - 130)
+            html_c.append(f'<img id="s{si}dog" src="assets/fx_dog.png" style="position:absolute;left:{_dxl:.0f}px;top:1290px;width:260px;height:186px;">')
+            if _e.get("pose") == "walk":
+                moves.append(f'tl.fromTo("#s{si}dog",{{x:0}},{{x:{_e["to_x"] - _e["x"]},duration:{(t1 - t0) * 0.9:.3f},ease:"none",immediateRender:false}},{t0:.3f});')
     layers.append(f'<div class="lay shot" id="shot{si}" style="opacity:{1 if si == 0 else 0}"><img class="wfull" src="assets/bg_{sh["bg"]}.png">{"".join(html_c)}</div>')
 
 # ---------- fx: astra (glowing arrow) with result, rain ----------

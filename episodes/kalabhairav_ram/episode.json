@@ -102,7 +102,6 @@
    "lower": "#f6f0e2",
    "hem": "#d9a21c",
    "bare": true,
-   "crown": true,
    "beardlen": 1.6,
    "mala": true,
    "age": 3,
@@ -111,7 +110,10 @@
     "L": "veda",
     "R": "mala"
    },
-   "heads": 5
+   "heads": 5,
+   "jatabun": "#f4f1ea",
+   "ajina": "#d8b07a",
+   "jewel": true
   },
   "brahma4": {
    "name": "ब्रह्मा जी",
@@ -127,7 +129,6 @@
    "lower": "#f6f0e2",
    "hem": "#d9a21c",
    "bare": true,
-   "crown": true,
    "beardlen": 1.6,
    "mala": true,
    "age": 3,
@@ -136,7 +137,10 @@
     "L": "veda",
     "R": "mala"
    },
-   "heads": 4
+   "heads": 4,
+   "jatabun": "#f4f1ea",
+   "ajina": "#d8b07a",
+   "jewel": true
   },
   "shiv": {
    "name": "भगवान शिव",
@@ -590,6 +594,6 @@
    }
   ]
  },
- "VERSION": 1,
+ "VERSION": 2,
  "TAG": "शिव पुराण कथा"
 }
