@@ -93,20 +93,50 @@
    "kind": "m",
    "big": true,
    "glow": "gold",
-   "skin": "#e2a46a",
+   "skin": "#dd8a3a",
    "hair": "#f2eee4",
-   "beard": "#f2eee4",
-   "tunic": "#f2a31c",
-   "sash": "#f6f0e2",
-   "upper": "#f2a31c",
-   "lower": "#f2a31c",
-   "hem": "#c9781a",
+   "beard": "#f6f2ea",
+   "tunic": "#f6f0e2",
+   "sash": "#f08a1c",
+   "upper": "#f08a1c",
+   "lower": "#f6f0e2",
+   "hem": "#d9a21c",
    "bare": true,
    "crown": true,
    "beardlen": 1.6,
    "mala": true,
    "age": 3,
-   "kamandalu": true
+   "kamandalu": true,
+   "arms4": {
+    "L": "veda",
+    "R": "mala"
+   },
+   "heads": 5
+  },
+  "brahma4": {
+   "name": "ब्रह्मा जी",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#dd8a3a",
+   "hair": "#f2eee4",
+   "beard": "#f6f2ea",
+   "tunic": "#f6f0e2",
+   "sash": "#f08a1c",
+   "upper": "#f08a1c",
+   "lower": "#f6f0e2",
+   "hem": "#d9a21c",
+   "bare": true,
+   "crown": true,
+   "beardlen": 1.6,
+   "mala": true,
+   "age": 3,
+   "kamandalu": true,
+   "arms4": {
+    "L": "veda",
+    "R": "mala"
+   },
+   "heads": 4
   },
   "shiv": {
    "name": "भगवान शिव",
@@ -125,26 +155,66 @@
    "tilak": true,
    "mala": true,
    "ajina": "#b5792e",
-   "build": 1.1
+   "build": 1.1,
+   "third_eye": true,
+   "trishul": true
   },
   "kalabhairav": {
    "name": "कालभैरव",
    "kind": "m",
    "big": true,
-   "glow": "dark",
-   "skin": "#2e3a63",
+   "glow": "gold",
+   "skin": "#1f2a48",
    "hair": "#0c0b10",
    "tunic": "#7a1010",
    "sash": "#1a1a1e",
-   "upper": "#2e3a63",
+   "upper": "#1f2a48",
    "lower": "#7a1010",
    "hem": "#c9a02a",
    "bare": true,
-   "jatabun": "#0c0b10",
-   "mala": true,
-   "tilak": true,
+   "jatabun": "#6b1f10",
    "build": 1.15,
-   "mous": "#0c0b10"
+   "mous": "#0c0b10",
+   "flame": true,
+   "third_eye": true,
+   "fangs": true,
+   "mundamala": true,
+   "snake": true,
+   "trishul": true,
+   "ajina": "#b5792e",
+   "arms4": {
+    "L": "pasha",
+    "R": "damaru"
+   }
+  },
+  "kalabhairav2": {
+   "name": "कालभैरव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#1f2a48",
+   "hair": "#0c0b10",
+   "tunic": "#7a1010",
+   "sash": "#1a1a1e",
+   "upper": "#1f2a48",
+   "lower": "#7a1010",
+   "hem": "#c9a02a",
+   "bare": true,
+   "jatabun": "#6b1f10",
+   "build": 1.15,
+   "mous": "#0c0b10",
+   "flame": true,
+   "third_eye": true,
+   "fangs": true,
+   "mundamala": true,
+   "snake": true,
+   "trishul": true,
+   "ajina": "#b5792e",
+   "arms4": {
+    "L": "pasha",
+    "R": "damaru"
+   },
+   "kapala": true
   }
  },
  "SHOTS": [
@@ -158,7 +228,7 @@
     {
      "who": "kalabhairav",
      "x": 680,
-     "pose": "angry",
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     }
@@ -239,14 +309,14 @@
    "cast": [
     {
      "who": "shiv",
-     "x": 450,
-     "pose": "angry",
+     "x": 400,
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     },
     {
      "who": "brahma",
-     "x": 900,
+     "x": 800,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
@@ -263,14 +333,14 @@
    "cast": [
     {
      "who": "shiv",
-     "x": 450,
-     "pose": "angry",
+     "x": 400,
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     },
     {
      "who": "brahma",
-     "x": 900,
+     "x": 800,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
@@ -286,15 +356,15 @@
    "cast": [
     {
      "who": "shiv",
-     "x": 450,
-     "pose": "angry",
+     "x": 400,
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     },
     {
      "who": "kalabhairav",
-     "x": 900,
-     "pose": "angry",
+     "x": 800,
+     "pose": "stand",
      "face": "angry",
      "look": "auto"
     }
@@ -316,14 +386,14 @@
    "cast": [
     {
      "who": "shiv",
-     "x": 450,
+     "x": 400,
      "pose": "stand",
      "face": "stern",
      "look": "auto"
     },
     {
      "who": "kalabhairav",
-     "x": 900,
+     "x": 800,
      "pose": "raise",
      "face": "angry",
      "look": "auto"
@@ -347,7 +417,7 @@
     },
     {
      "who": "brahma",
-     "x": 900,
+     "x": 800,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
@@ -371,7 +441,7 @@
     },
     {
      "who": "brahma",
-     "x": 900,
+     "x": 800,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
@@ -386,9 +456,9 @@
    "cam": "speaker",
    "cast": [
     {
-     "who": "kalabhairav",
+     "who": "kalabhairav2",
      "x": 680,
-     "pose": "dukh",
+     "pose": "stand",
      "face": "worry",
      "look": "auto"
     }
@@ -403,7 +473,7 @@
    "cam": "wide",
    "cast": [
     {
-     "who": "kalabhairav",
+     "who": "kalabhairav2",
      "x": 300,
      "pose": "walk",
      "face": "worry",
@@ -421,7 +491,7 @@
    "cam": "speaker",
    "cast": [
     {
-     "who": "kalabhairav",
+     "who": "kalabhairav2",
      "x": 900,
      "pose": "stand",
      "face": "sad",
@@ -460,5 +530,5 @@
    }
   ]
  },
- "VERSION": 1
+ "VERSION": 2
 }

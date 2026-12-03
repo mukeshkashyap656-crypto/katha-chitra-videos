@@ -40,7 +40,8 @@ SPEAKER_PREFIX = [("ram", "ram"), ("lak", "lakshman"), ("vm", "vishwamitra"), ("
 KIT_COLOURS = {"kind", "skin", "hair", "tunic", "sash", "upper", "lower", "hem", "fw", "fh", "build", "tall", "eye", "nose",
                "crown", "jewel", "bare", "skirt", "mous", "beard", "age", "belly", "browt", "halo", "ajina", "jata", "child",
                "saree", "blouse", "border", "stoop", "hook", "jowl", "eyeh", "browcol", "bandcol", "pagdi", "pagdi2",
-               "beardlen", "jatabun", "tilak", "mala", "kamandalu", "feather"}
+               "beardlen", "jatabun", "tilak", "mala", "kamandalu", "feather",
+               "heads", "arms4", "third_eye", "fangs", "mundamala", "snake", "flame", "trishul", "kapala"}
 
 
 def load(path):

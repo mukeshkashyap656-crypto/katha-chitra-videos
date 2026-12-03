@@ -434,6 +434,90 @@ def face(ctx, c, hx, hy, u, mouth="X", blink=False, emo="neutral", look=0.0, tur
         fill_stroke(ctx, c["mous"], 2.5)
 
 
+def _prop_in_hand(ctx, kind, hx, hy, u, s):
+    """Extra-haath ki cheezein (Brahma/Bhairava): veda, mala, damaru, pasha, kapala, trishul."""
+    if kind == "veda":                    # Ved ki pothi
+        poly(ctx, [(hx - 0.2 * u, hy - 0.16 * u), (hx + 0.2 * u, hy - 0.16 * u), (hx + 0.2 * u, hy + 0.2 * u), (hx - 0.2 * u, hy + 0.2 * u)]); fill_stroke(ctx, "#8a3b1c", 4)
+        poly(ctx, [(hx - 0.15 * u, hy - 0.1 * u), (hx + 0.15 * u, hy - 0.1 * u), (hx + 0.15 * u, hy + 0.14 * u), (hx - 0.15 * u, hy + 0.14 * u)]); fill_stroke(ctx, "#f2e4bb", 3)
+        for k in range(3):
+            ctx.move_to(hx - 0.1 * u, hy - 0.04 * u + k * 0.07 * u); ctx.line_to(hx + 0.1 * u, hy - 0.04 * u + k * 0.07 * u); ctx.set_source_rgb(*OL); ctx.set_line_width(2); ctx.stroke()
+    elif kind == "mala":                  # rudraksha mala (gola)
+        ctx.arc(hx, hy + 0.1 * u, 0.2 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.set_line_width(0.06 * u + 5); ctx.stroke()
+        for k in range(12):
+            a = k * 6.2832 / 12; ctx.arc(hx + math.cos(a) * 0.2 * u, hy + 0.1 * u + math.sin(a) * 0.2 * u, 0.04 * u, 0, 6.3); fill_stroke(ctx, "#7a3e1c", 2)
+    elif kind == "damaru":                # damru: do tikone, beech mein patli kamar
+        poly(ctx, [(hx - 0.2 * u, hy - 0.3 * u), (hx + 0.2 * u, hy - 0.3 * u), (hx + 0.03 * u, hy), (hx + 0.2 * u, hy + 0.3 * u), (hx - 0.2 * u, hy + 0.3 * u), (hx - 0.03 * u, hy)])
+        fill_stroke(ctx, "#c9922a", 4)
+        ellipse(ctx, hx, hy - 0.3 * u, 0.2 * u, 0.05 * u); fill_stroke(ctx, "#f2e4bb", 3)
+        ellipse(ctx, hx, hy + 0.3 * u, 0.2 * u, 0.05 * u); fill_stroke(ctx, "#f2e4bb", 3)
+    elif kind == "pasha":                 # pasha (phanda): rassi ka ghera
+        ctx.arc(hx, hy + 0.25 * u, 0.22 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.set_line_width(0.07 * u + 5); ctx.stroke_preserve()
+        ctx.set_source_rgb(*hexc("#b98a3e")); ctx.set_line_width(0.07 * u); ctx.stroke()
+        ctx.arc(hx, hy + 0.03 * u, 0.06 * u, 0, 6.3); fill_stroke(ctx, "#b98a3e", 3)
+    elif kind == "kapala":                # khopdi ka katora (Brahma ka kata sir)
+        ellipse(ctx, hx, hy + 0.04 * u, 0.2 * u, 0.15 * u); fill_stroke(ctx, "#efe6cf", 4)
+        ellipse(ctx, hx, hy - 0.02 * u, 0.15 * u, 0.06 * u); fill_stroke(ctx, "#5a1414", 3)
+        for sx in (-0.07, 0.07):
+            ctx.arc(hx + sx * u, hy + 0.1 * u, 0.025 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.fill()
+    elif kind == "trishul":               # trishul: lamba danda + teen phal
+        ctx.move_to(hx, hy - 1.25 * u); ctx.line_to(hx, hy + 1.0 * u)
+        ctx.set_source_rgb(*OL); ctx.set_line_width(0.065 * u + 5); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc("#8a8f98")); ctx.set_line_width(0.065 * u); ctx.stroke()
+        ty = hy - 1.25 * u
+        poly(ctx, [(hx - 0.045 * u, ty + 0.02 * u), (hx, ty - 0.42 * u), (hx + 0.045 * u, ty + 0.02 * u)]); fill_stroke(ctx, "#b9c0cc", 3)
+        for sg in (-1, 1):
+            ctx.move_to(hx, ty + 0.12 * u); ctx.curve_to(hx + sg * 0.3 * u, ty + 0.1 * u, hx + sg * 0.32 * u, ty - 0.1 * u, hx + sg * 0.3 * u, ty - 0.3 * u)
+            ctx.set_source_rgb(*OL); ctx.set_line_width(0.055 * u + 5); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc("#b9c0cc")); ctx.set_line_width(0.055 * u); ctx.stroke()
+            poly(ctx, [(hx + sg * 0.3 * u - 0.04 * u, ty - 0.27 * u), (hx + sg * 0.3 * u, ty - 0.45 * u), (hx + sg * 0.3 * u + 0.04 * u, ty - 0.27 * u)]); fill_stroke(ctx, "#b9c0cc", 3)
+    ctx.set_source_rgb(*OL)
+
+
+def _extra_arms(ctx, c, x, sh_y, sh_w, u):
+    """Char ke char haath (c["arms4"] = {"L": cheez, "R": cheez}): upar wale do haath kandhe se bahar-upar, cheez pakde."""
+    spec = c["arms4"]
+    for s, key in ((-1, "L"), (1, "R")):
+        sh = (x + s * sh_w * 0.85, sh_y + 0.12 * u)
+        el = (x + s * (sh_w + 0.5 * u), sh_y - 0.05 * u)
+        hd = (x + s * (sh_w + 0.62 * u), sh_y - 0.62 * u)
+        tlimb(ctx, [sh, el, hd], [0.2 * u, 0.16 * u, 0.12 * u], c["skin"], bulge=0.012 * u)
+        ctx.arc(hd[0], hd[1], 0.1 * u, 0, 6.3); fill_stroke(ctx, c["skin"], 4)
+        if spec.get(key):
+            _prop_in_hand(ctx, spec[key], hd[0], hd[1] - 0.08 * u, u, s)
+
+
+def _flames(ctx, hx, hy, u):
+    """Bhairava ke lapton jaise laal-peele baal: sir ke peechhe."""
+    for k, (a, ln) in enumerate(((-1.25, 0.8), (-0.85, 1.05), (-0.42, 1.25), (0.0, 1.4), (0.42, 1.25), (0.85, 1.05), (1.25, 0.8))):
+        bx, by = hx + math.sin(a) * 0.3 * u, hy - 0.35 * u - math.cos(a) * 0.12 * u
+        tx, ty = hx + math.sin(a) * ln * 0.85 * u, hy - 0.35 * u - math.cos(a) * ln * 0.95 * u
+        px, py = math.cos(a) * 0.17 * u, math.sin(a) * 0.17 * u
+        ctx.move_to(bx - px, by + py); ctx.curve_to(bx - px * 1.6, (by + ty) / 2, tx - px * 0.5, ty + 0.3 * u, tx, ty)
+        ctx.curve_to(tx + px * 0.5, ty + 0.3 * u, bx + px * 1.6, (by + ty) / 2, bx + px, by - py); ctx.close_path(); fill_stroke(ctx, "#e8401c", 3.5)
+        ctx.move_to(bx - px * 0.5, by + py * 0.5); ctx.curve_to(bx - px, (by + ty) / 2 + 0.1 * u, tx - px * 0.2, ty + 0.5 * u, tx * 0.3 + bx * 0.7, ty * 0.35 + by * 0.65)
+        ctx.curve_to(tx + px * 0.2, ty + 0.5 * u, bx + px, (by + ty) / 2 + 0.1 * u, bx + px * 0.5, by - py * 0.5); ctx.close_path()
+        ctx.set_source_rgb(*hexc("#ffc83a")); ctx.fill()
+
+
+def _skull(ctx, sx, sy, r):
+    ellipse(ctx, sx, sy, r, r * 1.05); fill_stroke(ctx, "#efe6cf", 2.5)
+    poly(ctx, [(sx - r * 0.5, sy + r * 0.8), (sx + r * 0.5, sy + r * 0.8), (sx + r * 0.4, sy + r * 1.35), (sx - r * 0.4, sy + r * 1.35)]); fill_stroke(ctx, "#efe6cf", 2)
+    for e in (-0.38, 0.38):
+        ellipse(ctx, sx + e * r, sy - r * 0.05, r * 0.26, r * 0.3); ctx.set_source_rgb(*OL); ctx.fill()
+
+
+def _snake(ctx, x, sh_y, u):
+    """Gale aur seene par lipta saanp."""
+    pts = [(x - 0.55 * u, sh_y + 0.05 * u), (x - 0.2 * u, sh_y + 0.35 * u), (x + 0.2 * u, sh_y + 0.25 * u), (x + 0.5 * u, sh_y + 0.55 * u), (x + 0.2 * u, sh_y + 0.9 * u)]
+    ctx.move_to(*pts[0])
+    ctx.curve_to(pts[1][0] - 0.2 * u, pts[1][1] + 0.3 * u, pts[1][0] + 0.1 * u, pts[1][1] - 0.2 * u, pts[2][0], pts[2][1])
+    ctx.curve_to(pts[2][0] + 0.3 * u, pts[2][1] + 0.2 * u, pts[3][0] + 0.1 * u, pts[3][1] - 0.2 * u, pts[3][0], pts[3][1])
+    ctx.curve_to(pts[3][0] - 0.1 * u, pts[3][1] + 0.2 * u, pts[4][0] + 0.2 * u, pts[4][1] - 0.1 * u, pts[4][0], pts[4][1])
+    ctx.set_source_rgb(*OL); ctx.set_line_width(0.11 * u + 6); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc("#3f6b45")); ctx.set_line_width(0.11 * u); ctx.stroke()
+    ex, ey = pts[4]
+    ellipse(ctx, ex, ey + 0.04 * u, 0.09 * u, 0.07 * u); fill_stroke(ctx, "#3f6b45", 3)
+    ctx.arc(ex - 0.03 * u, ey + 0.02 * u, 0.015 * u, 0, 6.3); ctx.set_source_rgb(1, 0.9, 0.2); ctx.fill()
+    ctx.set_source_rgb(*OL)
+
+
 def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=False, emo="neutral",
            look=0.0, bow=0.0, prop=None, t=0.0, turn=None, bend=0.0, fixarms=False, hand=None, part="all", wrist=None, hscale=1.0):
     """arms = (l_sh, l_el, r_sh, r_el) radians from straight-down; positive -> screen right."""
@@ -590,6 +674,8 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         _tw = math.cos(WALK) ** 2
         ctx.save(); ctx.translate(x, 0); ctx.scale(0.74 if SIDE else 1 - 0.13 * _tw, 1); ctx.translate(-x, 0)
         if not SIDE: ctx.translate(x, waist_y); ctx.rotate(-0.05 * math.sin(WALK)); ctx.translate(-x, -waist_y)   # shoulders tilt against the hips
+    if c.get("arms4") and part in ("all", "body"):
+        _extra_arms(ctx, c, x, sh_y, sh_w, u)
     neck_w = 0.13 * u
     poly(ctx, [(x - neck_w, hy + 0.35 * u), (x + neck_w, hy + 0.35 * u), (x + neck_w, sh_y + 0.05 * u), (x - neck_w, sh_y + 0.05 * u)])
     fill_stroke(ctx, c["skin"], 4)
@@ -654,7 +740,27 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         ctx.save(); ctx.translate(0, 0.012 * u * math.sin(t * 4.1)); ctx.translate(hx, hy + 0.4 * u)
         ctx.rotate(0.018 * math.sin(t * 2.3) + 0.008 * math.sin(t * 5.1)); ctx.translate(-hx, -(hy + 0.4 * u))
     # ---- head ----
+    if c.get("flame"):
+        _flames(ctx, hx, hy, u)
+    _nh = c.get("heads", 1)
+    if _nh >= 5:                                   # paanchva sir: sabse upar, aage wale sir ke peechhe
+        face(ctx, c, hx, hy - 0.95 * u, u * 0.78, "X", False, emo, 0.0, 0.0)
+    if _nh >= 3:                                   # dono taraf ke sir (baaju ki disha mein mude hue)
+        for _s in (-1, 1):
+            face(ctx, c, hx + _s * 0.62 * u, hy + 0.03 * u, u * 0.86, "X", False, emo, 0.0, _s)
     face(ctx, c, hx, hy, u, mouth, blink, emo, look, turn)
+    if c.get("third_eye"):                         # Shiv ki teesri aankh (khadi, laal)
+        ellipse(ctx, hx, hy - 0.2 * u, 0.034 * u, 0.085 * u); fill_stroke(ctx, "#d0261f", 2.5)
+        ctx.arc(hx, hy - 0.2 * u, 0.012 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.fill()
+    if c.get("fangs"):                             # bahar nikle daant
+        for _s in (-1, 1):
+            poly(ctx, [(hx + _s * 0.045 * u, hy + 0.285 * u), (hx + _s * 0.105 * u, hy + 0.285 * u), (hx + _s * 0.075 * u, hy + 0.37 * u)]); fill_stroke(ctx, "#ffffff", 2)
+    if c.get("snake"):
+        _snake(ctx, x, sh_y, u)
+    if c.get("mundamala"):                         # khopdiyon ki mala
+        for k in range(9):
+            a = math.pi * 0.12 + k * math.pi * 0.76 / 8
+            _skull(ctx, x + math.cos(a) * 0.36 * u, sh_y + 0.02 * u + math.sin(a) * 0.62 * u, 0.065 * u)
     if c.get("mala"):
         for k in range(15):
             a = math.pi * 0.15 + k * math.pi * 0.7 / 14
@@ -775,6 +881,10 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         ctx.set_source_rgb(*OL); ctx.set_line_width(0.06 * u + 5); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc("#5a3a1e")); ctx.set_line_width(0.06 * u); ctx.stroke()
         ctx.arc(kx, ky - 0.06 * u, 0.14 * u, math.pi, 0); ctx.set_source_rgb(*OL); ctx.set_line_width(4); ctx.stroke()
         ctx.arc(kx, ky - 0.18 * u, 0.11 * u, 0, 6.3); fill_stroke(ctx, c["skin"], 4)
+    if c.get("trishul") and prop != "none" and len(hands) > 1:
+        _prop_in_hand(ctx, "trishul", hands[1][0], hands[1][1], u, 1)
+    if c.get("kapala") and prop != "none" and hands:
+        _prop_in_hand(ctx, "kapala", hands[0][0], hands[0][1] + 0.05 * u, u, -1)
     ctx = _real
     if _walking: ctx.restore()
     if bend: ctx.restore()
