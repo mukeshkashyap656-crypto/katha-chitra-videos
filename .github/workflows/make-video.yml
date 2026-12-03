@@ -44,6 +44,19 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fonts-noto-core >/dev/null
           pip install -q pycairo numpy pillow edge-tts
+      - name: Meri awaaz taiyaar (secret AWAAZ_TOKEN ho tabhi; warna purani awaaz)
+        continue-on-error: true
+        env:
+          AWAAZ_TOKEN: ${{ secrets.AWAAZ_TOKEN }}
+        run: |
+          [ -z "$AWAAZ_TOKEN" ] && { echo "AWAAZ_TOKEN nahi hai: purani awaaz chalegi"; exit 0; }
+          git clone -q --depth 1 "https://x-access-token:${AWAAZ_TOKEN}@github.com/mukeshkashyap656-crypto/katha-chitra-awaaz" /tmp/awaaz
+          F=$(find /tmp/awaaz -maxdepth 2 -type f -not -path '*/.git/*' | grep -iE '\.(m4a|mp3|wav|ogg|opus|aac|amr|mp4|3gp|flac)$' | sort | head -1)
+          ffmpeg -loglevel error -y -i "$F" -vn -af "silenceremove=start_periods=1:start_threshold=-40dB" -t 30 -ar 24000 -ac 1 /tmp/ref.wav
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.7 "setuptools<81"
+          echo "OWN_VOICE_REF=/tmp/ref.wav" >> $GITHUB_ENV
+          echo "Meri awaaz taiyaar"
       - name: Which episode
         id: ep
         run: |

@@ -12,6 +12,10 @@ try:
     import spec as SP
 except Exception:
     SP = None
+try:
+    import own_voice as OWN       # user ki apni awaaz (1 Dec 2026 ka hukm: sab jagah meri awaaz)
+except Exception:
+    OWN = None
 
 VOICE = "hi-IN-MadhurNeural"
 # Har kirdaar ki apni awaaz (user ka hukm 24 Nov 2026). Sahare ki list: pehli na chale to agli, aakhir mein Madhur (hamesha chalti hai).
@@ -163,7 +167,7 @@ async def main(cfg_path, out_zip):
                 role, vlist = voices_for(k, epi); done = False
                 _who = SP.speaker(k, epi) if SP else None
                 _ck = hashlib.sha1(json.dumps([text, rate, pitch, vlist, role, _who, bool(os.environ.get("ELEVENLABS_API_KEY")),
-                                               epi.get("ELEVEN_VOICES", {})], ensure_ascii=False).encode()).hexdigest()[:24]
+                                               epi.get("ELEVEN_VOICES", {}), bool(OWN and OWN.available())], ensure_ascii=False).encode()).hexdigest()[:24]
                 try:
                     if os.path.exists(f"{CACHE}/{_ck}.json") and os.path.getsize(f"{CACHE}/{_ck}.mp3") > 2000:
                         _c = json.load(open(f"{CACHE}/{_ck}.json", encoding="utf-8"))
@@ -173,7 +177,14 @@ async def main(cfg_path, out_zip):
                     print(k, "cache nahi padha:", e)
                 # 25 Nov 2026 (user ka hukm): ElevenLabs sirf kathavachak (Adam) ke liye; baaki sab kirdaar free awaaz.
                 # Kisi kirdaar ko ElevenLabs dena ho to episode.json "ELEVEN_VOICES" mein uska naam likho.
-                if os.environ.get("ELEVENLABS_API_KEY") and (role == "narrator" or (_who and _who in epi.get("ELEVEN_VOICES", {}))):
+                if OWN and OWN.available():
+                    for attempt in range(2):
+                        try:
+                            OWN.gen_own(f"{tmp}/{k}.mp3", text)
+                            res[k] = _estimate_words(f"{tmp}/{k}.mp3", text); used[k] = f"{role}: MERI AWAAZ (Chatterbox)"; done = True; break
+                        except Exception as e:
+                            print(k, "apni awaaz koshish", attempt + 1, "nahi chali:", e)
+                if not done and os.environ.get("ELEVENLABS_API_KEY") and (role == "narrator" or (_who and _who in epi.get("ELEVEN_VOICES", {}))):
                     nm, vid = eleven_pick(role, _who, epi)
                     for attempt in range(3):
                         try:
