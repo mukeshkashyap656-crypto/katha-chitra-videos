@@ -3,6 +3,7 @@ import math, cairo
 OL = (0.16, 0.07, 0.04)      # bold dark outline
 LW = 5.0
 WALK = None   # set to a phase (radians) to draw walking legs
+SPIN = 0.0    # Brahma ke sir ghumne ka charan (0..1 = ek sir ka kadam)
 SIDE = 0      # 0 = walk facing the camera; +1 / -1 = side-view walk facing screen right / left
 
 def hexc(h):
@@ -402,7 +403,7 @@ def face(ctx, c, hx, hy, u, mouth="X", blink=False, emo="neutral", look=0.0, tur
     if c.get("tilak"):
         for k in range(3):
             ctx.move_to(hx - 0.2 * u, hy - 0.33 * u + k * 0.035 * u); ctx.curve_to(hx - 0.07 * u, hy - 0.35 * u + k * 0.035 * u, hx + 0.07 * u, hy - 0.35 * u + k * 0.035 * u, hx + 0.2 * u, hy - 0.33 * u + k * 0.035 * u)
-            ctx.set_source_rgb(0.97, 0.95, 0.9); ctx.set_line_width(0.022 * u); ctx.stroke()
+            ctx.set_source_rgb(*((0.3, 0.3, 0.38) if c.get('ashlines') else (0.97, 0.95, 0.9))); ctx.set_line_width(0.026 * u if c.get('ashlines') else 0.022 * u); ctx.stroke()
         ctx.arc(hx, hy - 0.295 * u, 0.025 * u, 0, 6.3); ctx.set_source_rgb(*hexc("#c0392b")); ctx.fill()
     if c.get("bindi"):
         ctx.arc(hx, hy - 0.25 * u, 0.028 * u, 0, 6.3); ctx.set_source_rgb(*hexc("#c0392b")); ctx.fill()
@@ -658,6 +659,15 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
                 if c.get("hem"):
                     ctx.move_to(x - (0.5 + 0.12 * sk) * u + 6, waist_y + sk * u - 0.06 * u); ctx.line_to(x + (0.5 + 0.12 * sk) * u - 6, waist_y + sk * u - 0.06 * u)
                     ctx.set_source_rgb(*hexc(c["hem"])); ctx.set_line_width(0.08 * u); ctx.stroke()
+                if c.get("tiger"):                 # baagh-chaal ki dhariyaan
+                    poly(ctx, [(x - (bw - 0.03) * u, waist_y), (x + (bw - 0.03) * u, waist_y), (x + (bw + 0.05 + 0.12 * sk) * u + _sway, waist_y + sk * u), (x - (bw + 0.05 + 0.12 * sk) * u + _sway, waist_y + sk * u)]); fill_stroke(ctx, "#d98f3a")
+                    ctx.set_source_rgb(0.12, 0.06, 0.02); ctx.set_line_width(0.035 * u)
+                    for _j in range(3):
+                        for _k in range(-2, 3):
+                            _sx = x + _k * 0.19 * u + (0.09 * u if _j % 2 else 0); _sy = waist_y + (0.18 + 0.27 * _j) * u
+                            ctx.move_to(_sx - 0.05 * u, _sy); ctx.line_to(_sx + 0.05 * u, _sy + 0.13 * u); ctx.stroke()
+                    ctx.move_to(x - (0.5 + 0.12 * sk) * u + 6, waist_y + sk * u - 0.06 * u); ctx.line_to(x + (0.5 + 0.12 * sk) * u - 6, waist_y + sk * u - 0.06 * u)
+                    ctx.set_source_rgb(*hexc("#2b140a")); ctx.set_line_width(0.06 * u); ctx.stroke()
     elif kind == "b":
         if pose != "desk":
             for s in (-1, 1):
@@ -743,15 +753,32 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
     if c.get("flame"):
         _flames(ctx, hx, hy, u)
     _nh = c.get("heads", 1)
-    if _nh >= 5:                                   # paanchva sir: sabse upar, aage wale sir ke peechhe
-        face(ctx, c, hx, hy - 0.95 * u, u * 0.78, "X", False, emo, 0.0, 0.0)
-    if _nh >= 3:                                   # dono taraf ke sir (baaju ki disha mein mude hue)
-        for _s in (-1, 1):
-            face(ctx, c, hx + _s * 0.62 * u, hy + 0.03 * u, u * 0.86, "X", False, emo, 0.0, _s)
-    face(ctx, c, hx, hy, u, mouth, blink, emo, look, turn)
+    if _nh >= 3:                                   # sir ek gole mein: ek baar mein 3 dikhte hain, baaki peechhe; ghumne par naye aate hain
+        _mid = (_nh - 1) // 2; _vis = []
+        for _i in range(_nh):
+            _a = ((_i - _mid) * 72 + SPIN * 72 + 180) % 360 - 180; _th = math.radians(_a)
+            if math.cos(_th) > 0.08: _vis.append((math.cos(_th), math.sin(_th)))
+        _vis.sort(); _fr = _vis[-1]
+        for _cs, _sn in _vis:
+            _px = hx + _sn * 0.78 * u; _isf = (_cs, _sn) == _fr
+            ctx.save(); ctx.translate(_px, hy); ctx.scale(max(_cs, 0.4), 1); ctx.translate(-_px, -hy)
+            if _isf: face(ctx, c, _px, hy, u, mouth, blink, emo, look, turn)
+            else: face(ctx, c, _px, hy + 0.03 * u, u * 0.86, "X", False, emo, 0.0, 1 if _sn > 0 else -1)
+            ctx.restore()
+    else:
+        face(ctx, c, hx, hy, u, mouth, blink, emo, look, turn)
     if c.get("fangs"):                             # bahar nikle daant
         for _s in (-1, 1):
             poly(ctx, [(hx + _s * 0.045 * u, hy + 0.285 * u), (hx + _s * 0.105 * u, hy + 0.285 * u), (hx + _s * 0.075 * u, hy + 0.37 * u)]); fill_stroke(ctx, "#ffffff", 2)
+    if c.get("neelkanth"):                         # neela kanth (halahal vish)
+        ellipse(ctx, x, sh_y - 0.13 * u, neck_w * 1.15, 0.075 * u); fill_stroke(ctx, "#2a4fa8", 2.5)
+    if c.get("necksnake"):                         # gale mein lipta chhota saanp (Vasuki), phan seene par
+        ellipse(ctx, x, sh_y - 0.1 * u, neck_w * 1.35, 0.1 * u); ctx.set_source_rgb(*OL); ctx.set_line_width(0.075 * u + 5); ctx.stroke_preserve()
+        ctx.set_source_rgb(*hexc("#3f6b45")); ctx.set_line_width(0.075 * u); ctx.stroke()
+        ctx.move_to(x + neck_w * 1.2, sh_y - 0.02 * u); ctx.curve_to(x + 0.3 * u, sh_y + 0.3 * u, x + 0.05 * u, sh_y + 0.3 * u, x + 0.12 * u, sh_y + 0.55 * u)
+        ctx.set_source_rgb(*OL); ctx.set_line_width(0.075 * u + 5); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc("#3f6b45")); ctx.set_line_width(0.075 * u); ctx.stroke()
+        ellipse(ctx, x + 0.12 * u, sh_y + 0.6 * u, 0.1 * u, 0.075 * u); fill_stroke(ctx, "#3f6b45", 3)
+        ctx.arc(x + 0.09 * u, sh_y + 0.58 * u, 0.014 * u, 0, 6.3); ctx.set_source_rgb(1, 0.9, 0.2); ctx.fill(); ctx.set_source_rgb(*OL)
     if c.get("snake"):
         _snake(ctx, x, sh_y, u)
     if c.get("mundamala"):                         # khopdiyon ki mala
@@ -777,6 +804,23 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         for s_ in (-1, 1):  # locks falling behind ears
             ctx.move_to(hx + s_ * 0.4 * u, hy - 0.05 * u); ctx.curve_to(hx + s_ * 0.5 * u, hy + 0.3 * u, hx + s_ * 0.46 * u, hy + 0.6 * u, hx + s_ * 0.52 * u, hy + 0.9 * u)
             ctx.set_source_rgb(*OL); ctx.set_line_width(0.1 * u + 6); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc(jc)); ctx.set_line_width(0.1 * u); ctx.stroke()
+    if c.get("moon"):                              # jata par chandrama (ardh-chandra)
+        ctx.save(); ctx.translate(hx - 0.2 * u, hy - 0.8 * u); ctx.rotate(-0.5); r = 0.16 * u
+        ctx.new_path(); ctx.arc(0, 0, r, 1.5708, 4.7124)
+        ctx.curve_to(-0.7 * r, -0.5 * r, -0.7 * r, 0.5 * r, 0, r); ctx.close_path(); fill_stroke(ctx, "#f7f2c8", 2.5)
+        ctx.restore()
+    if c.get("ganga"):                             # jata se behti Ganga ki dhaar (upar se girti, laharati)
+        def _gp():
+            ctx.move_to(hx + 0.05 * u, hy - 0.92 * u); ctx.curve_to(hx + 0.3 * u, hy - 1.2 * u, hx + 0.62 * u, hy - 1.05 * u, hx + 0.6 * u, hy - 0.7 * u)
+            ctx.curve_to(hx + 0.58 * u, hy - 0.45 * u, hx + 0.74 * u, hy - 0.3 * u, hx + 0.66 * u, hy - 0.05 * u)
+        _gp(); ctx.set_source_rgb(*OL); ctx.set_line_width(0.085 * u + 6); ctx.stroke()
+        _gp(); ctx.set_source_rgb(*hexc("#9fd8ff")); ctx.set_line_width(0.085 * u); ctx.stroke()
+        _gp(); ctx.set_source_rgb(1, 1, 1); ctx.set_line_width(0.028 * u); ctx.stroke()
+        for _dx, _dy in ((0.62, 0.08), (0.74, 0.16), (0.58, 0.2)):
+            ctx.arc(hx + _dx * u, hy + _dy * u, 0.03 * u, 0, 6.3); fill_stroke(ctx, "#9fd8ff", 2)
+    if c.get("hairlock"):                          # jata se todi hui lat, haath se phenkne ko
+        ctx.move_to(hx + 0.28 * u, hy - 0.62 * u); ctx.curve_to(hx + 0.7 * u, hy - 0.95 * u, hx + 0.9 * u, hy - 0.35 * u, hx + 1.35 * u, hy - 0.7 * u)
+        ctx.set_source_rgb(*OL); ctx.set_line_width(0.13 * u + 6); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc(c.get("jatabun", "#140c08"))); ctx.set_line_width(0.13 * u); ctx.stroke()
     if c.get("third_eye"):                         # Shiv ki teesri aankh (khadi, laal)
         ellipse(ctx, hx, hy - 0.22 * u, 0.04 * u, 0.095 * u); fill_stroke(ctx, "#d0261f", 2.5)
         ctx.arc(hx, hy - 0.22 * u, 0.014 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.fill()

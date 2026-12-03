@@ -222,11 +222,14 @@ for si, sh in enumerate(SHOTS):
         lay = SP.layered(e, sh) and p["who"] in PIVOTS
         hb = f"{base}_h" if lay else base                     # layered people: only the HEAD picture changes (blink / mouth)
         off = (ci * 1.3 + si * 0.7) % 3.4
-        def state(t, e=e, base=hb, p=p, keys=keys, off=off):
+        _spin = lay and EPI.get("NEW_CHARS", {}).get(e["who"], {}).get("heads", 1) >= 3
+        def state(t, e=e, base=hb, p=p, keys=keys, off=off, _spin=_spin):
             if p["pose"] == "walk": return f"{base}_walk{int((t - t0) / 0.13) % 4}"
             if sp == e["who"] and T[k] - LIP_LEAD / FPS <= t < E[k] and not p["shadow"]:
-                m = mouth(k, t); return base if m == "X" else f"{base}_{m}"
-            return f"{base}_blink" if blink(t, off) and f"{base}_blink" in keys else base
+                m = mouth(k, t); r_ = base if m == "X" else f"{base}_{m}"
+            else:
+                r_ = f"{base}_blink" if blink(t, off) and f"{base}_blink" in keys else base
+            return r_ + (f"_s{int(((t - t0) / 1.5) % 1 * 6)}" if _spin else "")
         cid = f"s{si}c{ci}"; big = is_big(e["who"]); w_, h_, top = (BW, BH, BTOP) if big else (DW, DH, DTOP)
         top -= e.get("lift", 0)
         first = state(t0)

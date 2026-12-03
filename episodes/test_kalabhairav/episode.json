@@ -26,7 +26,7 @@
    "+0Hz"
   ],
   "n4": [
-   "उसी क्रोध से कालभैरव प्रकट हुए।",
+   "उन्होंने अपनी जटा से एक लट तोड़कर फेंकी, और उसी से कालभैरव प्रकट हुए।",
    "+0%",
    "+0Hz"
   ],
@@ -71,6 +71,7 @@
    "क्रोध"
   ],
   "n4": [
+   "जटा",
    "कालभैरव"
   ],
   "n5": [
@@ -143,21 +144,26 @@
    "kind": "m",
    "big": true,
    "glow": "gold",
-   "skin": "#bcc8e0",
-   "hair": "#140c08",
-   "tunic": "#d9c9a0",
-   "sash": "#f6f0e2",
-   "upper": "#bcc8e0",
-   "lower": "#d9c9a0",
-   "hem": "#a8844a",
+   "skin": "#d6dcea",
+   "hair": "#2b140a",
+   "tunic": "#d6dcea",
+   "sash": "#d6dcea",
+   "upper": "#d6dcea",
+   "lower": "#d6dcea",
+   "hem": "#2b140a",
    "bare": true,
-   "jatabun": "#140c08",
+   "jatabun": "#2b140a",
    "tilak": true,
    "mala": true,
-   "ajina": "#b5792e",
    "build": 1.1,
    "third_eye": true,
-   "trishul": true
+   "trishul": true,
+   "moon": true,
+   "ganga": true,
+   "neelkanth": true,
+   "tiger": true,
+   "necksnake": true,
+   "ashlines": true
   },
   "kalabhairav": {
    "name": "कालभैरव",
@@ -215,6 +221,33 @@
     "R": "damaru"
    },
    "kapala": true
+  },
+  "shiv_lat": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#d6dcea",
+   "hair": "#2b140a",
+   "tunic": "#d6dcea",
+   "sash": "#d6dcea",
+   "upper": "#d6dcea",
+   "lower": "#d6dcea",
+   "hem": "#2b140a",
+   "bare": true,
+   "jatabun": "#2b140a",
+   "tilak": true,
+   "mala": true,
+   "build": 1.1,
+   "third_eye": true,
+   "trishul": true,
+   "moon": true,
+   "ganga": true,
+   "neelkanth": true,
+   "tiger": true,
+   "necksnake": true,
+   "ashlines": true,
+   "hairlock": true
   }
  },
  "SHOTS": [
@@ -352,24 +385,17 @@
    "line": "n4",
    "bg": "divine",
    "mood": "anger",
-   "cam": "two",
+   "cam": "speaker",
    "cast": [
     {
-     "who": "shiv",
-     "x": 400,
-     "pose": "stand",
-     "face": "angry",
-     "look": "auto"
-    },
-    {
-     "who": "kalabhairav",
-     "x": 800,
-     "pose": "stand",
+     "who": "shiv_lat",
+     "x": 680,
+     "pose": "point",
      "face": "angry",
      "look": "auto"
     }
    ],
-   "show": "शिव क्रोधित, पास में कालभैरव गुस्से में"
+   "show": "शिव जी अपनी जटा से एक लट तोड़कर फेंकते हुए, क्रोध भरा चेहरा"
   },
   {
    "line": "n4",
@@ -530,5 +556,5 @@
    }
   ]
  },
- "VERSION": 4
+ "VERSION": 6
 }

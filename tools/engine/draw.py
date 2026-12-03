@@ -114,7 +114,7 @@ def glow(c, x, hy, u, kind):
 PIV = {}
 
 
-def draw_state(file, who, pose="stand", face="neutral", look=0.0, mouth="X", blink=False, shadow=False, walk=None, big=False, part="all", hstyle="relaxed", side=0):
+def draw_state(file, who, pose="stand", face="neutral", look=0.0, mouth="X", blink=False, shadow=False, walk=None, big=False, part="all", hstyle="relaxed", side=0, spin=0.0):
     meta = SP.char_meta(who, EPI)
     big = big or meta.get("big", False)
     CW, CH, HS = (680, 900, 650) if big else (560, 760, 520)
@@ -125,6 +125,7 @@ def draw_state(file, who, pose="stand", face="neutral", look=0.0, mouth="X", bli
         glow(c, x, top + 0.5 * u, u, meta["glow"])
     if who in ("ram", "lakshman") and part in ("all", "body"):
         bglib.bow_back(c, x, feet - HS, HS / 5); bglib.quiver(c, x, feet - HS, HS / 5)
+    C.SPIN = spin
     C.WALK = walk
     C.SIDE = side if walk is not None else 0
     arms = join_arms(who) if pose in JOIN_POSES else ARMS.get(pose, ARMS["stand"])
@@ -141,7 +142,7 @@ def draw_state(file, who, pose="stand", face="neutral", look=0.0, mouth="X", bli
            hand=hand, part=part, wrist=None if walk is not None else wr, hscale=HSCALE)
     if part != "all" or who not in PIV:      # jod ki jagah sirf seedhe latke tukdon se; poori tasveer (cover) ise badal na de, warna kohni toot jaati hai
         PIV[who] = {"scale": (1.0), "cw": CW, "namaste": [float(v) for v in join_arms(who)], "piv": [list(map(float, t)) for t in info["pivots"]], "head": list(map(float, info["headpiv"]))}
-    C.WALK = None; C.SIDE = 0
+    C.WALK = None; C.SIDE = 0; C.SPIN = 0.0
     if meta.get("rakshas") and part in ("all", "body"):
         horns_fangs(c, x, top, u)
     if shadow:   # first entry of a rakshasa: black shadow with glowing red eyes

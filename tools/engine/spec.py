@@ -41,7 +41,7 @@ KIT_COLOURS = {"kind", "skin", "hair", "tunic", "sash", "upper", "lower", "hem",
                "crown", "jewel", "bare", "skirt", "mous", "beard", "age", "belly", "browt", "halo", "ajina", "jata", "child",
                "saree", "blouse", "border", "stoop", "hook", "jowl", "eyeh", "browcol", "bandcol", "pagdi", "pagdi2",
                "beardlen", "jatabun", "tilak", "mala", "kamandalu", "feather",
-               "heads", "arms4", "third_eye", "fangs", "mundamala", "snake", "flame", "trishul", "kapala"}
+               "heads", "arms4", "third_eye", "fangs", "mundamala", "snake", "flame", "trishul", "kapala", "neelkanth", "moon", "ganga", "tiger", "hairlock", "necksnake", "ashlines"}
 
 
 def load(path):
@@ -140,6 +140,10 @@ def shot_states(entry, shot, epi):
         out[hb] = ph; out[f"{hb}_blink"] = dict(ph, blink=True)
         if speaker(shot["line"], epi) == entry["who"] and not p["shadow"]:
             for m in ("A", "B", "E", "O", "M"): out[f"{hb}_{m}"] = dict(ph, mouth=m)
+        if epi.get("NEW_CHARS", {}).get(entry["who"], {}).get("heads", 1) >= 3:     # ghumte sir: har tasveer ke 6 charan
+            for k_, v_ in list(out.items()):
+                if k_.startswith(hb):
+                    for i_ in range(6): out[f"{k_}_s{i_}"] = dict(v_, spin=i_ / 6)
         return out
     out[base] = dict(p); out[f"{base}_blink"] = dict(p, blink=True)
     if speaker(shot["line"], epi) == entry["who"] and not p["shadow"]:
