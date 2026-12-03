@@ -1,5 +1,5 @@
 {
- "note": "Bhag 8-9: Valmiki (pehle se bane). Bhag 10 se rajyabhishek tak: 1987 Ramayan serial; 'facts' Wikipedia ke saar aur episode ke naamon se (plans/SERIAL_REF.md). Facts ke bahar koi ghatna nahi. Tithi = shaam 7 baje IST post. | 2 Dec 2026 (owner ka hukm): Ramayan hafte mein 1 (ravivaar); baaki roz naya topic (source=topic, bhag 101+): mahine ke tyohar + bhagwan/granth ki kahani. Topic ke facts hi source hain. | 3 Dec 2026 (owner ka hukm): roz ka Ramayan band. Ramayan sirf ravivaar ko, 2 bhaag: subah 9 baje aur shaam 7 baje IST (har item mein 'time'). Baaki dino roz shaam 7 baje naya topic (ravivaar ko bhi topic, par dopahar 1 baje, kyunki shaam 7 baje Ramayan hai).",
+ "note": "Bhag 8-9: Valmiki (pehle se bane). Bhag 10 se rajyabhishek tak: 1987 Ramayan serial; 'facts' Wikipedia ke saar aur episode ke naamon se (plans/SERIAL_REF.md). Facts ke bahar koi ghatna nahi. Tithi = shaam 7 baje IST post. | 2 Dec 2026 (owner ka hukm): Ramayan hafte mein 1 (ravivaar); baaki roz naya topic (source=topic, bhag 101+): mahine ke tyohar + bhagwan/granth ki kahani. Topic ke facts hi source hain. | 3 Dec 2026 (owner ka hukm): roz ka Ramayan band. Ramayan sirf ravivaar ko, 2 bhaag: subah 9 baje aur shaam 7 baje IST (har item mein 'time'). Baaki dino roz shaam 7 baje naya topic (ravivaar ko bhi topic, par dopahar 1 baje, kyunki shaam 7 baje Ramayan hai). | 3 Dec 2026: Bhag 102 (Kalabhairav) aaj shaam 7 baje post (owner ka hukm), isliye queue se hata diya; baaki topic ek ek din aage khiske.",
  "start_bhag": 8,
  "start_date": "2026-11-26",
  "episodes": [
@@ -36,26 +36,6 @@
    "time": "19:00"
   },
   {
-   "bhag": 102,
-   "date": "2026-12-05",
-   "topic": "Shiv ke Kalabhairav roop ne Brahma ka paanchwa sir kyun kaata",
-   "sargas": "",
-   "source": "topic",
-   "granth": "शिव पुराण",
-   "facts": [
-    "Brahma ke paanch sir the aur ek baar unhone apne ko sabse bada bataya.",
-    "Shiv ke krodh se Kalabhairav prakat hue.",
-    "Kalabhairav ne Brahma ka ek (paanchwa) sir kaat diya.",
-    "Kaha jata hai ki wo sir unke haath se chipak gaya aur wo tab tak ghoome jab tak Kashi nahi pahunche, jahan wo sir gir gaya."
-   ],
-   "tags": [
-    "kalabhairav",
-    "shiv",
-    "mahadev"
-   ],
-   "time": "19:00"
-  },
-  {
    "bhag": 10,
    "date": "2026-12-06",
    "topic": "Ahalya ka uddhar",
@@ -70,7 +50,7 @@
   },
   {
    "bhag": 103,
-   "date": "2026-12-06",
+   "date": "2026-12-05",
    "topic": "Shiv ne Halahal vish kyun piya",
    "sargas": "",
    "source": "topic",
@@ -103,7 +83,7 @@
   },
   {
    "bhag": 104,
-   "date": "2026-12-07",
+   "date": "2026-12-06",
    "topic": "Karna ne kavach-kundal kyun de diye",
    "sargas": "",
    "source": "topic",
@@ -123,7 +103,7 @@
   },
   {
    "bhag": 105,
-   "date": "2026-12-08",
+   "date": "2026-12-07",
    "topic": "Hanuman ne Surya ko phal samajh kar kya kiya",
    "sargas": "",
    "source": "topic",
@@ -143,7 +123,7 @@
   },
   {
    "bhag": 106,
-   "date": "2026-12-09",
+   "date": "2026-12-08",
    "topic": "Mata Lakshmi ne Vishnu ko hi kyun chuna",
    "sargas": "",
    "source": "topic",
@@ -162,7 +142,7 @@
   },
   {
    "bhag": 107,
-   "date": "2026-12-10",
+   "date": "2026-12-09",
    "topic": "5 saal ke Dhruv ko Bhagwan kaise mile",
    "sargas": "",
    "source": "topic",
@@ -182,7 +162,7 @@
   },
   {
    "bhag": 108,
-   "date": "2026-12-11",
+   "date": "2026-12-10",
    "topic": "Abhimanyu chakravyuh mein kyun fans gaya",
    "sargas": "",
    "source": "topic",
@@ -203,7 +183,7 @@
   },
   {
    "bhag": 109,
-   "date": "2026-12-12",
+   "date": "2026-12-11",
    "topic": "Ram-Sita ka vivah: Vivah Panchami ki kahani",
    "sargas": "",
    "source": "topic",
@@ -237,7 +217,7 @@
   },
   {
    "bhag": 110,
-   "date": "2026-12-13",
+   "date": "2026-12-12",
    "topic": "Parvati ne Shiv ko paane ke liye kitni kathin tapasya ki",
    "sargas": "",
    "source": "topic",
@@ -271,7 +251,7 @@
   },
   {
    "bhag": 111,
-   "date": "2026-12-14",
+   "date": "2026-12-13",
    "topic": "Krishna ne Sudama ke chiwde kyun khaye",
    "sargas": "",
    "source": "topic",
@@ -291,7 +271,7 @@
   },
   {
    "bhag": 112,
-   "date": "2026-12-15",
+   "date": "2026-12-14",
    "topic": "Dhanu Sankranti par Surya Dev ka rath kaisa hai",
    "sargas": "",
    "source": "topic",
@@ -310,7 +290,7 @@
   },
   {
    "bhag": 113,
-   "date": "2026-12-16",
+   "date": "2026-12-15",
    "topic": "Mata Annapurna ne Shiv ko bhiksha kyun di",
    "sargas": "",
    "source": "topic",
@@ -330,7 +310,7 @@
   },
   {
    "bhag": 114,
-   "date": "2026-12-17",
+   "date": "2026-12-16",
    "topic": "Ekalavya ne angootha kyun de diya",
    "sargas": "",
    "source": "topic",
@@ -350,7 +330,7 @@
   },
   {
    "bhag": 115,
-   "date": "2026-12-18",
+   "date": "2026-12-17",
    "topic": "Gita Jayanti: Krishna ne Arjun ko kya samjhaya",
    "sargas": "",
    "source": "topic",
@@ -370,7 +350,7 @@
   },
   {
    "bhag": 116,
-   "date": "2026-12-19",
+   "date": "2026-12-18",
    "topic": "Bhima ne Hanuman ki poonchh kyun nahi uthayi",
    "sargas": "",
    "source": "topic",
@@ -403,7 +383,7 @@
   },
   {
    "bhag": 117,
-   "date": "2026-12-20",
+   "date": "2026-12-19",
    "topic": "Sudarshan chakra Durvasa ke peeche kyun pada",
    "sargas": "",
    "source": "topic",
@@ -436,7 +416,7 @@
   },
   {
    "bhag": 118,
-   "date": "2026-12-21",
+   "date": "2026-12-20",
    "topic": "Dattatreya ke 24 guru kaun the",
    "sargas": "",
    "source": "topic",
@@ -456,7 +436,7 @@
   },
   {
    "bhag": 119,
-   "date": "2026-12-22",
+   "date": "2026-12-21",
    "topic": "Gajendra ko magarmachh se kisne bachaya",
    "sargas": "",
    "source": "topic",
@@ -476,7 +456,7 @@
   },
   {
    "bhag": 120,
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "topic": "Bhagirath Ganga ko dharti par kyun laaye",
    "sargas": "",
    "source": "topic",
@@ -496,7 +476,7 @@
   },
   {
    "bhag": 121,
-   "date": "2026-12-24",
+   "date": "2026-12-23",
    "topic": "Savitri ne Yamraj se pati ke praan kaise wapas liye",
    "sargas": "",
    "source": "topic",
@@ -516,7 +496,7 @@
   },
   {
    "bhag": 122,
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "topic": "Markandeya ne Yamraj ko kaise rok liya",
    "sargas": "",
    "source": "topic",
@@ -536,7 +516,7 @@
   },
   {
    "bhag": 123,
-   "date": "2026-12-26",
+   "date": "2026-12-25",
    "topic": "Bhishma ne baanon ki shayya par kya kiya",
    "sargas": "",
    "source": "topic",
@@ -571,7 +551,7 @@
   },
   {
    "bhag": 124,
-   "date": "2026-12-27",
+   "date": "2026-12-26",
    "topic": "Vishnu ke das avatar: ek minute mein",
    "sargas": "",
    "source": "topic",
@@ -605,7 +585,7 @@
   },
   {
    "bhag": 125,
-   "date": "2026-12-28",
+   "date": "2026-12-27",
    "topic": "Raja Shibi ne kabootar ke liye apna maans kyun diya",
    "sargas": "",
    "source": "topic",
