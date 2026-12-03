@@ -107,6 +107,8 @@
   "date": "2026-12-03",
   "time": "19:00",
   "auto": true,
-  "status": "ready"
+  "status": "ready",
+  "youtube_id": "tql5bTcFjyc",
+  "youtube_pending": true
  }
 }
