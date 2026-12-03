@@ -1,0 +1,595 @@
+{
+ "NAME": "Katha_Kalabhairav_Ramayan_Style",
+ "COVER_NAME": "Katha_Kalabhairav_Ramayan_Style_Cover",
+ "BHAG": 102,
+ "QUESTION": "कालभैरव ने ब्रह्मा का सिर क्यों काटा?",
+ "LINES": {
+  "n1": [
+   "कालभैरव ने ब्रह्मा जी का पाँचवाँ सिर क्यों काटा?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "ब्रह्मा जी के पाँच सिर थे, और एक बार उन्होंने खुद को सबसे बड़ा बताया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "br1": [
+   "मैं ही सबसे बड़ा हूँ!",
+   "-15%",
+   "-25Hz"
+  ],
+  "n3": [
+   "यह सुनकर महादेव को क्रोध आ गया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n4": [
+   "उन्होंने अपनी जटा से एक लट तोड़कर फेंकी, और उसी से धुएँ में कालभैरव प्रकट हुए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "कालभैरव ने ब्रह्मा जी का पाँचवाँ सिर काट दिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "कहा जाता है, वह सिर उनके हाथ से चिपक गया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n7": [
+   "वे तब तक घूमते रहे, जब तक काशी नहीं पहुँचे, जहाँ वह सिर गिर गया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n8": [
+   "यह कथा शिव पुराण की है। अगली कथा के लिए कमेंट में लिखिए: हर हर महादेव",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "br1": "brahma"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "कालभैरव",
+   "क्रोध"
+  ],
+  "n2": [
+   "पाँच",
+   "बड़ा"
+  ],
+  "br1": [
+   "सबसे",
+   "बड़ा"
+  ],
+  "n3": [
+   "क्रोध"
+  ],
+  "n4": [
+   "जटा",
+   "धुएँ"
+  ],
+  "n5": [
+   "पाँचवाँ",
+   "सिर"
+  ],
+  "n6": [
+   "चिपक"
+  ],
+  "n7": [
+   "काशी"
+  ],
+  "n8": [
+   "महादेव"
+  ]
+ },
+ "NEW_CHARS": {
+  "brahma": {
+   "name": "ब्रह्मा जी",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#dd8a3a",
+   "hair": "#f2eee4",
+   "beard": "#f6f2ea",
+   "tunic": "#f6f0e2",
+   "sash": "#f08a1c",
+   "upper": "#f08a1c",
+   "lower": "#f6f0e2",
+   "hem": "#d9a21c",
+   "bare": true,
+   "crown": true,
+   "beardlen": 1.6,
+   "mala": true,
+   "age": 3,
+   "kamandalu": true,
+   "arms4": {
+    "L": "veda",
+    "R": "mala"
+   },
+   "heads": 5
+  },
+  "brahma4": {
+   "name": "ब्रह्मा जी",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#dd8a3a",
+   "hair": "#f2eee4",
+   "beard": "#f6f2ea",
+   "tunic": "#f6f0e2",
+   "sash": "#f08a1c",
+   "upper": "#f08a1c",
+   "lower": "#f6f0e2",
+   "hem": "#d9a21c",
+   "bare": true,
+   "crown": true,
+   "beardlen": 1.6,
+   "mala": true,
+   "age": 3,
+   "kamandalu": true,
+   "arms4": {
+    "L": "veda",
+    "R": "mala"
+   },
+   "heads": 4
+  },
+  "shiv": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#7aa6e0",
+   "hair": "#2b140a",
+   "tunic": "#7aa6e0",
+   "sash": "#7aa6e0",
+   "upper": "#7aa6e0",
+   "lower": "#7aa6e0",
+   "hem": "#2b140a",
+   "bare": true,
+   "jatabun": "#2b140a",
+   "tilak": true,
+   "mala": true,
+   "build": 1.1,
+   "third_eye": true,
+   "trishul": true,
+   "moon": true,
+   "ganga": true,
+   "neelkanth": true,
+   "tiger": true,
+   "necksnake": true,
+   "ashlines": true
+  },
+  "kalabhairav": {
+   "name": "कालभैरव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#1f2a48",
+   "hair": "#0c0b10",
+   "tunic": "#7a1010",
+   "sash": "#1a1a1e",
+   "upper": "#1f2a48",
+   "lower": "#7a1010",
+   "hem": "#c9a02a",
+   "bare": true,
+   "jatabun": "#6b1f10",
+   "build": 1.15,
+   "mous": "#0c0b10",
+   "flame": true,
+   "third_eye": true,
+   "fangs": true,
+   "mundamala": true,
+   "snake": true,
+   "ajina": "#b5792e",
+   "arms4": {
+    "L": "none",
+    "R": "none"
+   }
+  },
+  "kalabhairav2": {
+   "name": "कालभैरव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#1f2a48",
+   "hair": "#0c0b10",
+   "tunic": "#7a1010",
+   "sash": "#1a1a1e",
+   "upper": "#1f2a48",
+   "lower": "#7a1010",
+   "hem": "#c9a02a",
+   "bare": true,
+   "jatabun": "#6b1f10",
+   "build": 1.15,
+   "mous": "#0c0b10",
+   "flame": true,
+   "third_eye": true,
+   "fangs": true,
+   "mundamala": true,
+   "snake": true,
+   "ajina": "#b5792e",
+   "arms4": {
+    "L": "none",
+    "R": "none"
+   },
+   "kapala": true
+  },
+  "shiv_lat": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#7aa6e0",
+   "hair": "#2b140a",
+   "tunic": "#7aa6e0",
+   "sash": "#7aa6e0",
+   "upper": "#7aa6e0",
+   "lower": "#7aa6e0",
+   "hem": "#2b140a",
+   "bare": true,
+   "jatabun": "#2b140a",
+   "tilak": true,
+   "mala": true,
+   "build": 1.1,
+   "third_eye": true,
+   "trishul": true,
+   "moon": true,
+   "ganga": true,
+   "neelkanth": true,
+   "tiger": true,
+   "necksnake": true,
+   "ashlines": true,
+   "hairlock": true
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "mood": "anger",
+   "chip": "कालभैरव",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 680,
+     "pose": "stand",
+     "face": "angry",
+     "look": "auto"
+    }
+   ],
+   "show": "कालभैरव गुस्से में, भौंहें तनी हुई"
+  },
+  {
+   "line": "n1",
+   "at_word": "ब्रह्मा",
+   "bg": "divine",
+   "mood": "wonder",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "brahma",
+     "x": 680,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "auto"
+    }
+   ],
+   "show": "ब्रह्मा जी शांत खड़े, पाँच सिरों वाले देव"
+  },
+  {
+   "line": "n2",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "ब्रह्मा जी",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "brahma",
+     "x": 680,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "auto"
+    }
+   ],
+   "show": "ब्रह्मा जी शांत खड़े"
+  },
+  {
+   "line": "n2",
+   "at_word": "खुद",
+   "bg": "divine",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "brahma",
+     "x": 680,
+     "pose": "point",
+     "face": "stern",
+     "look": "auto"
+    }
+   ],
+   "show": "ब्रह्मा जी उँगली से खुद की ओर इशारा करते, चेहरे पर घमंड"
+  },
+  {
+   "line": "br1",
+   "bg": "divine",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "brahma",
+     "x": 680,
+     "pose": "point",
+     "face": "stern",
+     "look": "auto"
+    }
+   ],
+   "show": "ब्रह्मा जी घमंड से उँगली उठाकर बोलते हुए"
+  },
+  {
+   "line": "n3",
+   "bg": "divine",
+   "mood": "anger",
+   "chip": "महादेव",
+   "cam": "two",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 400,
+     "pose": "stand",
+     "face": "angry",
+     "look": "auto"
+    },
+    {
+     "who": "brahma",
+     "x": 800,
+     "pose": "stand",
+     "face": "shock",
+     "look": "auto"
+    }
+   ],
+   "show": "शिव क्रोध में, ब्रह्मा जी हैरान"
+  },
+  {
+   "line": "n3",
+   "at_word": "क्रोध",
+   "bg": "divine",
+   "mood": "anger",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 400,
+     "pose": "stand",
+     "face": "angry",
+     "look": "auto"
+    },
+    {
+     "who": "brahma",
+     "x": 800,
+     "pose": "stand",
+     "face": "shock",
+     "look": "auto"
+    }
+   ],
+   "show": "शिव की आँखों में क्रोध, ब्रह्मा जी सहमे"
+  },
+  {
+   "line": "n4",
+   "bg": "divine",
+   "mood": "anger",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "shiv_lat",
+     "x": 680,
+     "pose": "point",
+     "face": "angry",
+     "look": "auto"
+    }
+   ],
+   "show": "शिव जी अपनी जटा से एक लट तोड़कर फेंकते हुए, क्रोध भरा चेहरा"
+  },
+  {
+   "line": "n4",
+   "at_word": "उसी",
+   "bg": "divine",
+   "mood": "anger",
+   "cam": "two",
+   "fx": [
+    {
+     "type": "smoke",
+     "to": "kalabhairav",
+     "at_word": "उसी",
+     "reveal_at_word": "कालभैरव"
+    }
+   ],
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 400,
+     "pose": "stand",
+     "face": "stern",
+     "look": "auto"
+    },
+    {
+     "who": "kalabhairav",
+     "x": 800,
+     "pose": "stand",
+     "face": "angry",
+     "look": "auto"
+    }
+   ],
+   "show": "शिव जी त्रिशूल थामे गंभीर, फेंकी हुई लट की जगह से धुआँ उठता है और धुएँ से कालभैरव प्रकट होते हैं"
+  },
+  {
+   "line": "n5",
+   "bg": "divine",
+   "mood": "anger",
+   "cam": "two",
+   "src": "शिव पुराण",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 400,
+     "pose": "point",
+     "face": "angry",
+     "look": "auto"
+    },
+    {
+     "who": "brahma",
+     "x": 800,
+     "pose": "stand",
+     "face": "shock",
+     "look": "auto"
+    }
+   ],
+   "show": "कालभैरव बिना किसी हथियार के ब्रह्मा जी की ओर उँगली बढ़ाते हैं, ब्रह्मा जी हैरान"
+  },
+  {
+   "line": "n5",
+   "at_word": "काट",
+   "bg": "divine",
+   "mood": "fear",
+   "cam": "wide",
+   "fx": [
+    {
+     "type": "headfly",
+     "from": "brahma4",
+     "to": "kalabhairav",
+     "at_word": "काट"
+    }
+   ],
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 400,
+     "pose": "point",
+     "face": "angry",
+     "look": "auto"
+    },
+    {
+     "who": "brahma4",
+     "x": 800,
+     "pose": "stand",
+     "face": "shock",
+     "look": "auto"
+    }
+   ],
+   "show": "कालभैरव के नाख़ून की चमक से ब्रह्मा जी का पाँचवाँ सिर कटकर हवा में उड़ता है"
+  },
+  {
+   "line": "n5",
+   "at_word": "दिया",
+   "bg": "divine",
+   "mood": "fear",
+   "cam": "two",
+   "cast": [
+    {
+     "who": "kalabhairav2",
+     "x": 400,
+     "pose": "stand",
+     "face": "stern",
+     "look": "auto",
+     "solid": true
+    },
+    {
+     "who": "brahma4",
+     "x": 800,
+     "pose": "stand",
+     "face": "sad",
+     "look": "auto"
+    }
+   ],
+   "show": "कालभैरव के हाथ में कटा सिर, ब्रह्मा जी चार सिरों के साथ दुखी"
+  },
+  {
+   "line": "n6",
+   "bg": "divine",
+   "mood": "sorrow",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "kalabhairav2",
+     "x": 680,
+     "pose": "stand",
+     "face": "worry",
+     "look": "auto",
+     "solid": true
+    }
+   ],
+   "show": "कालभैरव उदास चेहरे के साथ हाथ को देखते हुए"
+  },
+  {
+   "line": "n7",
+   "bg": "river",
+   "mood": "sorrow",
+   "chip": "काशी",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "kalabhairav2",
+     "x": 300,
+     "pose": "walk",
+     "face": "worry",
+     "look": "auto",
+     "to_x": 900
+    }
+   ],
+   "show": "कालभैरव चिंतित चेहरे से नदी किनारे चलते हुए"
+  },
+  {
+   "line": "n7",
+   "at_word": "काशी",
+   "bg": "river",
+   "mood": "wonder",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "kalabhairav2",
+     "x": 900,
+     "pose": "stand",
+     "face": "sad",
+     "look": "auto",
+     "solid": true
+    }
+   ],
+   "show": "कालभैरव काशी पहुँचकर राहत और उदासी में खड़े"
+  },
+  {
+   "line": "n8",
+   "bg": "divine",
+   "mood": "joy",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "auto"
+    }
+   ],
+   "show": "शिव मुस्कुराकर आशीर्वाद देते हुए"
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "कालभैरव का रहस्य!",
+  "cast": [
+   {
+    "who": "kalabhairav",
+    "x": 680,
+    "pose": "angry",
+    "face": "angry",
+    "look": "auto"
+   }
+  ]
+ },
+ "VERSION": 1,
+ "TAG": "शिव पुराण कथा"
+}
