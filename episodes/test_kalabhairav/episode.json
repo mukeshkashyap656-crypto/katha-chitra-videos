@@ -26,7 +26,7 @@
    "+0Hz"
   ],
   "n4": [
-   "उन्होंने अपनी जटा से एक लट तोड़कर फेंकी, और उसी से कालभैरव प्रकट हुए।",
+   "उन्होंने अपनी जटा से एक लट तोड़कर फेंकी, और उसी से धुएँ में कालभैरव प्रकट हुए।",
    "+0%",
    "+0Hz"
   ],
@@ -72,7 +72,7 @@
   ],
   "n4": [
    "जटा",
-   "कालभैरव"
+   "धुएँ"
   ],
   "n5": [
    "पाँचवाँ",
@@ -186,11 +186,10 @@
    "fangs": true,
    "mundamala": true,
    "snake": true,
-   "trishul": true,
    "ajina": "#b5792e",
    "arms4": {
-    "L": "pasha",
-    "R": "damaru"
+    "L": "none",
+    "R": "none"
    }
   },
   "kalabhairav2": {
@@ -214,11 +213,10 @@
    "fangs": true,
    "mundamala": true,
    "snake": true,
-   "trishul": true,
    "ajina": "#b5792e",
    "arms4": {
-    "L": "pasha",
-    "R": "damaru"
+    "L": "none",
+    "R": "none"
    },
    "kapala": true
   },
@@ -301,6 +299,24 @@
     }
    ],
    "show": "ब्रह्मा जी शांत खड़े"
+  },
+  {
+   "line": "n2",
+   "at_word": "पाँच",
+   "bg": "divine",
+   "mood": "wonder",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "brahma",
+     "x": 680,
+     "pose": "stand",
+     "face": "firm",
+     "look": "auto",
+     "spin": true
+    }
+   ],
+   "show": "ब्रह्मा जी धीरे-धीरे घूमते हैं और उनके पाँचों सिर एक-एक कर दिखते हैं"
   },
   {
    "line": "n2",
@@ -399,14 +415,16 @@
   },
   {
    "line": "n4",
-   "at_word": "प्रकट",
+   "at_word": "उसी",
    "bg": "divine",
-   "mood": "wonder",
-   "cam": "speaker",
+   "mood": "anger",
+   "cam": "two",
    "fx": [
     {
-     "type": "light",
-     "to": "kalabhairav"
+     "type": "smoke",
+     "to": "kalabhairav",
+     "at_word": "उसी",
+     "reveal_at_word": "कालभैरव"
     }
    ],
    "cast": [
@@ -425,7 +443,7 @@
      "look": "auto"
     }
    ],
-   "show": "कालभैरव सुनहरी रोशनी में प्रकट, शिव गंभीर"
+   "show": "शिव जी त्रिशूल थामे गंभीर, फेंकी हुई लट की जगह से धुआँ उठता है और धुएँ से कालभैरव प्रकट होते हैं"
   },
   {
    "line": "n5",
@@ -437,7 +455,7 @@
     {
      "who": "kalabhairav",
      "x": 400,
-     "pose": "stand",
+     "pose": "point",
      "face": "angry",
      "look": "auto"
     },
@@ -449,19 +467,27 @@
      "look": "auto"
     }
    ],
-   "show": "कालभैरव ब्रह्मा जी की ओर क्रोध से, ब्रह्मा जी हैरान"
+   "show": "कालभैरव बिना किसी हथियार के ब्रह्मा जी की ओर उँगली बढ़ाते हैं, ब्रह्मा जी हैरान"
   },
   {
    "line": "n5",
-   "at_word": "सिर",
+   "at_word": "काट",
    "bg": "divine",
    "mood": "fear",
-   "cam": "speaker",
+   "cam": "wide",
+   "fx": [
+    {
+     "type": "headfly",
+     "from": "brahma4",
+     "to": "kalabhairav",
+     "at_word": "काट"
+    }
+   ],
    "cast": [
     {
-     "who": "kalabhairav2",
+     "who": "kalabhairav",
      "x": 400,
-     "pose": "stand",
+     "pose": "point",
      "face": "angry",
      "look": "auto"
     },
@@ -473,7 +499,32 @@
      "look": "auto"
     }
    ],
-   "show": "कालभैरव गुस्से में, ब्रह्मा जी डरे हुए"
+   "show": "कालभैरव के नाख़ून की चमक से ब्रह्मा जी का पाँचवाँ सिर कटकर हवा में उड़ता है"
+  },
+  {
+   "line": "n5",
+   "at_word": "दिया",
+   "bg": "divine",
+   "mood": "fear",
+   "cam": "two",
+   "cast": [
+    {
+     "who": "kalabhairav2",
+     "x": 400,
+     "pose": "stand",
+     "face": "stern",
+     "look": "auto",
+     "solid": true
+    },
+    {
+     "who": "brahma4",
+     "x": 800,
+     "pose": "stand",
+     "face": "sad",
+     "look": "auto"
+    }
+   ],
+   "show": "कालभैरव के हाथ में कटा सिर, ब्रह्मा जी चार सिरों के साथ दुखी"
   },
   {
    "line": "n6",
@@ -486,7 +537,8 @@
      "x": 680,
      "pose": "stand",
      "face": "worry",
-     "look": "auto"
+     "look": "auto",
+     "solid": true
     }
    ],
    "show": "कालभैरव उदास चेहरे के साथ हाथ को देखते हुए"
@@ -521,7 +573,8 @@
      "x": 900,
      "pose": "stand",
      "face": "sad",
-     "look": "auto"
+     "look": "auto",
+     "solid": true
     }
    ],
    "show": "कालभैरव काशी पहुँचकर राहत और उदासी में खड़े"
@@ -556,5 +609,5 @@
    }
   ]
  },
- "VERSION": 6
+ "VERSION": 7
 }

@@ -297,6 +297,12 @@ done = set()
 for key, st in SP.all_states(EPI).items():
     if key in done: continue
     draw_state(key, **st); done.add(key)
+for _sh in EPI["SHOTS"]:
+    for _fx in _sh.get("fx", []):
+        if _fx.get("type") == "headfly" and "fx_head" not in done:       # kata hua sir (sirf chehra), udne ke liye
+            _s = cairo.ImageSurface(cairo.FORMAT_ARGB32, int(300 * KS), int(300 * KS)); _c = cairo.Context(_s); _c.scale(KS, KS)
+            C.face(_c, C.CHARS[SP.kit_name(_fx["from"])], 150, 140, 105, "X", False, "shock", 0.0, 0.0)
+            _s.write_to_png(f"{OUT}/fx_head.png"); done.add("fx_head")
 json.dump(PIV, open(f"{OUT}/pivots.json", "w"))
 print("characters:", len(done), "pictures")
 

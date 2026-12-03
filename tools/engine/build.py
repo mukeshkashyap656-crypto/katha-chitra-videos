@@ -222,14 +222,15 @@ for si, sh in enumerate(SHOTS):
         lay = SP.layered(e, sh) and p["who"] in PIVOTS
         hb = f"{base}_h" if lay else base                     # layered people: only the HEAD picture changes (blink / mouth)
         off = (ci * 1.3 + si * 0.7) % 3.4
-        _spin = lay and EPI.get("NEW_CHARS", {}).get(e["who"], {}).get("heads", 1) >= 3
+        _spin = bool(lay and e.get("spin") and EPI.get("NEW_CHARS", {}).get(e["who"], {}).get("heads", 1) >= 3)
         def state(t, e=e, base=hb, p=p, keys=keys, off=off, _spin=_spin):
             if p["pose"] == "walk": return f"{base}_walk{int((t - t0) / 0.13) % 4}"
             if sp == e["who"] and T[k] - LIP_LEAD / FPS <= t < E[k] and not p["shadow"]:
                 m = mouth(k, t); r_ = base if m == "X" else f"{base}_{m}"
             else:
                 r_ = f"{base}_blink" if blink(t, off) and f"{base}_blink" in keys else base
-            return r_ + (f"_s{int(((t - t0) / 1.5) % 1 * 6)}" if _spin else "")
+            if _spin: return f"{base}_s{min(29, max(0, int((t - t0) / max(0.5, t1 - t0) * 30)))}"      # ek poora chakkar shot bhar mein
+            return r_
         cid = f"s{si}c{ci}"; big = is_big(e["who"]); w_, h_, top = (BW, BH, BTOP) if big else (DW, DH, DTOP)
         top -= e.get("lift", 0)
         first = state(t0)
@@ -295,6 +296,35 @@ for si, sh in enumerate(SHOTS):
                 did = f"rn{si}_{fi}_{d}"
                 parts.append(f'<div id="{did}" style="position:absolute;left:{x0:.0f}px;top:-80px;width:5px;height:{ln:.0f}px;border-radius:3px;background:{col};opacity:.85;transform:rotate(8deg)"></div>')
                 fx_js.append(f'tl.fromTo("#{did}",{{y:0}},{{y:1760,duration:0.75,ease:"none",repeat:{max(1, int((t1 - t0) / 0.75))},immediateRender:false}},{t0 + dl:.3f});')
+            continue
+        if fx["type"] == "smoke":          # dhua uthta hai; kirdaar dhue se prakat (reveal_at_word)
+            ci_ = next(i for i, e in enumerate(cast) if e["who"] == fx["to"]); lx, ly = chest(cast[ci_]); cid_ = f"s{si}c{ci_}"
+            import random as _r; rr = _r.Random(si * 11 + fi)
+            for d in range(18):
+                px = lx + rr.uniform(-140, 140); py = 1440 + rr.uniform(-60, 40); dl = rr.uniform(0, 1.0); du = rr.uniform(1.4, 2.2); rise = rr.uniform(520, 980)
+                did = f"sm{si}_{fi}_{d}"; sz = rr.uniform(230, 340)
+                parts.append(f'<div id="{did}" style="position:absolute;left:{px - sz / 2:.0f}px;top:{py - sz / 2:.0f}px;width:{sz:.0f}px;height:{sz:.0f}px;border-radius:50%;'
+                             f'background:radial-gradient(circle,rgba(34,32,42,.95) 0%,rgba(58,56,70,.7) 46%,rgba(60,58,72,0) 72%);opacity:0"></div>')
+                fx_js.append(f'tl.fromTo("#{did}",{{opacity:0,y:0,scale:0.5}},{{opacity:0.9,y:{-rise * 0.45:.0f},scale:1.2,duration:{du * 0.4:.2f},ease:"power1.out",immediateRender:false}},{tf + dl:.3f});'
+                             f'tl.to("#{did}",{{opacity:0,y:{-rise:.0f},scale:2.1,duration:{du * 0.6:.2f},ease:"power1.in"}},{tf + dl + du * 0.4:.3f});')
+            tr = (wt(k, fx["reveal_at_word"]) if fx.get("reveal_at_word") else None) or (tf + 0.8); tr = max(tf + 0.2, min(tr, t1 - 0.6))
+            fx_js.append(f'tl.set("#{cid_}",{{opacity:0}},{t0:.3f});tl.to("#{cid_}",{{opacity:1,duration:0.6,ease:"power1.out"}},{tr:.3f});')
+            fx_aud.append(f'<audio id="sk{si}_{fi}" src="assets/sfx_whoosh_big.wav" data-start="{tf:.3f}" data-duration="1.02" data-volume="0.6"></audio>')
+            fx_aud.append(f'<audio id="sb{si}_{fi}" src="assets/sfx_boom.wav" data-start="{tr:.3f}" data-duration="1.0" data-volume="0.6"></audio>')
+            continue
+        if fx["type"] == "headfly":        # sir kat kar udta hai (koi hathiyaar nahi): chamak + sir ka arc
+            src = next(e for e in cast if e["who"] == fx["from"]); dst = next(e for e in cast if e["who"] == fx["to"])
+            kit_ = SP.kit_name(src["who"]); fs_ = BW / PIVOTS[kit_]["cw"]; sx_ = src["x"]; sy_ = BTOP - src.get("lift", 0) + (PIVOTS[kit_]["head"][1] - 52) * fs_ - 40
+            bx_, by_ = chest(dst); bx_ += (sx_ - bx_) * 0.12; by_ += 20; hid = f"hf{si}_{fi}"; sl = f"sl{si}_{fi}"
+            parts.append(f'<div id="{sl}" style="position:absolute;left:{sx_ - 220:.0f}px;top:{sy_ - 8:.0f}px;width:440px;height:16px;border-radius:8px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff 50%,rgba(255,255,255,0));'
+                         f'box-shadow:0 0 30px #fff,0 0 60px #ffd45a;transform:rotate(-28deg);opacity:0"></div>')
+            parts.append(f'<img id="{hid}" src="assets/fx_head.png" style="position:absolute;left:{sx_ - 190:.0f}px;top:{sy_ - 190:.0f}px;width:380px;height:380px;opacity:0">')
+            fx_js.append(f'tl.fromTo("#{sl}",{{opacity:1,scale:0.3}},{{opacity:0,scale:1.4,duration:0.4,ease:"power2.out",immediateRender:false}},{tf:.3f});')
+            fx_js.append(f'tl.set("#{hid}",{{opacity:1,x:0,y:0,rotation:0,scale:1}},{tf:.3f});tl.to("#{hid}",{{y:-300,duration:0.35,ease:"power2.out"}},{tf:.3f});'
+                         f'tl.to("#{hid}",{{x:{bx_ - sx_:.0f},rotation:-420,scale:0.7,duration:1.0,ease:"power1.inOut"}},{tf:.3f});'
+                         f'tl.to("#{hid}",{{y:{by_ - sy_:.0f},duration:0.65,ease:"power2.in"}},{tf + 0.35:.3f});tl.set("#{hid}",{{opacity:0}},{tf + 1.02:.3f});')
+            fx_aud.append(f'<audio id="hi{si}_{fi}" src="assets/sfx_impact.wav" data-start="{tf:.3f}" data-duration="1.0" data-volume="0.85"></audio>')
+            fx_aud.append(f'<audio id="hw{si}_{fi}" src="assets/sfx_whoosh_big.wav" data-start="{tf + 0.05:.3f}" data-duration="1.02" data-volume="0.7"></audio>')
             continue
         if fx["type"] == "light":          # sunehri roshni, kirdaar ke PEECHE (chehra na dhake)
             dst = next(e for e in cast if e["who"] == fx["to"]); lx, ly = chest(dst); gid = f"lt{si}_{fi}"

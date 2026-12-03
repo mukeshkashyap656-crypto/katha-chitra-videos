@@ -435,7 +435,7 @@ def face(ctx, c, hx, hy, u, mouth="X", blink=False, emo="neutral", look=0.0, tur
         fill_stroke(ctx, c["mous"], 2.5)
 
 
-def _prop_in_hand(ctx, kind, hx, hy, u, s):
+def _prop_in_hand(ctx, kind, hx, hy, u, s, top=1.25, bot=1.0):
     """Extra-haath ki cheezein (Brahma/Bhairava): veda, mala, damaru, pasha, kapala, trishul."""
     if kind == "veda":                    # Ved ki pothi
         poly(ctx, [(hx - 0.2 * u, hy - 0.16 * u), (hx + 0.2 * u, hy - 0.16 * u), (hx + 0.2 * u, hy + 0.2 * u), (hx - 0.2 * u, hy + 0.2 * u)]); fill_stroke(ctx, "#8a3b1c", 4)
@@ -461,9 +461,9 @@ def _prop_in_hand(ctx, kind, hx, hy, u, s):
         for sx in (-0.07, 0.07):
             ctx.arc(hx + sx * u, hy + 0.1 * u, 0.025 * u, 0, 6.3); ctx.set_source_rgb(*OL); ctx.fill()
     elif kind == "trishul":               # trishul: lamba danda + teen phal
-        ctx.move_to(hx, hy - 1.25 * u); ctx.line_to(hx, hy + 1.0 * u)
+        ctx.move_to(hx, hy - top * u); ctx.line_to(hx, hy + bot * u)
         ctx.set_source_rgb(*OL); ctx.set_line_width(0.065 * u + 5); ctx.stroke_preserve(); ctx.set_source_rgb(*hexc("#8a8f98")); ctx.set_line_width(0.065 * u); ctx.stroke()
-        ty = hy - 1.25 * u
+        ty = hy - top * u
         poly(ctx, [(hx - 0.045 * u, ty + 0.02 * u), (hx, ty - 0.42 * u), (hx + 0.045 * u, ty + 0.02 * u)]); fill_stroke(ctx, "#b9c0cc", 3)
         for sg in (-1, 1):
             ctx.move_to(hx, ty + 0.12 * u); ctx.curve_to(hx + sg * 0.3 * u, ty + 0.1 * u, hx + sg * 0.32 * u, ty - 0.1 * u, hx + sg * 0.3 * u, ty - 0.3 * u)
@@ -759,6 +759,7 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
             _a = ((_i - _mid) * 72 + SPIN * 72 + 180) % 360 - 180; _th = math.radians(_a)
             if math.cos(_th) > 0.08: _vis.append((math.cos(_th), math.sin(_th)))
         _vis.sort(); _fr = _vis[-1]
+        ellipse(ctx, hx, hy + 0.05 * u, 0.42 * u, 0.5 * u); fill_stroke(ctx, c['skin'], 3)     # sir ka beech ka hissa (khaali jagah na dikhe)
         for _cs, _sn in _vis:
             _px = hx + _sn * 0.78 * u; _isf = (_cs, _sn) == _fr
             ctx.save(); ctx.translate(_px, hy); ctx.scale(max(_cs, 0.4), 1); ctx.translate(-_px, -hy)
@@ -868,6 +869,8 @@ def person(ctx, cname, x, feet, H, pose="stand", arms=None, mouth="X", blink=Fal
         ctx.save(); ctx.translate(x, 0); ctx.scale(1.0 if SIDE else 1 - 0.13 * math.cos(WALK) ** 2, 1); ctx.translate(-x, 0)
         if not SIDE: ctx.translate(x, waist_y); ctx.rotate(-0.05 * math.sin(WALK)); ctx.translate(-x, -waist_y)
     # ---- arms ----
+    if c.get("trishul") and part == "body" and prop != "none":    # layered kirdaar: trishul zameen par seedha khada, baayein haath ke paas (haath use pakadta dikhta hai)
+        _prop_in_hand(ctx, "trishul", x - sh_w * 0.97, feet - 1.0 * u, u, -1, top=4.0, bot=1.0)
     la, le, ra, re = arms
     _piv = []
     if part != "all":

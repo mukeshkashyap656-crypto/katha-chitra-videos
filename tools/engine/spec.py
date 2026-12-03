@@ -18,7 +18,9 @@ CAMS = ["auto", "wide", "speaker", "two", "face"]
 MOODS = ["none", "joy", "sorrow", "anger", "fear", "wonder", "night"]
 FX = {"astra": "chamakta baan/astra: from -> to, result: thrown (door ud jaana) | fall (gir jaana) | none",
       "rain": "barish (color: laal = rakt varsha)",
-      "light": "to wale kirdaar ke peeche sunehri roshni (shraap tootna, vardaan, chamatkar)"}
+      "light": "to wale kirdaar ke peeche sunehri roshni (shraap tootna, vardaan, chamatkar)",
+      "smoke": "to wale kirdaar ke paas se dhua uthta hai; reveal_at_word par kirdaar dhue se prakat hota hai",
+      "headfly": "from wale kirdaar ka sir kat kar hawa mein ud kar to wale ke haath mein jaata hai (talwaar nahi)"}
 NEWCHAR_META = {"name", "big", "glow", "rakshas"}
 
 # built-in cast: id -> (drawing-kit name, Hindi name, meta)
@@ -98,7 +100,7 @@ HAND_BY_POSE = {"stand": "relaxed", "talk": "relaxed", "bless": "relaxed", "poin
 
 def layered(entry, shot):
     """True if this person is drawn as body + separately rotating arms (not for walking, sitting, bowing, shadows, cover)."""
-    return (entry.get("pose", "stand") in LAYER_POSES and not entry.get("shadow") and shot.get("line") != "_cover")
+    return (entry.get("pose", "stand") in LAYER_POSES and not entry.get("shadow") and not entry.get("solid") and shot.get("line") != "_cover")
 
 
 def hand_styles(entry):
@@ -140,10 +142,8 @@ def shot_states(entry, shot, epi):
         out[hb] = ph; out[f"{hb}_blink"] = dict(ph, blink=True)
         if speaker(shot["line"], epi) == entry["who"] and not p["shadow"]:
             for m in ("A", "B", "E", "O", "M"): out[f"{hb}_{m}"] = dict(ph, mouth=m)
-        if epi.get("NEW_CHARS", {}).get(entry["who"], {}).get("heads", 1) >= 3:     # ghumte sir: har tasveer ke 6 charan
-            for k_, v_ in list(out.items()):
-                if k_.startswith(hb):
-                    for i_ in range(6): out[f"{k_}_s{i_}"] = dict(v_, spin=i_ / 6)
+        if entry.get("spin") and epi.get("NEW_CHARS", {}).get(entry["who"], {}).get("heads", 1) >= 3:     # "spin": sir ek poora chakkar ghumte hain (30 charan)
+            for i_ in range(30): out[f"{hb}_s{i_}"] = dict(ph, spin=i_ / 6)
         return out
     out[base] = dict(p); out[f"{base}_blink"] = dict(p, blink=True)
     if speaker(shot["line"], epi) == entry["who"] and not p["shadow"]:
@@ -206,6 +206,8 @@ def check(epi):
             if fx["type"] == "astra":
                 if fx.get("from") not in whos or fx.get("to") not in whos: P.append(f"shot {i}: astra ka from/to us shot ke cast mein ho")
                 if fx.get("result", "none") not in ("thrown", "fall", "none"): P.append(f"shot {i}: astra result: thrown | fall | none")
+            if fx["type"] in ("smoke", "headfly") and fx.get("to") not in whos: P.append(f"shot {i}: {fx['type']} ka 'to' us shot ke cast mein ho")
+            if fx["type"] == "headfly" and fx.get("from") not in whos: P.append(f"shot {i}: headfly ka 'from' us shot ke cast mein ho")
             if fx["type"] == "light" and fx.get("to") not in whos: P.append(f"shot {i}: light ka 'to' us shot ke cast mein ho")
             if "at_word" in fx and fx["at_word"] not in lines[ln][0]: P.append(f"shot {i}: fx at_word '{fx['at_word']}' us line mein nahi hai")
         if len(cast) > 4: P.append(f"shot {i}: ek shot mein 4 se zyada log nahi")
