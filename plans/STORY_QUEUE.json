@@ -1,5 +1,5 @@
 {
- "note": "Bhag 8-9: Valmiki (pehle se bane). Bhag 10 se rajyabhishek tak: 1987 Ramayan serial; 'facts' Wikipedia ke saar aur episode ke naamon se (plans/SERIAL_REF.md). Facts ke bahar koi ghatna nahi. Tithi = shaam 7 baje IST post. | 2 Dec 2026 (owner ka hukm): Ramayan hafte mein 1 (ravivaar); baaki roz naya topic (source=topic, bhag 101+): mahine ke tyohar + bhagwan/granth ki kahani. Topic ke facts hi source hain.",
+ "note": "Bhag 8-9: Valmiki (pehle se bane). Bhag 10 se rajyabhishek tak: 1987 Ramayan serial; 'facts' Wikipedia ke saar aur episode ke naamon se (plans/SERIAL_REF.md). Facts ke bahar koi ghatna nahi. Tithi = shaam 7 baje IST post. | 2 Dec 2026 (owner ka hukm): Ramayan hafte mein 1 (ravivaar); baaki roz naya topic (source=topic, bhag 101+): mahine ke tyohar + bhagwan/granth ki kahani. Topic ke facts hi source hain. | 3 Dec 2026 (owner ka hukm): roz ka Ramayan band. Ramayan sirf ravivaar ko, 2 bhaag: subah 9 baje aur shaam 7 baje IST (har item mein 'time'). Baaki dino roz shaam 7 baje naya topic (ravivaar ko topic nahi).",
  "start_bhag": 8,
  "start_date": "2026-11-26",
  "episodes": [
@@ -14,80 +14,6 @@
    "date": "2026-11-27",
    "topic": "Ganga ka janm: Himavan ki do betiyan, Ganga aur Uma",
    "sargas": "1.35-1.36"
-  },
-  {
-   "bhag": 10,
-   "date": "2026-11-28",
-   "topic": "Ahalya ka uddhar",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "5",
-   "facts": [
-    "Mithila ke raaste mein Ram Ahalya ko mukt karte hain.",
-    "Ahalya ko uske pati rishi Gautam ne shraap diya tha."
-   ]
-  },
-  {
-   "bhag": 11,
-   "date": "2026-11-29",
-   "topic": "Pushp Vatika mein Ram aur Sita",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "6",
-   "facts": [
-    "Ram aur Sita mahal ke bageeche (Pushp Vatika) mein milte hain.",
-    "Pehli nazar mein dono ke man mein prem jaagta hai."
-   ]
-  },
-  {
-   "bhag": 12,
-   "date": "2026-11-30",
-   "topic": "Sita swayamvar aur Shiv dhanush",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "7-8",
-   "facts": [
-    "Raja Janak ki beti Sita ka swayamvar hota hai.",
-    "Ram Shiv ka dhanush todte hain aur swayamvar mein Sita ko jeette hain.",
-    "Swayamvar ke hisse mein Parashuram bhi aate hain (unki baatcheet ki pakki jaankari nahi; kuch mat gadho)."
-   ]
-  },
-  {
-   "bhag": 13,
-   "date": "2026-12-01",
-   "topic": "Chaaron bhaiyon ka vivah aur vidaai",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "9-10",
-   "facts": [
-    "Vivah tay hota hai; Ram aur Sita ka vivah.",
-    "Lakshman ka vivah Urmila se, Bharat ka Mandavi se, Shatrughna ka Shrutakirti se.",
-    "Dulhanein bhaavuk hokar apne mata-pita se vida leti hain."
-   ]
-  },
-  {
-   "bhag": 14,
-   "date": "2026-12-02",
-   "topic": "Ayodhya mein Sita aur Ram ko uttaradhikari banane ki ghoshna",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "11-12",
-   "facts": [
-    "Sita Ayodhya aati hain.",
-    "Raja Dasharatha Ram ko apna uttaradhikari ghoshit karte hain."
-   ]
-  },
-  {
-   "bhag": 15,
-   "date": "2026-12-03",
-   "topic": "Manthara aur Kaikeyi ke do var",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "13-14",
-   "facts": [
-    "Manthara Kaikeyi ke man mein zeher bharti hai.",
-    "Kaikeyi do var maangti hai: Bharat ko raajgaddi aur Ram ko 14 saal ka vanvas."
-   ]
   },
   {
    "bhag": 101,
@@ -106,7 +32,8 @@
     "ekadashi",
     "utpannaekadashi",
     "vishnu"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 102,
@@ -125,21 +52,34 @@
     "kalabhairav",
     "shiv",
     "mahadev"
-   ]
+   ],
+   "time": "19:00"
   },
   {
-   "bhag": 16,
+   "bhag": 10,
    "date": "2026-12-06",
-   "topic": "Ram, Sita aur Lakshman ka vanvas",
+   "topic": "Ahalya ka uddhar",
    "sargas": "",
    "source": "serial1987",
-   "serial_ep": "15-19",
+   "serial_ep": "5",
    "facts": [
-    "Ram, Sita aur Lakshman van ke liye Ayodhya chhodte hain.",
-    "Nishadraj Guha unhe nadi paar karne mein madad karta hai.",
-    "Teeno Chitrakoot mein rehne lagte hain.",
-    "Raaste mein Bharadwaj ka ashram aur Valmiki ka ashram aata hai."
-   ]
+    "Mithila ke raaste mein Ram Ahalya ko mukt karte hain.",
+    "Ahalya ko uske pati rishi Gautam ne shraap diya tha."
+   ],
+   "time": "09:00"
+  },
+  {
+   "bhag": 11,
+   "date": "2026-12-06",
+   "topic": "Pushp Vatika mein Ram aur Sita",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "6",
+   "facts": [
+    "Ram aur Sita mahal ke bageeche (Pushp Vatika) mein milte hain.",
+    "Pehli nazar mein dono ke man mein prem jaagta hai."
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 103,
@@ -158,7 +98,8 @@
     "shiv",
     "neelkanth",
     "mahashivratri"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 104,
@@ -177,7 +118,8 @@
     "karna",
     "mahabharat",
     "daan"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 105,
@@ -196,7 +138,8 @@
     "hanuman",
     "bajrangbali",
     "bhakti"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 106,
@@ -214,7 +157,8 @@
     "lakshmi",
     "vishnu",
     "margashirsha"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 107,
@@ -233,7 +177,8 @@
     "dhruv",
     "dhruvtara",
     "bhakt"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 108,
@@ -253,11 +198,40 @@
     "abhimanyu",
     "chakravyuh",
     "mahabharat"
-   ]
+   ],
+   "time": "19:00"
+  },
+  {
+   "bhag": 12,
+   "date": "2026-12-13",
+   "topic": "Sita swayamvar aur Shiv dhanush",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "7-8",
+   "facts": [
+    "Raja Janak ki beti Sita ka swayamvar hota hai.",
+    "Ram Shiv ka dhanush todte hain aur swayamvar mein Sita ko jeette hain.",
+    "Swayamvar ke hisse mein Parashuram bhi aate hain (unki baatcheet ki pakki jaankari nahi; kuch mat gadho)."
+   ],
+   "time": "09:00"
+  },
+  {
+   "bhag": 13,
+   "date": "2026-12-13",
+   "topic": "Chaaron bhaiyon ka vivah aur vidaai",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "9-10",
+   "facts": [
+    "Vivah tay hota hai; Ram aur Sita ka vivah.",
+    "Lakshman ka vivah Urmila se, Bharat ka Mandavi se, Shatrughna ka Shrutakirti se.",
+    "Dulhanein bhaavuk hokar apne mata-pita se vida leti hain."
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 109,
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "topic": "Ram-Sita ka vivah: Vivah Panchami ki kahani",
    "sargas": "",
    "source": "topic",
@@ -272,11 +246,12 @@
     "vivahpanchami",
     "ramsita",
     "ramayan"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 110,
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "topic": "Parvati ne Shiv ko paane ke liye kitni kathin tapasya ki",
    "sargas": "",
    "source": "topic",
@@ -291,11 +266,12 @@
     "shivparvati",
     "mahadev",
     "tapasya"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 111,
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "topic": "Krishna ne Sudama ke chiwde kyun khaye",
    "sargas": "",
    "source": "topic",
@@ -310,11 +286,12 @@
     "krishna",
     "sudama",
     "dosti"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 112,
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "topic": "Dhanu Sankranti par Surya Dev ka rath kaisa hai",
    "sargas": "",
    "source": "topic",
@@ -328,11 +305,12 @@
     "suryadev",
     "dhanusankranti",
     "kharmas"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 113,
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "topic": "Mata Annapurna ne Shiv ko bhiksha kyun di",
    "sargas": "",
    "source": "topic",
@@ -347,11 +325,12 @@
     "annapurna",
     "shiv",
     "kashi"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 114,
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "topic": "Ekalavya ne angootha kyun de diya",
    "sargas": "",
    "source": "topic",
@@ -366,11 +345,38 @@
     "ekalavya",
     "mahabharat",
     "guru"
-   ]
+   ],
+   "time": "19:00"
+  },
+  {
+   "bhag": 14,
+   "date": "2026-12-20",
+   "topic": "Ayodhya mein Sita aur Ram ko uttaradhikari banane ki ghoshna",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "11-12",
+   "facts": [
+    "Sita Ayodhya aati hain.",
+    "Raja Dasharatha Ram ko apna uttaradhikari ghoshit karte hain."
+   ],
+   "time": "09:00"
+  },
+  {
+   "bhag": 15,
+   "date": "2026-12-20",
+   "topic": "Manthara aur Kaikeyi ke do var",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "13-14",
+   "facts": [
+    "Manthara Kaikeyi ke man mein zeher bharti hai.",
+    "Kaikeyi do var maangti hai: Bharat ko raajgaddi aur Ram ko 14 saal ka vanvas."
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 115,
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "topic": "Gita Jayanti: Krishna ne Arjun ko kya samjhaya",
    "sargas": "",
    "source": "topic",
@@ -385,25 +391,12 @@
     "gitajayanti",
     "krishna",
     "gita"
-   ]
-  },
-  {
-   "bhag": 17,
-   "date": "2026-12-20",
-   "topic": "Dasharatha ka dehant aur Bharat ki wapsi",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "20-22",
-   "facts": [
-    "Raja Dasharatha dukh mein praan tyaag dete hain.",
-    "Bharat aur Shatrughna lautte hain.",
-    "Bharat raajgaddi lene se mana karte hain.",
-    "Dasharatha ki mrityu ke hisse mein Shravan Kumar ki katha aati hai (uske vistaar ki jaankari SERIAL_REF mein nahi)."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 116,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "topic": "Bhima ne Hanuman ki poonchh kyun nahi uthayi",
    "sargas": "",
    "source": "topic",
@@ -418,11 +411,12 @@
     "hanumanjayanti",
     "hanuman",
     "bhima"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 117,
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "topic": "Sudarshan chakra Durvasa ke peeche kyun pada",
    "sargas": "",
    "source": "topic",
@@ -437,11 +431,12 @@
     "sudarshanchakra",
     "ambarish",
     "vishnu"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 118,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "topic": "Dattatreya ke 24 guru kaun the",
    "sargas": "",
    "source": "topic",
@@ -456,11 +451,12 @@
     "dattatreya",
     "datta jayanti",
     "guru"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 119,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "topic": "Gajendra ko magarmachh se kisne bachaya",
    "sargas": "",
    "source": "topic",
@@ -475,11 +471,12 @@
     "gajendramoksha",
     "vishnu",
     "bhakti"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 120,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "topic": "Bhagirath Ganga ko dharti par kyun laaye",
    "sargas": "",
    "source": "topic",
@@ -494,11 +491,42 @@
     "ganga",
     "bhagirath",
     "shiv"
-   ]
+   ],
+   "time": "19:00"
+  },
+  {
+   "bhag": 16,
+   "date": "2026-12-27",
+   "topic": "Ram, Sita aur Lakshman ka vanvas",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "15-19",
+   "facts": [
+    "Ram, Sita aur Lakshman van ke liye Ayodhya chhodte hain.",
+    "Nishadraj Guha unhe nadi paar karne mein madad karta hai.",
+    "Teeno Chitrakoot mein rehne lagte hain.",
+    "Raaste mein Bharadwaj ka ashram aur Valmiki ka ashram aata hai."
+   ],
+   "time": "09:00"
+  },
+  {
+   "bhag": 17,
+   "date": "2026-12-27",
+   "topic": "Dasharatha ka dehant aur Bharat ki wapsi",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "20-22",
+   "facts": [
+    "Raja Dasharatha dukh mein praan tyaag dete hain.",
+    "Bharat aur Shatrughna lautte hain.",
+    "Bharat raajgaddi lene se mana karte hain.",
+    "Dasharatha ki mrityu ke hisse mein Shravan Kumar ki katha aati hai (uske vistaar ki jaankari SERIAL_REF mein nahi)."
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 121,
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "topic": "Savitri ne Yamraj se pati ke praan kaise wapas liye",
    "sargas": "",
    "source": "topic",
@@ -513,24 +541,12 @@
     "savitri",
     "satyavan",
     "yamraj"
-   ]
-  },
-  {
-   "bhag": 18,
-   "date": "2026-12-27",
-   "topic": "Bharat Milap aur Ram ki charan paduka",
-   "sargas": "",
-   "source": "serial1987",
-   "serial_ep": "23-26",
-   "facts": [
-    "Bharat Ram ko dhoondhne jaate hain aur bhai milte hain.",
-    "Ram samay se pehle lautne se mana karte hain.",
-    "Bharat Ram ki paduka Ayodhya le jaate hain aur Nandigram se raaj sambhalte hain."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 122,
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "topic": "Markandeya ne Yamraj ko kaise rok liya",
    "sargas": "",
    "source": "topic",
@@ -545,11 +561,12 @@
     "markandeya",
     "shiv",
     "mahamrityunjay"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 123,
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "topic": "Bhishma ne baanon ki shayya par kya kiya",
    "sargas": "",
    "source": "topic",
@@ -564,11 +581,12 @@
     "bhishma",
     "mahabharat",
     "updesh"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 124,
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "topic": "Vishnu ke das avatar: ek minute mein",
    "sargas": "",
    "source": "topic",
@@ -582,11 +600,12 @@
     "dashavatar",
     "vishnu",
     "avatar"
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 125,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "topic": "Raja Shibi ne kabootar ke liye apna maans kyun diya",
    "sargas": "",
    "source": "topic",
@@ -601,7 +620,22 @@
     "rajashibi",
     "mahabharat",
     "daan"
-   ]
+   ],
+   "time": "19:00"
+  },
+  {
+   "bhag": 18,
+   "date": "2027-01-03",
+   "topic": "Bharat Milap aur Ram ki charan paduka",
+   "sargas": "",
+   "source": "serial1987",
+   "serial_ep": "23-26",
+   "facts": [
+    "Bharat Ram ko dhoondhne jaate hain aur bhai milte hain.",
+    "Ram samay se pehle lautne se mana karte hain.",
+    "Bharat Ram ki paduka Ayodhya le jaate hain aur Nandigram se raaj sambhalte hain."
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 19,
@@ -614,7 +648,8 @@
     "Ram, Sita aur Lakshman rishi Atri aur Anasuya se milte hain.",
     "Ram rakshason ke naash ka sankalp lete hain.",
     "Agastya rishi Ram ko baan dete hain."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 20,
@@ -627,11 +662,12 @@
     "Ram Jatayu se pehli baar milte hain.",
     "Teeno Panchvati mein bas jaate hain.",
     "Shurpanakha ka vivah prastav thukraya jaata hai aur Lakshman uski naak kaat dete hain."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 21,
-   "date": "2027-01-17",
+   "date": "2027-01-10",
    "topic": "Khar-Dushan ka ant aur Ravan ki chaal",
    "sargas": "",
    "source": "serial1987",
@@ -639,11 +675,12 @@
    "facts": [
     "Khar aur Dushan ki sena Ram ke haathon nasht hoti hai.",
     "Ravan Sita ko le jaane ki yojana banata hai."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 22,
-   "date": "2027-01-24",
+   "date": "2027-01-17",
    "topic": "Sone ka hiran aur Sita haran",
    "sargas": "",
    "source": "serial1987",
@@ -652,11 +689,12 @@
     "Ravan Maricha ko hiran banakar bhejta hai taaki Ram aur Lakshman door jaayein.",
     "Ravan Sita ko har le jaata hai.",
     "Jatayu Sita ko bachane ki koshish mein ghaayal hota hai."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 23,
-   "date": "2027-01-31",
+   "date": "2027-01-17",
    "topic": "Jatayu, Kabandh aur Shabari",
    "sargas": "",
    "source": "serial1987",
@@ -664,11 +702,12 @@
    "facts": [
     "Ghaayal Jatayu Ram ko sab batata hai aur praan tyaag deta hai; Ram uska antim sanskaar karte hain.",
     "Ram aur Lakshman Kabandh se milte hain aur Shabari ke ashram pahunchte hain."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 24,
-   "date": "2027-02-07",
+   "date": "2027-01-24",
    "topic": "Hanuman aur Sugriv se dosti",
    "sargas": "",
    "source": "serial1987",
@@ -677,11 +716,12 @@
     "Hanuman Ram se milte hain.",
     "Ram aur Sugriv ki mitrata hoti hai.",
     "Sugriv Ram ko Bali ke baare mein batate hain."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 25,
-   "date": "2027-02-14",
+   "date": "2027-01-24",
    "topic": "Bali vadh",
    "sargas": "",
    "source": "serial1987",
@@ -689,11 +729,12 @@
    "facts": [
     "Ram Bali ko maarte hain.",
     "Sugriv raja bante hain."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 26,
-   "date": "2027-02-21",
+   "date": "2027-01-31",
    "topic": "Lakshman ka krodh aur Sita ki khoj",
    "sargas": "",
    "source": "serial1987",
@@ -702,11 +743,12 @@
     "Sugriv aur Angad Ram ka aashirvaad lene aate hain.",
     "Lakshman gusse mein Kishkindha mein aate hain.",
     "Sita ki khoj shuru hoti hai."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 27,
-   "date": "2027-02-28",
+   "date": "2027-01-31",
    "topic": "Hanuman ki chhalaang",
    "sargas": "",
    "source": "serial1987",
@@ -714,11 +756,12 @@
    "facts": [
     "Jambavan Hanuman ko unki soi hui shakti yaad dilate hain.",
     "Hanuman udkar Lanka pahunchte hain."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 28,
-   "date": "2027-03-07",
+   "date": "2027-02-07",
    "topic": "Ashok Vatika mein Sita",
    "sargas": "",
    "source": "serial1987",
@@ -726,11 +769,12 @@
    "facts": [
     "Hanuman Ashok Vatika mein Sita se milte hain.",
     "Hanuman Ashok Vatika ujaadte hain aur Akshay Kumar ko maarte hain."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 29,
-   "date": "2027-03-14",
+   "date": "2027-02-07",
    "topic": "Lanka dahan aur wapsi",
    "sargas": "",
    "source": "serial1987",
@@ -739,11 +783,12 @@
     "Hanuman Ravan se milte hain aur Lanka jalate hain.",
     "Hanuman Sita se vida lete hain.",
     "Hanuman lautkar Ram ko Sita ka samachar dete hain."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 30,
-   "date": "2027-03-21",
+   "date": "2027-02-14",
    "topic": "Vibhishan Ram ki sharan mein",
    "sargas": "",
    "source": "serial1987",
@@ -751,22 +796,24 @@
    "facts": [
     "Vibhishan ko Lanka se nikaal diya jaata hai.",
     "Vibhishan Ram se milte hain."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 31,
-   "date": "2027-03-28",
+   "date": "2027-02-14",
    "topic": "Ram Setu",
    "sargas": "",
    "source": "serial1987",
    "serial_ep": "52-53",
    "facts": [
     "Samudra par setu banta hai aur poora hota hai."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 32,
-   "date": "2027-04-04",
+   "date": "2027-02-21",
    "topic": "Angad ki chunauti",
    "sargas": "",
    "source": "serial1987",
@@ -776,11 +823,12 @@
     "Sugriv aur Ravan ka dwandva hota hai.",
     "Ram Angad ko shaanti doot banakar Ravan ke darbar bhejte hain; Angad chunauti dete hain.",
     "Mandodari Ravan se badon ki salaah maanne ko kehti hai."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 33,
-   "date": "2027-04-11",
+   "date": "2027-02-21",
    "topic": "Yuddh aur Kumbhakaran",
    "sargas": "",
    "source": "serial1987",
@@ -788,11 +836,12 @@
    "facts": [
     "Yuddh shuru hota hai aur Ravan ranbhoomi mein aata hai.",
     "Kumbhakaran ko jagaya jaata hai aur uska vadh hota hai."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 34,
-   "date": "2027-04-18",
+   "date": "2027-02-28",
    "topic": "Nagpash aur Garud",
    "sargas": "",
    "source": "serial1987",
@@ -801,11 +850,12 @@
     "Atikaya sahit kai rakshas yodha maare jaate hain; Atikaya ko Lakshman maarte hain.",
     "Indrajit Ram aur Lakshman ko Nagpash mein baandhta hai.",
     "Garud unhe mukt karte hain."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 35,
-   "date": "2027-04-25",
+   "date": "2027-02-28",
    "topic": "Lakshman par shakti aur Sanjeevani",
    "sargas": "",
    "source": "serial1987",
@@ -814,11 +864,12 @@
     "Lakshman Indrajit ke shakti astra se ghaayal hote hain.",
     "Hanuman Sushen Vaidya ko laate hain.",
     "Hanuman Himalaya se Sanjeevani wala parvat laate hain aur Lakshman theek hote hain."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 36,
-   "date": "2027-05-02",
+   "date": "2027-03-07",
    "topic": "Indrajit vadh",
    "sargas": "",
    "source": "serial1987",
@@ -826,11 +877,12 @@
    "facts": [
     "Indrajit tantrik yagya karne jaata hai.",
     "Indrajit ka vadh hota hai."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 37,
-   "date": "2027-05-09",
+   "date": "2027-03-07",
    "topic": "Ravan vadh",
    "sargas": "",
    "source": "serial1987",
@@ -839,11 +891,12 @@
     "Ravan ranbhoomi mein Ram se ladta hai.",
     "Indra Ram ke liye apna rath bhejte hain.",
     "Ravan ka vadh hota hai aur yuddh khatam hota hai."
-   ]
+   ],
+   "time": "19:00"
   },
   {
    "bhag": 38,
-   "date": "2027-05-16",
+   "date": "2027-03-14",
    "topic": "Agni pariksha aur Ayodhya wapsi",
    "sargas": "",
    "source": "serial1987",
@@ -851,18 +904,20 @@
    "facts": [
     "Sita ki agni pariksha hoti hai.",
     "Ram Ayodhya ki or chalte hain."
-   ]
+   ],
+   "time": "09:00"
   },
   {
    "bhag": 39,
-   "date": "2027-05-23",
+   "date": "2027-03-14",
    "topic": "Ram ka rajyabhishek",
    "sargas": "",
    "source": "serial1987",
    "serial_ep": "78",
    "facts": [
     "Ram ka rajyabhishek hota hai."
-   ]
+   ],
+   "time": "19:00"
   }
  ]
 }
