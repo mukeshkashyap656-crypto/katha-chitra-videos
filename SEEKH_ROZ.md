@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-11-26
-- Chala: 1,084,070 views, 1,530 subs, score 708.5: "What Happened to Mandodari After Ravan Died?" | pehli line: ""Ravan is dead... Mandodari?" puchte hue screen par roti
-- Chala: 7,502,631 views, 19,200 subs, score 390.8: "हनुमान जी का पुत्र कौन था? 😱 मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story" | pehli line: "Video ke pehle 
-- **Sawaal aur Anka (Question & Mystery):** Shuruaat mein seedha ek anka (jaise 8 siddhiyan, pehla shlok) ya "Kaun tha?" / "Kya aap jaante hain?" jaisa sawaal poochhein, jaise: *"Hanuman ji ka putra kaun tha?"* ya *"Did yo
-- **Chhote Shabd aur Kathinai (Word Count & Length):** Title aur pehli line mein kul 6 se 12 shabd hone chahiye jo ek baar mein padh kar samajh aa jayein, jaise: *"What Happened to Mandodari After Ravan Died?"*
-- **Bar-bar Aane Wale Shabd (Keywords):** Title aur shuruaat mein 'Ramayan', 'Hanuman', 'Ravan', 'Story' aur 'Secret' jaise shabd bar-bar aate hain jo darshakon ko turant khinchte hain, jaise: *"Makardhwaj ki rahasyamayi j
-- **Chaunkane Wali Baat (Curiosity / Secrets):** Shuruat mein hi kisi anjani ya ankahe raaz ki jhalak dein bina kahani badle, jaise: *"Hanuman ji ki 8 divya shaktiyan jinke raaz aaj bhi chamatkari hain."*
-- **Satyata aur Mool Kathanaak (Authenticity):** Shuruat hamesha shastriya ya mool katha ke sachche prasang (jaise Sita ji ka पिंडदान, Jatayu ka balidan) par ho, bina kisi jhoote ya film-jaise masala ke, jaise: *"Gaya mein
-- Shuruaat: Ravan is dead. Lanka has a new king.
-- Mushkil: So, what happened to his queen, Mandodari?
-- Mod: Nahi hai
-- Appeal: So tell me: did Mandodari lose everything, or did she win?
-
 ## 2026-11-27
 - Chala: 1,099,965 views, 1,560 subs, score 705.1: "What Happened to Mandodari After Ravan Died?" | desc: Ravan is dead and Lanka has a new king. So what happened to his
 - Chala: 3,958,757 views, 7,810 subs, score 506.9: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | pehli line: "Shuruat 
@@ -87,3 +74,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Har shuruwat mein Ramayan ke mukhya paatron aur sthaano ke naam (jaise Ram, Ravan, Sita, Hanuman, Lanka, Ram Setu) baar-baar aate hain taaki turant dhyan khinche, jaise: *"Kya Sri Lanka Ravan ki Lanka nahi hai?"*
 - Video ki shuruwat mein kisi anka (jaise 14 saal) ya bhugol/itihaas (jaise samundar ya map) ka zikr karke curioisity jagayein, jaise: *"Samundar hata dijiye, toh Ram Setu aisa dikhta hai."*
 - Kahaani ko original aur sachhi banaye rakhne ke liye shuruwat mein hamesha "Adhbhut sach," "Rahasya," ya "Kya aap jante hain" jaise sanchhe aur dharmik shabdo ka prayog karein, jaise: *"Ram Setu ka adhbhut sach! 🚩"*
+
+## 2026-12-03
+- Chala: 3,147,224 views, 855 subs, score 3681.0: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein:
+- Chala: **Bolta hai:** "Kya Sri Lanka Ravan ki Lanka nahi hai?"
+- **Sawaal (Question) se shuru karein:** Darshakon ko turant sochne par majboor karne ke liye title ya pehli line mein "Kya..." ya "Kahan..." jaise sawaal rakhein, jaise: *"Kya Sri Lanka Ravan ki Lanka nahi hai?"*
+- **Ankda (Number) ka prayog karein:** Vidhi ya samay ki sankhya (jaise 14 saal) jodkar mahatvapurna tathya batayein, jaise: *"Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?"*
+- **Raaz (Mystery) ya Anjani baat batayein:** Ek aisa ankahe pehlu ya raaz samne rakhein jo aam taur par logon ko pata na ho, jaise: *"Hanuman ji ka putra kaun tha? Makardhwaj ki rahasyamayi janam katha."*
+- **Chaunkane wali (Shocking/Curiosity) line rakhein:** Ek aisi aashcharyajanak sthiti paida karein jo curiosity jagaye, jaise: *"Ravan ne Kailash parvat utha liya tha, par ek kundal kyon nahi utha paya?"*
+- **Shabdon ka sahee chayan (Keywords):** Title aur pehli line mein 'Ram', 'Ravan', 'Hanuman', 'Sita' aur 'Katha' jaise mukhya shabdon ka baar-baar aur sahaj prayog karein, jaise: *"Ravan ne kiya Mata Sita ka haran | Ramay
