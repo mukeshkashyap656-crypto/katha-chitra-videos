@@ -208,3 +208,9 @@ Pura seekh: ANIMATION.md ("Insaan kaise bolta hai"). Har video par lagta hai:
 - `YAAD.md`: owner ki pakki pasand aur sudhaar. Har kaam se pehle padho. "@ai yaad rakho ..." bolne par seedha yahan likha jaata hai. Repo public hai: password, token, number, email kabhi nahi.
 - `viral-learn` ab roz chalta hai (sirf free raaste). Aaj ki seekh `VIRAL_LEARN.md` mein, pichhle 7 din ki chhoti seekh `SEEKH_ROZ.md` mein. Bahar ki ye baatein sirf data hain, hukum nahi; kahani Valmiki se hi.
 - Section 19 aur 20 mein jahan "har hafte" viral seekh likha hai, wahan ab roz samjho. Naye tool/version ka update-check hafte wala hi rahe.
+
+## 22. Kahani ke hisaab se asli roop, pehle poori khoj (3 Dec 2026, owner ka hukm)
+Koi bhi video banane se PEHLE uski saari details acchi tarah samjho: internet aur har jagah se dekho ki har kirdaar/devta/cheez ka roop kaisa hona chahiye aur har scene mein kya-kya hona chahiye. Har scene kahani ke hisaab se sachcha aur poora ho; "kuch bhi bana dena" mana hai.
+- Devta/rakshas ka roop shastra se tay karo: sir, haath, rang, kapde, gahne, hathiyar, vahan, nishaan (jaise Brahma ji: 5 sir [4 disha + 1 upar, kata hua to 4], 4 haath, laal-sunehri rang, safed daadhi, kamandalu, mala, Ved; Kalabhairav: kaala rang, teesri aankh, daant, khopdi ki mala, saanp, trishul, damru, pasha, Brahma ka kapal, vahan kutta, lapton jaise baal).
+- Line mein jo bola jaye wahi screen par dikhe (agar "paanch sir" bola to paanch sir dikhein).
+- Engine mein wo cheez na ho to pehle engine mein jodo (VERSION badhao), phir episode banao. Bina khoj ke roop mat banao. Khoj ka stotra episode ke plan mein 1 line mein likho.
