@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-11-28
-- Chala: 1,113,832 views, 1,610 subs, score 691.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ke pehle 3 seconds mein "What happened to Mandodar
-- Chala: 4,105,194 views, 8,020 subs, score 511.9: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | pehli line: ""14 saal
-- **Shuruat mein seedha sawaal ya raaz rakho:** Title ya pehli line mein "Kya aap jaante hain?", "Kahan gayi?", ya "Kaun tha?" jaise direct sawal ya rahasya se shuru karo, jaise "Hanuman ji ka putra kaun tha? Makardhwaj ki
-- **Ankda ya sankhya ka prayog karo:** Samay, saal, ya sankhya ko shuruat mein jodkar curiosity badhao, jaise "14 saal ke vanvaas mein, Lakshman ek baar bhi nahi soye, ek raat bhi nahi."
-- **Chhote aur prabhavi shabd chuno:** Title aur pehli line mein 8 se 15 shabdon ka istemal karo jo ekdam seedhe aur samajh aane wale hon, jaise "Lakshman ki patni Urmila 14 saal kyon soi?"
-- **In shabdon ko baar-baar dohrao:** Kathayein shuru karte waqt "Kya", "Kyon", "Kaise", "Rahasya", aur paatron ke naam (jaise Sita, Lakshman, Hanuman) jaise shabdon ka prayog bar bar karo.
-- **Chaukane wali aur dharmik jankari do:** Bina kisi badlav ke grantho ki sachhi parantu kam-gyat aur chaukane wali ghatna ko pehle rakho, jaise "Ravan jis Sita ko Lanka le gaya... kya woh sach mein Sita thin?"
-- **Shuruaat:** Ravan is dead. Lanka has a new king. So, what happened to his queen, Mandodari?
-- **Mushkil:** In Valmiki’s Ramayan, Mandodari falls on his chest, right on the battlefield. And she doesn’t blame Shri Ram. She tells Ravan: you invited this dea
-- **Mod:** Then Vibhishan refused his brother the last rites. Shri Ram said: enmity ends with death. So Vibhishan lit the pyre, and Lakshman crowned him King of L
-- **Appeal:** So tell me: did Mandodari lose everything, or did she win? Because...
-
 ## 2026-11-29
 - Chala: 1,132,850 views, 1,640 subs, score 690.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 seconds mein sawaal puchha gaya hai "What happen
 - Chala: 4,209,896 views, 8,180 subs, score 514.7: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | pehli line: "Pehle 3 
@@ -79,3 +66,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Baar baar aane wale shabd jaise "Ram", "Hanuman", "Lanka", "Ravan" ka upyog karo
 - Hook ke liye ek ajeeb ya dilchasp baat ko shamil karo, jaise "क्या आप जानते हैं कि हनुमान जी का एक पुत्र भी था?"
 - Video ke description mein 1-2 line mein mukhya baat ko samjhao, jaise "रावण जिस सीता को लंका ले गया… क्या वह सच में सीता थीं?"
+
+## 2026-12-05
+- Chala: 3,528,718 views, 938 subs, score 3762.0: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Speaker puchta hai, "Kya Sri Lanka Ravan ki Lanka nahi 
+- Chala: 5,974,579 views, 6,860 subs, score 870.9: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Narrator kehta hai "Samundar hata dijiye toh Ram Setu aisa 
+- **Sawaal se shuruat karein:** Pehli hi line mein 'Kya', 'Kyun' ya 'Kaun' poochkar viewer ke andar turant jighasa jagayein (Example: "Kya aap jaante hain ki Hanuman Ji ka ek putra bhi tha?").
+- **Sateek ankde (Numbers) ka use karein:** Shuruat mein exact saal ya ginti ka zikr karke mystery ko specific banayein (Example: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?").
+- **Chaunkane wala virodhabhash (Contrast):** Shuruat mein hi do aisi baatein bolein jo ek sath asambhav lagti hon (Example: "Ravan ne Kailash parvat utha liya, par ek kuundal kyun nahi utha paya?").
+- **Khas trigger shabdon ko baar-baar dohrayein:** Hook mein 'Sach', 'Raaz', 'Adhbhut', 'Maya' ya 'Untold' jaise shabdon ka istemal karein (Example: "Ram Setu ka adbhut sach: Samundar hata dijiye toh Ram Setu aisa dikhta h
+- **Chhota hook (7 se 12 shabd):** Pehli line ko maximum 7-12 shabdon mein hi khatam karein taaki 3 second mein viewer ka dhyan atak jaye (Example: "Where Is Ravan's Lanka? Kya Sri Lanka Ravan ki Lanka nahi hai?").
