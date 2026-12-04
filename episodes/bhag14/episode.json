@@ -1,0 +1,267 @@
+{
+ "NAME": "Ramayan_Bhag14_Sita_Ayodhya_Aagman_Ram_Uttaradhikari",
+ "COVER_NAME": "Ramayan_Bhag14_Cover",
+ "BHAG": 14,
+ "VERSION": 5,
+ "QUESTION": "क्या राम बनेंगे अयोध्या के राजा?",
+ "LINES": {
+  "n1": [
+   "अयोध्या पहुँचीं सीता! पर राजा दशरथ ने अचानक क्या घोषणा की?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "माता सीता का अयोध्या में भव्य स्वागत हुआ।",
+   "+0%",
+   "+0Hz"
+  ],
+  "dash1": [
+   "मैं राम को अयोध्या का राजा बनाना चाहता हूँ।",
+   "-8%",
+   "-10Hz"
+  ],
+  "n3": [
+   "राजा दशरथ ने भरे दरबार में श्री राम को अपना उत्तराधिकारी घोषित कर दिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "ram1": [
+   "पिताजी, आपकी हर आज्ञा मेरे लिए सर्वोपरि है।",
+   "+2%",
+   "+10Hz"
+  ],
+  "n4": [
+   "क्या राम का राज्याभिषेक हो पाएगा? जानिए अगले भाग में! कमेंट में लिखिए: जय श्री राम। चैनल को सब्सक्राइब करें!",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "dash1": "dasharatha",
+  "ram1": "ram"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "सीता",
+   "घोषणा"
+  ],
+  "n2": [
+   "भव्य",
+   "स्वागत"
+  ],
+  "dash1": [
+   "राजा",
+   "अयोध्या"
+  ],
+  "n3": [
+   "घोषित",
+   "दरबार"
+  ],
+  "ram1": [
+   "आज्ञा",
+   "पिताजी"
+  ],
+  "n4": [
+   "राज्याभिषेक",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "sita": {
+   "name": "सीता",
+   "kind": "f",
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "saree": "#d9342b",
+   "blouse": "#f2c230",
+   "border": "#f2c230",
+   "jewel": true
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "palace",
+   "mood": "joy",
+   "chip": "बड़ा फैसला",
+   "show": "Sita aur Ram ke Ayodhya aane par Raja Dasharatha unka swagat karte hain",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 240,
+     "pose": "stand",
+     "face": "joy"
+    },
+    {
+     "who": "sita",
+     "x": 560,
+     "pose": "namaste",
+     "face": "smile"
+    },
+    {
+     "who": "dasharatha",
+     "x": 880,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "palace",
+   "cam": "two",
+   "mood": "joy",
+   "chip": "भव्य स्वागत",
+   "show": "Ayodhya mahal mein Mata Sita ka aadar ke saath swagat hota hai",
+   "cast": [
+    {
+     "who": "sita",
+     "x": 400,
+     "pose": "namaste",
+     "face": "joy"
+    },
+    {
+     "who": "dasharatha",
+     "x": 760,
+     "pose": "talk",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "dash1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "joy",
+   "chip": "दशरथ का निर्णय",
+   "show": "Raja Dasharatha Ram ko uttaradhikari banane ki baat kehte hain",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 380,
+     "pose": "stand",
+     "face": "smile"
+    },
+    {
+     "who": "dasharatha",
+     "x": 760,
+     "pose": "talk",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "dash1",
+   "at_word": "राजा",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "joy",
+   "chip": "दशरथ का निर्णय",
+   "show": "Dasharatha aashirvaad dene ka bhaav dikhate hain",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 380,
+     "pose": "namaste",
+     "face": "smile"
+    },
+    {
+     "who": "dasharatha",
+     "x": 760,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "उत्तराधिकारी घोषित",
+   "show": "Dasharatha darbar mein Ram ko agla raja banane ki ghoshna karte hain",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 240,
+     "pose": "stand",
+     "face": "joy"
+    },
+    {
+     "who": "dasharatha",
+     "x": 560,
+     "pose": "raise",
+     "face": "joy"
+    },
+    {
+     "who": "darbari1",
+     "x": 880,
+     "pose": "namaste",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "ram1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "joy",
+   "chip": "राम का प्रणाम",
+   "show": "Shri Ram vinamrata se haath jodkar pita ke nirdesh ko sweekar karte hain",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 380,
+     "pose": "namaste",
+     "face": "smile"
+    },
+    {
+     "who": "dasharatha",
+     "x": 760,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "अगला भाग",
+   "show": "Ram aur Sita mahal mein ek saath khade hain, continuous shot throughout outro",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 400,
+     "pose": "stand",
+     "face": "smile"
+    },
+    {
+     "who": "sita",
+     "x": 740,
+     "pose": "namaste",
+     "face": "joy"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "palace",
+  "tag": "राम बनेंगे राजा?",
+  "cast": [
+   {
+    "who": "ram",
+    "x": 400,
+    "pose": "stand",
+    "face": "smile"
+   },
+   {
+    "who": "dasharatha",
+    "x": 850,
+    "pose": "bless",
+    "face": "smile"
+   }
+  ]
+ }
+}

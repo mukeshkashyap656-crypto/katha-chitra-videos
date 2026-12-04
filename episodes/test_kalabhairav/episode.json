@@ -26,7 +26,7 @@
    "+0Hz"
   ],
   "n4": [
-   "उन्होंने अपनी जटा से एक लट तोड़कर फेंकी, और उसी से धुएँ में कालभैरव प्रकट हुए।",
+   "उसी क्रोध से कालभैरव प्रकट हुए।",
    "+0%",
    "+0Hz"
   ],
@@ -71,8 +71,7 @@
    "क्रोध"
   ],
   "n4": [
-   "जटा",
-   "धुएँ"
+   "कालभैरव"
   ],
   "n5": [
    "पाँचवाँ",
@@ -94,158 +93,58 @@
    "kind": "m",
    "big": true,
    "glow": "gold",
-   "skin": "#dd8a3a",
+   "skin": "#e2a46a",
    "hair": "#f2eee4",
-   "beard": "#f6f2ea",
-   "tunic": "#f6f0e2",
-   "sash": "#f08a1c",
-   "upper": "#f08a1c",
-   "lower": "#f6f0e2",
-   "hem": "#d9a21c",
+   "beard": "#f2eee4",
+   "tunic": "#f2a31c",
+   "sash": "#f6f0e2",
+   "upper": "#f2a31c",
+   "lower": "#f2a31c",
+   "hem": "#c9781a",
    "bare": true,
    "crown": true,
    "beardlen": 1.6,
    "mala": true,
    "age": 3,
-   "kamandalu": true,
-   "arms4": {
-    "L": "veda",
-    "R": "mala"
-   },
-   "heads": 5
-  },
-  "brahma4": {
-   "name": "ब्रह्मा जी",
-   "kind": "m",
-   "big": true,
-   "glow": "gold",
-   "skin": "#dd8a3a",
-   "hair": "#f2eee4",
-   "beard": "#f6f2ea",
-   "tunic": "#f6f0e2",
-   "sash": "#f08a1c",
-   "upper": "#f08a1c",
-   "lower": "#f6f0e2",
-   "hem": "#d9a21c",
-   "bare": true,
-   "crown": true,
-   "beardlen": 1.6,
-   "mala": true,
-   "age": 3,
-   "kamandalu": true,
-   "arms4": {
-    "L": "veda",
-    "R": "mala"
-   },
-   "heads": 4
+   "kamandalu": true
   },
   "shiv": {
    "name": "भगवान शिव",
    "kind": "m",
    "big": true,
    "glow": "gold",
-   "skin": "#d6dcea",
-   "hair": "#2b140a",
-   "tunic": "#d6dcea",
-   "sash": "#d6dcea",
-   "upper": "#d6dcea",
-   "lower": "#d6dcea",
-   "hem": "#2b140a",
+   "skin": "#bcc8e0",
+   "hair": "#140c08",
+   "tunic": "#d9c9a0",
+   "sash": "#f6f0e2",
+   "upper": "#bcc8e0",
+   "lower": "#d9c9a0",
+   "hem": "#a8844a",
    "bare": true,
-   "jatabun": "#2b140a",
+   "jatabun": true,
    "tilak": true,
    "mala": true,
-   "build": 1.1,
-   "third_eye": true,
-   "trishul": true,
-   "moon": true,
-   "ganga": true,
-   "neelkanth": true,
-   "tiger": true,
-   "necksnake": true,
-   "ashlines": true
+   "ajina": "#b5792e",
+   "build": 1.1
   },
   "kalabhairav": {
    "name": "कालभैरव",
    "kind": "m",
    "big": true,
-   "glow": "gold",
-   "skin": "#1f2a48",
+   "glow": "dark",
+   "skin": "#2e3a63",
    "hair": "#0c0b10",
    "tunic": "#7a1010",
    "sash": "#1a1a1e",
-   "upper": "#1f2a48",
+   "upper": "#2e3a63",
    "lower": "#7a1010",
    "hem": "#c9a02a",
    "bare": true,
-   "jatabun": "#6b1f10",
-   "build": 1.15,
-   "mous": "#0c0b10",
-   "flame": true,
-   "third_eye": true,
-   "fangs": true,
-   "mundamala": true,
-   "snake": true,
-   "ajina": "#b5792e",
-   "arms4": {
-    "L": "none",
-    "R": "none"
-   }
-  },
-  "kalabhairav2": {
-   "name": "कालभैरव",
-   "kind": "m",
-   "big": true,
-   "glow": "gold",
-   "skin": "#1f2a48",
-   "hair": "#0c0b10",
-   "tunic": "#7a1010",
-   "sash": "#1a1a1e",
-   "upper": "#1f2a48",
-   "lower": "#7a1010",
-   "hem": "#c9a02a",
-   "bare": true,
-   "jatabun": "#6b1f10",
-   "build": 1.15,
-   "mous": "#0c0b10",
-   "flame": true,
-   "third_eye": true,
-   "fangs": true,
-   "mundamala": true,
-   "snake": true,
-   "ajina": "#b5792e",
-   "arms4": {
-    "L": "none",
-    "R": "none"
-   },
-   "kapala": true
-  },
-  "shiv_lat": {
-   "name": "भगवान शिव",
-   "kind": "m",
-   "big": true,
-   "glow": "gold",
-   "skin": "#d6dcea",
-   "hair": "#2b140a",
-   "tunic": "#d6dcea",
-   "sash": "#d6dcea",
-   "upper": "#d6dcea",
-   "lower": "#d6dcea",
-   "hem": "#2b140a",
-   "bare": true,
-   "jatabun": "#2b140a",
-   "tilak": true,
+   "jatabun": true,
    "mala": true,
-   "build": 1.1,
-   "third_eye": true,
-   "trishul": true,
-   "moon": true,
-   "ganga": true,
-   "neelkanth": true,
-   "tiger": true,
-   "necksnake": true,
-   "ashlines": true,
-   "hairlock": true
+   "tilak": true,
+   "build": 1.15,
+   "mous": "#0c0b10"
   }
  },
  "SHOTS": [
@@ -259,7 +158,7 @@
     {
      "who": "kalabhairav",
      "x": 680,
-     "pose": "stand",
+     "pose": "angry",
      "face": "angry",
      "look": "auto"
     }
@@ -340,14 +239,14 @@
    "cast": [
     {
      "who": "shiv",
-     "x": 400,
-     "pose": "stand",
+     "x": 450,
+     "pose": "angry",
      "face": "angry",
      "look": "auto"
     },
     {
      "who": "brahma",
-     "x": 800,
+     "x": 900,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
@@ -364,14 +263,14 @@
    "cast": [
     {
      "who": "shiv",
-     "x": 400,
-     "pose": "stand",
+     "x": 450,
+     "pose": "angry",
      "face": "angry",
      "look": "auto"
     },
     {
      "who": "brahma",
-     "x": 800,
+     "x": 900,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
@@ -383,49 +282,54 @@
    "line": "n4",
    "bg": "divine",
    "mood": "anger",
-   "cam": "speaker",
+   "cam": "two",
    "cast": [
     {
-     "who": "shiv_lat",
-     "x": 680,
-     "pose": "point",
+     "who": "shiv",
+     "x": 450,
+     "pose": "angry",
+     "face": "angry",
+     "look": "auto"
+    },
+    {
+     "who": "kalabhairav",
+     "x": 900,
+     "pose": "angry",
      "face": "angry",
      "look": "auto"
     }
    ],
-   "show": "शिव जी अपनी जटा से एक लट तोड़कर फेंकते हुए, क्रोध भरा चेहरा"
+   "show": "शिव क्रोधित, पास में कालभैरव गुस्से में"
   },
   {
    "line": "n4",
-   "at_word": "उसी",
+   "at_word": "प्रकट",
    "bg": "divine",
-   "mood": "anger",
-   "cam": "two",
+   "mood": "wonder",
+   "cam": "speaker",
    "fx": [
     {
-     "type": "smoke",
-     "to": "kalabhairav",
-     "at_word": "उसी",
-     "reveal_at_word": "कालभैरव"
+     "type": "light",
+     "to": "kalabhairav"
     }
    ],
    "cast": [
     {
      "who": "shiv",
-     "x": 400,
+     "x": 450,
      "pose": "stand",
      "face": "stern",
      "look": "auto"
     },
     {
      "who": "kalabhairav",
-     "x": 800,
-     "pose": "stand",
+     "x": 900,
+     "pose": "raise",
      "face": "angry",
      "look": "auto"
     }
    ],
-   "show": "शिव जी त्रिशूल थामे गंभीर, फेंकी हुई लट की जगह से धुआँ उठता है और धुएँ से कालभैरव प्रकट होते हैं"
+   "show": "कालभैरव सुनहरी रोशनी में प्रकट, शिव गंभीर"
   },
   {
    "line": "n5",
@@ -436,77 +340,44 @@
    "cast": [
     {
      "who": "kalabhairav",
-     "x": 400,
-     "pose": "point",
+     "x": 450,
+     "pose": "angry",
      "face": "angry",
      "look": "auto"
     },
     {
      "who": "brahma",
-     "x": 800,
+     "x": 900,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
     }
    ],
-   "show": "कालभैरव बिना किसी हथियार के ब्रह्मा जी की ओर उँगली बढ़ाते हैं, ब्रह्मा जी हैरान"
+   "show": "कालभैरव ब्रह्मा जी की ओर क्रोध से, ब्रह्मा जी हैरान"
   },
   {
    "line": "n5",
-   "at_word": "काट",
+   "at_word": "सिर",
    "bg": "divine",
    "mood": "fear",
-   "cam": "wide",
-   "fx": [
-    {
-     "type": "headfly",
-     "from": "brahma4",
-     "to": "kalabhairav",
-     "at_word": "काट"
-    }
-   ],
+   "cam": "speaker",
    "cast": [
     {
      "who": "kalabhairav",
-     "x": 400,
-     "pose": "point",
+     "x": 450,
+     "pose": "angry",
      "face": "angry",
      "look": "auto"
     },
     {
-     "who": "brahma4",
-     "x": 800,
+     "who": "brahma",
+     "x": 900,
      "pose": "stand",
      "face": "shock",
      "look": "auto"
     }
    ],
-   "show": "कालभैरव के नाख़ून की चमक से ब्रह्मा जी का पाँचवाँ सिर कटकर हवा में उड़ता है"
-  },
-  {
-   "line": "n5",
-   "at_word": "दिया",
-   "bg": "divine",
-   "mood": "fear",
-   "cam": "two",
-   "cast": [
-    {
-     "who": "kalabhairav2",
-     "x": 400,
-     "pose": "stand",
-     "face": "stern",
-     "look": "auto",
-     "solid": true
-    },
-    {
-     "who": "brahma4",
-     "x": 800,
-     "pose": "stand",
-     "face": "sad",
-     "look": "auto"
-    }
-   ],
-   "show": "कालभैरव के हाथ में कटा सिर, ब्रह्मा जी चार सिरों के साथ दुखी"
+   "show": "कालभैरव गुस्से में, ब्रह्मा जी डरे हुए"
   },
   {
    "line": "n6",
@@ -515,12 +386,11 @@
    "cam": "speaker",
    "cast": [
     {
-     "who": "kalabhairav2",
+     "who": "kalabhairav",
      "x": 680,
-     "pose": "stand",
+     "pose": "dukh",
      "face": "worry",
-     "look": "auto",
-     "solid": true
+     "look": "auto"
     }
    ],
    "show": "कालभैरव उदास चेहरे के साथ हाथ को देखते हुए"
@@ -533,7 +403,7 @@
    "cam": "wide",
    "cast": [
     {
-     "who": "kalabhairav2",
+     "who": "kalabhairav",
      "x": 300,
      "pose": "walk",
      "face": "worry",
@@ -551,12 +421,11 @@
    "cam": "speaker",
    "cast": [
     {
-     "who": "kalabhairav2",
+     "who": "kalabhairav",
      "x": 900,
      "pose": "stand",
      "face": "sad",
-     "look": "auto",
-     "solid": true
+     "look": "auto"
     }
    ],
    "show": "कालभैरव काशी पहुँचकर राहत और उदासी में खड़े"
@@ -591,5 +460,5 @@
    }
   ]
  },
- "VERSION": 10
+ "VERSION": 1
 }
