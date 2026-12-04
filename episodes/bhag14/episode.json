@@ -2,7 +2,7 @@
  "NAME": "Ramayan_Bhag14_Sita_Ayodhya_Aagman_Ram_Uttaradhikari",
  "COVER_NAME": "Ramayan_Bhag14_Cover",
  "BHAG": 14,
- "VERSION": 5,
+ "VERSION": 6,
  "QUESTION": "क्या राम बनेंगे अयोध्या के राजा?",
  "LINES": {
   "n1": [
@@ -131,7 +131,7 @@
   {
    "line": "dash1",
    "bg": "palace",
-   "cam": "speaker",
+   "cam": "two",
    "mood": "joy",
    "chip": "दशरथ का निर्णय",
    "show": "Raja Dasharatha Ram ko uttaradhikari banane ki baat kehte hain",
@@ -154,7 +154,7 @@
    "line": "dash1",
    "at_word": "राजा",
    "bg": "palace",
-   "cam": "speaker",
+   "cam": "two",
    "mood": "joy",
    "chip": "दशरथ का निर्णय",
    "show": "Dasharatha aashirvaad dene ka bhaav dikhate hain",
@@ -177,7 +177,7 @@
    "line": "n3",
    "bg": "palace",
    "cam": "wide",
-   "mood": "wonder",
+   "mood": "joy",
    "chip": "उत्तराधिकारी घोषित",
    "show": "Dasharatha darbar mein Ram ko agla raja banane ki ghoshna karte hain",
    "cast": [
@@ -204,7 +204,7 @@
   {
    "line": "ram1",
    "bg": "palace",
-   "cam": "speaker",
+   "cam": "two",
    "mood": "joy",
    "chip": "राम का प्रणाम",
    "show": "Shri Ram vinamrata se haath jodkar pita ke nirdesh ko sweekar karte hain",
@@ -227,7 +227,7 @@
    "line": "n4",
    "bg": "palace",
    "cam": "wide",
-   "mood": "wonder",
+   "mood": "none",
    "chip": "अगला भाग",
    "show": "Ram aur Sita mahal mein ek saath khade hain, continuous shot throughout outro",
    "cast": [
