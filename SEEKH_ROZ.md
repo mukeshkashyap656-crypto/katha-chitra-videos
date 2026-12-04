@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-11-27
-- Chala: 1,099,965 views, 1,560 subs, score 705.1: "What Happened to Mandodari After Ravan Died?" | desc: Ravan is dead and Lanka has a new king. So what happened to his
-- Chala: 3,958,757 views, 7,810 subs, score 506.9: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | pehli line: "Shuruat 
-- **Dharmik raaz ya ankahe pehlu par seedha sawaal:** Shuruaat hamesha ek aise ankahe ya adbhut prashn se karein jo darshak ke mann mein turant utsukta jagaye, jaise: *"Kya aap jaante hain ki Hanumanji ka ek putra bhi tha?
-- **Chhote aur seedhe titles (5-12 shabd):** Title ya pehli line mein 5 se 12 ke beech sankshipt aur saral shabd rakhein taaki mobile screen par ek baar mein poori baat samajh aa jaye, jaise: *"Ravan ne Kailash uthaya, par
-- **Bar-bar aane wale mukhy shabd (Keywords):** Title aur shuruaat mein dharmik roop se jude vishwasniya shabdon ka prayog karein jo bar-bar chalte hain, jaise: *"Ramayan", "Hanumanji", "Lakshman", "Mata Sita", aur "Katha"
-- **Chonkwane wali ghatna ya aashcharya (Curiosity hook):** Shuruaat mein kisi aisi ghatna ko samne rakhein jo aam taur par logon ko pata na ho taaki curiosity bani rahe, jaise: *"14 saal ke vanvaas mein, Lakshman ek baar 
-- **Pavitra aur maryadit shabdaavali:** Shuruaat ya title mein hamesha shuddh, maryadit aur parivarik shabdon ka hi upayog karein bina kisi jhoothi sansani ya film/actor ke, jaise: *"Gaya mein Mata Sita ne kaise kiya tha p
-- **Shuruaat:** Ravan is dead, Lanka has a new king.
-- **Mushkil:** What happened to his queen, Mandodari?
-- **Mod:** nahi hai
-- **Appeal:** So tell me: did Mandodari lose everything, or did she win?
-
 ## 2026-11-28
 - Chala: 1,113,832 views, 1,610 subs, score 691.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ke pehle 3 seconds mein "What happened to Mandodar
 - Chala: 4,105,194 views, 8,020 subs, score 511.9: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | pehli line: ""14 saal
@@ -83,3 +70,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Raaz (Mystery) ya Anjani baat batayein:** Ek aisa ankahe pehlu ya raaz samne rakhein jo aam taur par logon ko pata na ho, jaise: *"Hanuman ji ka putra kaun tha? Makardhwaj ki rahasyamayi janam katha."*
 - **Chaunkane wali (Shocking/Curiosity) line rakhein:** Ek aisi aashcharyajanak sthiti paida karein jo curiosity jagaye, jaise: *"Ravan ne Kailash parvat utha liya tha, par ek kundal kyon nahi utha paya?"*
 - **Shabdon ka sahee chayan (Keywords):** Title aur pehli line mein 'Ram', 'Ravan', 'Hanuman', 'Sita' aur 'Katha' jaise mukhya shabdon ka baar-baar aur sahaj prayog karein, jaise: *"Ravan ne kiya Mata Sita ka haran | Ramay
+
+## 2026-12-04
+- Chala: 3,360,778 views, 904 subs, score 3717.7: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Is video ke pehle 3 second mein speaker bol raha hai "k
+- Chala: 1,185,851 views, 1,740 subs, score 681.5: "What Happened to Mandodari After Ravan Died?" | desc: Ravan is dead and Lanka has a new king. So what happened to his
+- Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat se shuru karo, jaise "क्या आप जानते हैं कि भगवान हनुमान जी का एक पुत्र भी था?"
+- Video ke title mein 5-15 shabd hone chahiye, jaise "Where Is Ravan's Lanka? #ram #ramayana #shorts"
+- Baar baar aane wale shabd jaise "Ram", "Hanuman", "Lanka", "Ravan" ka upyog karo
+- Hook ke liye ek ajeeb ya dilchasp baat ko shamil karo, jaise "क्या आप जानते हैं कि हनुमान जी का एक पुत्र भी था?"
+- Video ke description mein 1-2 line mein mukhya baat ko samjhao, jaise "रावण जिस सीता को लंका ले गया… क्या वह सच में सीता थीं?"
