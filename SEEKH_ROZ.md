@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-11-29
-- Chala: 1,132,850 views, 1,640 subs, score 690.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 seconds mein sawaal puchha gaya hai "What happen
-- Chala: 4,209,896 views, 8,180 subs, score 514.7: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?  #ramayana #animatedstory" | pehli line: "Pehle 3 
-- Pehla shabd ya line hamesha ek seedha sawaal ("Kya aap jaante hain?", "Pehle 3 seconds mein sawaal") ya un-dekha rahasya (Jaise: "Makardhwaj ki rahasyamayi janm katha") se shuru ho, jiska udaharan "Hanuman ji ka putra ka
-- Shuruat mein chote shabdon ka prayog ho jo kul 8 se 12 shabdon tak seemit hon, jiska udaharan "Lakshman 14 saal ek raat bhi nahi soye" hai.
-- Title ya pehle vakya mein 'kaun', 'kya', 'kyun' aur 'kahan' jaise prashnavachak shabdon ka baar-baar istamal ho, jiska udaharan "Urmila 14 saal kyon soyi?" hai.
-- Shuruat mein dhyan khinchne wale aur sankhyatmak (numerical) ankdon wale shabdon ka prayog ho, jiska udaharan "Pehle 3 seconds" ya "14 saal" hai.
-- Pehli line mein dharmik aur aitihasik paatron ke naam (Jaise: Hanuman, Sita, Lakshman, Mandodari) sidhe aur bina kisi jhoothe masala ke rakhe jayen, jiska udaharan "What Happened to Mandodari After Ravan Died?" hai.
-- Shuruaat: Ravan is dead. Lanka has a new king.
-- Mushkil: So what happened to his queen, Mandodari?
-- Mod: Nahi hai
-- Appeal: So tell me: did Mandodari lose everything, or did she win?
-
 ## 2026-11-30
 - Chala: 1,153,066 views, 1,680 subs, score 686.3: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 second mein narrator poochhta hai ki Ravan ki ma
 - Chala: 196,600 views, 327 subs, score 601.2: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | desc: सीता हरण, सीता हरण प्रसं
@@ -75,3 +62,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Chaunkane wala virodhabhash (Contrast):** Shuruat mein hi do aisi baatein bolein jo ek sath asambhav lagti hon (Example: "Ravan ne Kailash parvat utha liya, par ek kuundal kyun nahi utha paya?").
 - **Khas trigger shabdon ko baar-baar dohrayein:** Hook mein 'Sach', 'Raaz', 'Adhbhut', 'Maya' ya 'Untold' jaise shabdon ka istemal karein (Example: "Ram Setu ka adbhut sach: Samundar hata dijiye toh Ram Setu aisa dikhta h
 - **Chhota hook (7 se 12 shabd):** Pehli line ko maximum 7-12 shabdon mein hi khatam karein taaki 3 second mein viewer ka dhyan atak jaye (Example: "Where Is Ravan's Lanka? Kya Sri Lanka Ravan ki Lanka nahi hai?").
+
+## 2026-12-06
+- Chala: 1,219,036 views, 1,360 subs, score 896.4: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "A
+- Chala: 6,005,718 views, 6,930 subs, score 866.6: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 second mein narrator bolta hai "Samundar hata dijiy
+- 12-15 shabdon ke seedhe sawaal ya 'kya aap jaante hain' se shuru karein jismein "kaun", "kyun", "kahan" aur "rahasya" jaise shabd baar-baar aate hain. Example: "Hanuman ji ka putra kaun tha? Makardhwaj ki rahasyamayi jan
+- Anokhe ankde ya samay (jaise 14 saal) ko shuruat mein rakhkar darshakon ko hairan karein jismein "saal", "raat" aur "ek" shabd baar-baar aate hain. Example: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi ka
+- Ankhon dekhi ya sankalpna par aadharit rochak satya batakar shuru karein jismein "samundar", "sach", aur "aisa" shabd baar-baar aate hain. Example: "Ram Setu ka adbhut sach! Samundar hata dijiye toh Ram Setu aisa dikhta 
+- Ghatna ke baad ke ankahe pehlu ya anjaan sach par sawaal poochhein jismein "kya", "sita", aur "raavan" shabd baar-baar aate hain. Example: "Ravana jis Sita ko lanka le gaya… kya woh sach mein Sita thi?"
+- Ek chamatkar ya rochak paristhiti se shuruat karein jismein "jab", "sharir", aur "kyun" shabd baar-baar aate hain. Example: "Jab Hanuman ji parvat utha rahe the tab unka sharir patthar kyun banne laga?"
