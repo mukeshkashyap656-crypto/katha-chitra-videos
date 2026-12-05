@@ -1,0 +1,352 @@
+{
+ "NAME": "Katha101_Utpanna_Ekadashi",
+ "COVER_NAME": "Katha101_Cover",
+ "BHAG": 101,
+ "VERSION": 1,
+ "TAG": "पद्म पुराण",
+ "QUESTION": "एकादशी देवी का जन्म कैसे हुआ?",
+ "LINES": {
+  "n1": [
+   "भगवान विष्णु के शरीर से इस देवी का जन्म क्यों हुआ?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "मुर नाम का शक्तिशाली राक्षस देवताओं को हराकर परेशान कर रहा था।",
+   "+0%",
+   "+0Hz"
+  ],
+  "dev1": [
+   "हे प्रभु विष्णु! मुर के अत्याचार से हमारी रक्षा कीजिए!",
+   "+0%",
+   "+4Hz"
+  ],
+  "n3": [
+   "देवता बदरिकाश्रम पहुँचे, जहाँ भगवान विष्णु एक गुफा में विश्राम कर रहे थे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "mur": [
+   "आज मैं सोते हुए विष्णु का अंत कर दूँगा!",
+   "-10%",
+   "-30Hz"
+  ],
+  "n4": [
+   "जैसे ही मुर ने वार करना चाहा, श्री हरि के शरीर से एक दिव्य देवी प्रकट हुईं।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "अद्भुत शक्ति और तेज़ से उस देवी ने मुर राक्षस का वध कर दिया!",
+   "+0%",
+   "+0Hz"
+  ],
+  "vishnu": [
+   "हे देवी, आज से तुम्हारा नाम एकादशी होगा। जो इस दिन व्रत करेगा, उसके सब पाप मिट जाएँगे।",
+   "-15%",
+   "-25Hz"
+  ],
+  "n6": [
+   "कमेंट में लिखिए: ॐ नमो भगवते वासुदेवाय! कथा चित्रा को सब्सक्राइब करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "dev1": "devta1",
+  "mur": "mur",
+  "vishnu": "vishnu"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "भगवान विष्णु",
+   "देवी"
+  ],
+  "n2": [
+   "मुर",
+   "राक्षस"
+  ],
+  "dev1": [
+   "रक्षा"
+  ],
+  "n3": [
+   "बदरिकाश्रम",
+   "विश्राम"
+  ],
+  "mur": [
+   "अंत"
+  ],
+  "n4": [
+   "देवी",
+   "प्रकट"
+  ],
+  "n5": [
+   "वध"
+  ],
+  "vishnu": [
+   "एकादशी",
+   "व्रत"
+  ],
+  "n6": [
+   "वासुदेवाय"
+  ]
+ },
+ "NEW_CHARS": {
+  "vishnu": {
+   "name": "भगवान विष्णु",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#2a629a",
+   "hair": "#140c08",
+   "tunic": "#f2c230",
+   "sash": "#d9342b",
+   "upper": "#f2c230",
+   "lower": "#f2c230",
+   "hem": "#d9342b",
+   "skirt": 1.5
+  },
+  "ekadashi_devi": {
+   "name": "एकादशी देवी",
+   "kind": "f",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "saree": "#d9342b",
+   "blouse": "#f2c230",
+   "border": "#f2c230"
+  },
+  "mur": {
+   "name": "मुर राक्षस",
+   "kind": "m",
+   "big": true,
+   "glow": "dark",
+   "rakshas": true,
+   "crown": true,
+   "skin": "#2f4f4f",
+   "hair": "#1a0f0a",
+   "tunic": "#8b0000",
+   "sash": "#ff4500",
+   "upper": "#8b0000",
+   "lower": "#8b0000",
+   "hem": "#ff4500",
+   "skirt": 1.6,
+   "beard": "#1a0f0a"
+  },
+  "devta1": {
+   "name": "देवता",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#f0d5a8",
+   "hair": "#140c08",
+   "tunic": "#4169e1",
+   "sash": "#f2c230",
+   "upper": "#4169e1",
+   "lower": "#4169e1",
+   "hem": "#f2c230",
+   "skirt": 1.4
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "दिव्य अवतार",
+   "show": "Ekadashi Devi sunehri chamak ke saath divya roop mein khadi hain.",
+   "cast": [
+    {
+     "who": "ekadashi_devi",
+     "x": 680,
+     "pose": "stand",
+     "face": "stern",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "ghorvan",
+   "mood": "anger",
+   "chip": "मुर का उत्पाद",
+   "show": "Mur rakshas gusse mein apni shakti dikha raha hai.",
+   "cast": [
+    {
+     "who": "mur",
+     "x": 680,
+     "pose": "angry",
+     "face": "angry",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "dev1",
+   "bg": "divine",
+   "mood": "fear",
+   "src": "पद्म पुराण",
+   "show": "Devta prarthana kar rahe hain aur Vishnu unhe dilasa de rahe hain.",
+   "cast": [
+    {
+     "who": "devta1",
+     "x": 450,
+     "pose": "namaste",
+     "face": "worry"
+    },
+    {
+     "who": "vishnu",
+     "x": 900,
+     "pose": "bless",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "ashram",
+   "mood": "none",
+   "chip": "बदरिकाश्रम",
+   "show": "Vishnu gufa mein vishram kar rahe hain.",
+   "cast": [
+    {
+     "who": "vishnu",
+     "x": 680,
+     "pose": "sit",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "mur",
+   "bg": "ashram",
+   "mood": "fear",
+   "show": "Mur rakshas sote hue Vishnu par waar karne ke liye haath uthata hai.",
+   "cast": [
+    {
+     "who": "mur",
+     "x": 380,
+     "pose": "raise",
+     "face": "angry"
+    },
+    {
+     "who": "vishnu",
+     "x": 900,
+     "pose": "sit",
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "divine",
+   "mood": "wonder",
+   "src": "पद्म पुराण",
+   "show": "Vishnu ke tezarup sharir se Ekadashi Devi prakat hoti hain.",
+   "cast": [
+    {
+     "who": "mur",
+     "x": 350,
+     "pose": "stand",
+     "face": "shock"
+    },
+    {
+     "who": "ekadashi_devi",
+     "x": 850,
+     "pose": "raise",
+     "face": "stern"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "ghorvan",
+   "mood": "anger",
+   "chip": "मुर का वध",
+   "show": "Ekadashi Devi krodh mein Mur rakshas par prahar karti hain aur Mur dukh mein girne lagta hai.",
+   "cast": [
+    {
+     "who": "ekadashi_devi",
+     "x": 450,
+     "pose": "angry",
+     "face": "stern"
+    },
+    {
+     "who": "mur",
+     "x": 900,
+     "pose": "dukh",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "vishnu",
+   "bg": "divine",
+   "mood": "joy",
+   "chip": "वरदान",
+   "show": "Vishnu Ekadashi Devi ko aashirvaad wa vardaan dete hain.",
+   "cast": [
+    {
+     "who": "vishnu",
+     "x": 450,
+     "pose": "bless",
+     "face": "smile"
+    },
+    {
+     "who": "ekadashi_devi",
+     "x": 900,
+     "pose": "namaste",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "divine",
+   "mood": "joy",
+   "chip": "जय श्री हरि",
+   "show": "Vishnu aur Ekadashi Devi darshakon ko aashirvaad aur pranam ki mudra mein dikhte hain.",
+   "cast": [
+    {
+     "who": "vishnu",
+     "x": 450,
+     "pose": "bless",
+     "face": "smile"
+    },
+    {
+     "who": "ekadashi_devi",
+     "x": 900,
+     "pose": "namaste",
+     "face": "smile"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "एकादशी देवी का जन्म!",
+  "cast": [
+   {
+    "who": "ekadashi_devi",
+    "x": 400,
+    "pose": "raise",
+    "face": "stern"
+   },
+   {
+    "who": "mur",
+    "x": 900,
+    "pose": "angry",
+    "face": "angry"
+   }
+  ]
+ }
+}
