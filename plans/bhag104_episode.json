@@ -1,0 +1,363 @@
+{
+ "NAME": "Katha104_Karna_Kavach_Kundal",
+ "COVER_NAME": "Katha104_Cover",
+ "BHAG": 104,
+ "VERSION": 3,
+ "STYLE": "full",
+ "TAG": "महाभारत",
+ "QUESTION": "कर्ण ने अपने कवच-कुंडल क्यों दान कर दिए?",
+ "LINES": {
+  "n1": [
+   "कर्ण ने दान में अपने कवच-कुंडल क्यों काट कर दे दिए?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "सूर्य देव के पुत्र कर्ण जन्म से ही कवच और कुंडल पहने हुए थे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "surya": [
+   "कर्ण, सचेत रहो! इन्द्र ब्राह्मण बनकर तुम्हारे कवच-कुंडल माँगने आएँगे।",
+   "-15%",
+   "-25Hz"
+  ],
+  "n3": [
+   "सूर्य देव ने सपने में चेतावनी दी, फिर भी दानवीर कर्ण पीछे नहीं हटे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "indra_b": [
+   "हे सूर्यपुत्र! मुझे भिक्षा में तुम्हारे कवच-कुंडल चाहिए।",
+   "-8%",
+   "-10Hz"
+  ],
+  "karna": [
+   "मेरे प्राण भले ही चले जाएँ, पर कर्ण के द्वार से कोई खाली नहीं लौटेगा!",
+   "+2%",
+   "+10Hz"
+  ],
+  "n4": [
+   "कर्ण ने बिना झिझक अपने शरीर से कवच-कुंडल काटकर दे दिए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "indra": [
+   "तुम्हारी दानवीरता से प्रसन्न होकर मैं तुम्हें यह दिव्य शक्ति देता हूँ!",
+   "-15%",
+   "-25Hz"
+  ],
+  "n5": [
+   "कमेंट में लिखिए जय दानवीर कर्ण! कथा चित्रा को सब्सक्राइब करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "surya": "surya",
+  "indra_b": "indra_brahman",
+  "karna": "karna",
+  "indra": "indra"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "कर्ण",
+   "कवच-कुंडल"
+  ],
+  "n2": [
+   "सूर्य",
+   "कवच"
+  ],
+  "surya": [
+   "इन्द्र",
+   "ब्राह्मण"
+  ],
+  "n3": [
+   "दानवीर",
+   "चेतावनी"
+  ],
+  "indra_b": [
+   "भिक्षा",
+   "सूर्यपुत्र"
+  ],
+  "karna": [
+   "प्राण",
+   "द्वार"
+  ],
+  "n4": [
+   "काटकर",
+   "झिझक"
+  ],
+  "indra": [
+   "दानवीरता",
+   "दिव्य शक्ति"
+  ],
+  "n5": [
+   "जय दानवीर कर्ण",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "karna": {
+   "name": "कर्ण",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#e0a878",
+   "hair": "#140c08",
+   "tunic": "#d9342b",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#d9342b",
+   "hem": "#f2c230",
+   "skirt": 1.4,
+   "mous": "#140c08"
+  },
+  "surya": {
+   "name": "सूर्य देव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#f2c230",
+   "hair": "#1a0f0a",
+   "tunic": "#e8902a",
+   "sash": "#f6f0e2",
+   "upper": "#e8902a",
+   "lower": "#e8902a",
+   "hem": "#f2c230",
+   "skirt": 1.5
+  },
+  "indra_brahman": {
+   "name": "इंद्र देव (ब्राह्मण)",
+   "kind": "m",
+   "beard": "#555555",
+   "bare": true,
+   "skin": "#e8b887",
+   "hair": "#555555",
+   "tunic": "#f6f0e2",
+   "sash": "#e8902a",
+   "upper": "#f6f0e2",
+   "lower": "#f6f0e2",
+   "hem": "#e8902a",
+   "skirt": 1.4,
+   "age": 1
+  },
+  "indra": {
+   "name": "इंद्र देव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#9ec8e0",
+   "hair": "#1a0f0a",
+   "tunic": "#2f6b9a",
+   "sash": "#f2c230",
+   "upper": "#2f6b9a",
+   "lower": "#2f6b9a",
+   "hem": "#f2c230",
+   "skirt": 1.5
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "कर्ण का दान",
+   "src": "महाभारत",
+   "show": "कर्ण अपने चमकीले कवच-कुंडल के साथ तेजस्वी रूप में खड़े हैं।",
+   "cast": [
+    {
+     "who": "karna",
+     "x": 680,
+     "pose": "stand",
+     "face": "firm",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "divine",
+   "cam": "wide",
+   "show": "सूर्य देव आसमान में चमक रहे हैं और नीचे कर्ण हाथ जोड़े खड़े हैं।",
+   "cast": [
+    {
+     "who": "surya",
+     "x": 400,
+     "pose": "bless",
+     "face": "smile"
+    },
+    {
+     "who": "karna",
+     "x": 850,
+     "pose": "namaste",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "surya",
+   "bg": "cloudvan",
+   "cam": "two",
+   "show": "सूर्य देव सपने में प्रकट होकर कर्ण को चेतावनी दे रहे हैं।",
+   "cast": [
+    {
+     "who": "surya",
+     "x": 400,
+     "pose": "point",
+     "face": "stern"
+    },
+    {
+     "who": "karna",
+     "x": 800,
+     "pose": "stand",
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "cloudvan",
+   "cam": "speaker",
+   "show": "कर्ण विचार करते हुए अपने निर्णय पर दृढ़ खड़े हैं।",
+   "cast": [
+    {
+     "who": "karna",
+     "x": 680,
+     "pose": "stand",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "indra_b",
+   "bg": "river",
+   "cam": "wide",
+   "show": "ब्राह्मण रूप में आए इंद्र देव कर्ण से दान माँग रहे हैं।",
+   "cast": [
+    {
+     "who": "indra_brahman",
+     "x": 400,
+     "pose": "point",
+     "face": "stern"
+    },
+    {
+     "who": "karna",
+     "x": 850,
+     "pose": "namaste",
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "line": "karna",
+   "bg": "river",
+   "cam": "speaker",
+   "show": "कर्ण मुस्कुराते हुए दृढ़ता से दान देने की बात कह रहे हैं।",
+   "cast": [
+    {
+     "who": "karna",
+     "x": 680,
+     "pose": "talk",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "river",
+   "mood": "anger",
+   "show": "कर्ण दुख और पीड़ा सहते हुए अपने कवच को काट रहे हैं।",
+   "cast": [
+    {
+     "who": "karna",
+     "x": 680,
+     "pose": "dukh",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "at_word": "दे",
+   "bg": "river",
+   "mood": "wonder",
+   "show": "कर्ण हाथ में कवच-कुंडल लेकर ब्राह्मण को समर्पित कर रहे हैं।",
+   "cast": [
+    {
+     "who": "indra_brahman",
+     "x": 400,
+     "pose": "stand",
+     "face": "shock"
+    },
+    {
+     "who": "karna",
+     "x": 850,
+     "pose": "point",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "indra",
+   "bg": "divine",
+   "mood": "wonder",
+   "src": "महाभारत",
+   "show": "इंद्र देव अपने दिव्य रूप में प्रकट होकर अमोघ शक्ति प्रदान कर रहे हैं।",
+   "cast": [
+    {
+     "who": "indra",
+     "x": 400,
+     "pose": "bless",
+     "face": "smile"
+    },
+    {
+     "who": "karna",
+     "x": 850,
+     "pose": "namaste",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "divine",
+   "mood": "joy",
+   "chip": "जय दानवीर कर्ण",
+   "show": "दानवीर कर्ण हाथ जोड़कर भक्तों से नमन स्वीकार कर रहे हैं।",
+   "cast": [
+    {
+     "who": "karna",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "river",
+  "tag": "कर्ण का महादान!",
+  "cast": [
+   {
+    "who": "karna",
+    "x": 400,
+    "pose": "dukh",
+    "face": "sad"
+   },
+   {
+    "who": "indra_brahman",
+    "x": 900,
+    "pose": "point",
+    "face": "stern"
+   }
+  ]
+ }
+}
