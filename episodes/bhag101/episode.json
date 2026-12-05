@@ -2,7 +2,7 @@
  "NAME": "Katha101_Utpanna_Ekadashi",
  "COVER_NAME": "Katha101_Cover",
  "BHAG": 101,
- "VERSION": 1,
+ "VERSION": 2,
  "TAG": "पद्म पुराण",
  "QUESTION": "एकादशी देवी का जन्म कैसे हुआ?",
  "LINES": {
@@ -178,7 +178,7 @@
    "line": "n2",
    "bg": "ghorvan",
    "mood": "anger",
-   "chip": "मुर का उत्पाद",
+   "chip": "मुर का उत्पात",
    "show": "Mur rakshas gusse mein apni shakti dikha raha hai.",
    "cast": [
     {
@@ -248,22 +248,28 @@
   },
   {
    "line": "n4",
-   "bg": "divine",
+   "bg": "ashram",
    "mood": "wonder",
    "src": "पद्म पुराण",
-   "show": "Vishnu ke tezarup sharir se Ekadashi Devi prakat hoti hain.",
+   "show": "Ashram mein Vishnu ke vishram karte hue unke divya tej se Ekadashi Devi prakat hoti hain aur Mur chaunk jaata hai.",
    "cast": [
     {
      "who": "mur",
-     "x": 350,
+     "x": 260,
      "pose": "stand",
      "face": "shock"
     },
     {
      "who": "ekadashi_devi",
-     "x": 850,
+     "x": 620,
      "pose": "raise",
      "face": "stern"
+    },
+    {
+     "who": "vishnu",
+     "x": 960,
+     "pose": "sit",
+     "face": "neutral"
     }
    ]
   },
@@ -312,21 +318,24 @@
   {
    "line": "n6",
    "bg": "divine",
+   "cam": "wide",
    "mood": "joy",
    "chip": "जय श्री हरि",
-   "show": "Vishnu aur Ekadashi Devi darshakon ko aashirvaad aur pranam ki mudra mein dikhte hain.",
+   "show": "Vishnu darshakon ko namaste karte hain aur Ekadashi Devi muskurate hue aashirvaad deti hain.",
    "cast": [
     {
      "who": "vishnu",
      "x": 450,
-     "pose": "bless",
-     "face": "smile"
+     "pose": "namaste",
+     "face": "smile",
+     "look": "front"
     },
     {
      "who": "ekadashi_devi",
      "x": 900,
-     "pose": "namaste",
-     "face": "smile"
+     "pose": "bless",
+     "face": "joy",
+     "look": "front"
     }
    ]
   }
