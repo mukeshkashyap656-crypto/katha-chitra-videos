@@ -604,7 +604,8 @@ def fact_check(post, srcs, item):
         return ["koi srot padha nahi ja saka"]
     src = " ".join(texts) + " " + item.get("title", "")
     mine = post.get("title", "") + " " + post.get("description", "") + " " + plain(post.get("body_html", ""))
-    have = numbers_in(src) | {time.strftime("%Y")}
+    yr = int(time.strftime("%Y"))
+    have = numbers_in(src) | {str(y) for y in range(yr - 1, yr + 3)}   # saal (jaise 2027) ka naam ank-jaanch mein na ruke
     missing = sorted(numbers_in(mine) - have)
     if missing:
         return ["ye ank srot mein nahi mile: " + ", ".join(missing[:8])]
@@ -1173,7 +1174,7 @@ def main():
             tried += 1
             item["src_text"] = text
             item["cat"] = cat
-            for attempt in range(2):
+            for attempt in range(3):
                 post, srcs = write_post(item)
                 if post and post.get("skip"): bad = ["skip: sensitive vishay"]; break
                 bad = quality_ok(post, srcs, item)

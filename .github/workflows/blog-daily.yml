@@ -1,6 +1,6 @@
 name: Blog daily (mobile gaming news, Hindi)
 # Din mein zyada se zyada 2 post (4 baje IST se pehle 1), 3 koshish: 5 tay vishayon ki taaza khabar -> verify -> apne shabdon mein post -> Blogger.
-# Pehle DRAFT mode (MODE=draft). Aap dekhkar manual run mein mode=live karo ya repo variable BLOG_MODE=live set karo.
+# Ab seedha LIVE (jaanch pass hone par apne aap post). Aap dekhkar manual run mein mode=live karo ya repo variable BLOG_MODE=live set karo.
 on:
   schedule:
     # Subah ki post, uska backup, aur shaam ki doosri post (seema poori ho to turant ruk jaata hai).
@@ -49,7 +49,7 @@ jobs:
           BLOGGER_CLIENT_ID: ${{ secrets.BLOGGER_CLIENT_ID }}
           BLOGGER_CLIENT_SECRET: ${{ secrets.BLOGGER_CLIENT_SECRET }}
           BLOGGER_REFRESH_TOKEN: ${{ secrets.BLOGGER_REFRESH_TOKEN }}
-          MODE: ${{ github.event.inputs.mode || vars.BLOG_MODE || 'draft' }}
+          MODE: ${{ github.event.inputs.mode || vars.BLOG_MODE || 'live' }}
           DRY_RUN: ${{ github.event.inputs.dry_run || '0' }}
           N_POSTS: '1'
           BLOGGER_MAIL_TO: ${{ secrets.BLOGGER_MAIL_TO }}
