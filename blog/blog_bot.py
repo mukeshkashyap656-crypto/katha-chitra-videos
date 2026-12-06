@@ -1150,7 +1150,7 @@ def main():
             today_cats |= {p["cat"] for p in st["posted"] if p.get("blog_title") and p["blog_title"] in t}
             today_cats |= {c for c in CATS if "#" + c in t}
     cats = list(CATS)
-    start = len(st["posted"]) % len(cats)
+    start = (len(st["posted"]) + datetime.datetime.now(IST).date().toordinal()) % len(cats)   # roz alag vishay se shuru
     order = [c for c in cats[start:] + cats[:start] if c not in today_cats]
     made = held = 0
     dry = os.environ.get("DRY_RUN") == "1"
@@ -1161,13 +1161,13 @@ def main():
     t0 = time.time()
     late = lambda: time.time() - t0 > 18 * 60   # workflow 30 min par kat jaata hai
     for cat in order:
-        if made >= N or held >= 4 or late(): break
+        if made >= N or held >= 6 or late(): break
         items = [i for i in news_items(CATS[cat], cat) if not any(same_story(i["title"], t) for t in done_titles)]
         log(cat, "- naye khabar:", len(items))
         items.sort(key=lambda i: urllib.parse.urlparse(i.get("link") or "").netloc in ("", "news.google.com"))
-        tried = 0
+        tried = 0; cat_held0 = held
         for item in items[:20]:
-            if tried >= 6 or held >= 4 or late(): break
+            if tried >= 6 or held >= 6 or late() or held - cat_held0 >= 2: break   # is vishay mein 2 jaanch fail: agle vishay par
             text = fetch_source_text(item.get("link"))   # pehle srot padho; na padha jaaye to AI ka samay mat gawao
             if len(text) < 400: continue
             tried += 1
@@ -1193,7 +1193,7 @@ def main():
             if why:     # jaanch fail: blog par kuch nahi jaata, agli khabar
                 held += 1
                 log("JAANCH FAIL (post roki):", "; ".join(why), "-", item["title"][:60])
-                if held >= 4: break
+                if held >= 6: break
                 continue
             log("JAANCH PASS: srot padhe aur ank mile")
             post["labels"] = [cat] + [l for l in (post.get("labels") or []) if l not in ("...", cat)][:2]
