@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-11-30
-- Chala: 1,153,066 views, 1,680 subs, score 686.3: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 second mein narrator poochhta hai ki Ravan ki ma
-- Chala: 196,600 views, 327 subs, score 601.2: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | desc: सीता हरण, सीता हरण प्रसं
-- Shuruaat hamesha ek seedhe aur chaukane wale sawaal se karo jo darshak ke mann mein turant jigyasa paida karde, jaise: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?"
-- Title ya pehli line mein sankhya ya ankda (jaise 14 saal, 3 second) aur ankahe raaz ya ankahee kahani ka zikr zaroor rakho, jaise: "Ravan ne Kailash uthaya, par ek kundal kyon nahi utha paya?"
-- Shabd seema choti rakho—shuruaat ki line ya title lagbhag 8 se 15 shabdon ke beech ki honi chahiye taaki mobile screen par ek baar mein saaf dikhe.
-- Baar-baar aane wale mukhya shabd (keywords) jaise Ramayan, Sita, Hanuman, Lakshman, aur Ravan ka upayog seedhe aur saral roop mein karo taaki log turant connect kar sakein.
-- Kahani ya katha ki shuruaat mein kisi anjaane ya kam sunye gaye prasang (jaise Maya Sita ya Makardhwaj) ka aabhas do, jaise: "Ravana Took the WRONG Sita?! The Untold Story of Maya Sita".
-- **Shuruaat:** Ravan is dead, Lanka has a new king.
-- **Mushkil:** What happened to his queen, Mandodari?
-- **Mod:** And Mandodari? After that, Valmiki never tells us what became of her.
-- **Appeal:** nahi hai
-
 ## 2026-12-01
 - Chala: 1,170,991 views, 1,710 subs, score 684.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ki shuruat mein question "WHAT HAPPENED TO MANDODA
 - Chala: 196,672 views, 328 subs, score 599.6: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | pehli line: "Pehle 3 second me
@@ -71,3 +58,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Ankhon dekhi ya sankalpna par aadharit rochak satya batakar shuru karein jismein "samundar", "sach", aur "aisa" shabd baar-baar aate hain. Example: "Ram Setu ka adbhut sach! Samundar hata dijiye toh Ram Setu aisa dikhta 
 - Ghatna ke baad ke ankahe pehlu ya anjaan sach par sawaal poochhein jismein "kya", "sita", aur "raavan" shabd baar-baar aate hain. Example: "Ravana jis Sita ko lanka le gaya… kya woh sach mein Sita thi?"
 - Ek chamatkar ya rochak paristhiti se shuruat karein jismein "jab", "sharir", aur "kyun" shabd baar-baar aate hain. Example: "Jab Hanuman ji parvat utha rahe the tab unka sharir patthar kyun banne laga?"
+
+## 2026-12-07
+- Chala: 6,053,465 views, 7,090 subs, score 853.8: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 second mein speaker bolta hai "Samundar hata dijiye
+- Chala: 1,197,642 views, 1,750 subs, score 684.4: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 seconds mein sawaal pucha jata hai "What happene
+- **Sawaal se shuruwat:** Title ya pehli line mein seedha ek aesa sawaal rakhein jo darshak ke mann mein jigyasa paida kare, jaise: *"Hanuman ji ka putra kaun tha?"* ya *"Lakshman 14 saal ek raat bhi nahi soye, par unki ne
+- **Ankda ya chamatkaar ka upyog:** Shuruaat mein kisi khas sankhya (jaise 14 saal, 9 sapne) ya anokhi ghatna (jaise samundar ke bina Ram Setu) ka zikr karein taaki dhyaan turant khinche, jaise: *"Lakshman ki patni Urmila 
+- **Ankahe rahasya ki jhalak:** Title mein 'rahasya', 'asli kahani', ya 'untold story' jaise shabdon ka prayog karein jo yeh batayein ki video mein kuch naya ya anjan sach bataya jayega, jaise: *"Ravan ki asli kahani, Jai 
+- **Chhote aur seedhe shabd:** Title hamesha 5 se 10 shabdon ke beech rakhein jo padhne mein aasan hon aur Hinglish ya saral Hindi mein hon, jaise: *"Ram Setu ka adbhut sach!"* ya *"What happened to Mandodari after Ravan d
+- **Baar-baar aane wale mukhya shabd:** Shuruwat mein Ramayan ke mukhya patr ya sandarbh (jaise Ram, Ravan, Hanuman, Lakshman, Sita) ka naam zaroor shamil karein taaki vishay turant samajh aaye, jaise: *"Did Lord Rama eat
