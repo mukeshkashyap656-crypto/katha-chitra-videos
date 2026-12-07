@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-01
-- Chala: 1,170,991 views, 1,710 subs, score 684.8: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ki shuruat mein question "WHAT HAPPENED TO MANDODA
-- Chala: 196,672 views, 328 subs, score 599.6: "सीता हरण प्रसंग 🙏🚩 | रावण ने किया माता सीता का हरण | रामायण कथा | गोटेगांव श्रीधाम चैनल" | pehli line: "Pehle 3 second me
-- **Sawaal se shuruat:** Pehle 3 second mein ek seedha aur rochak sawaal poochein (6-10 shabd) jo darsahkon ko turant roke. *(Example: "Kya aap jante hain ki Hanuman ji ne bhi Ramayan likhi thi?")*
-- **Ankdo aur samay ka prayog:** Pehli line mein samay ya kisi mukhya ankde (jaise 14 saal) ka zikr karke baat ko gambhir banayein. *(Example: "Lakshman 14 saal ek raat bhi nahi soye, par unki neend gayi kahan?")*
-- **Rahashya wale trigger shabd:** Title aur shuruat mein "Untold", "Rahashya", "Kyu" aur "Kahan" jaise shabdon ka baar-baar upayog karein. *(Example: "Maya Sita ki Untold Story: Kya Ravan ne asli Sita ka haran kiya tha?")
-- **Chaunkane wala saccha tathya:** Kahani badle bina kisi aise pramanik aur kam-jaane tathya se shuruat karein jo utsukta jagaye. *(Example: "Kya aap jante hain ki bhagwan Hanuman ka ek putra bhi tha?")*
-- **Ghatna ke baad ka prashn:** Kisi mukhya prasang ya yuddh ke samapt hone ke baad 'aage kya hua' par shuruati hook banayein. *(Example: "Ravan ki mrityu ke baad Lanka aur Mandodari ka kya hua?")*
-- Shuruaat: Ravan is dead, Lanka has a new king.
-- Mushkil: So what happened to his queen, Mandodari?
-- Mod: Nahi hai
-- Appeal: So tell me: did Mandodari lose everything, or did she win?
-
 ## 2026-12-02
 - Chala: 3,010,912 views, 827 subs, score 3640.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ke shuruwat mein yeh bola gaya hai: "Kya Sri Lank
 - Chala: 5,835,053 views, 6,590 subs, score 885.4: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Is video ke pehle 3 second mein bolta hai: "Samundar hata d
@@ -67,3 +54,16 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Ankahe rahasya ki jhalak:** Title mein 'rahasya', 'asli kahani', ya 'untold story' jaise shabdon ka prayog karein jo yeh batayein ki video mein kuch naya ya anjan sach bataya jayega, jaise: *"Ravan ki asli kahani, Jai 
 - **Chhote aur seedhe shabd:** Title hamesha 5 se 10 shabdon ke beech rakhein jo padhne mein aasan hon aur Hinglish ya saral Hindi mein hon, jaise: *"Ram Setu ka adbhut sach!"* ya *"What happened to Mandodari after Ravan d
 - **Baar-baar aane wale mukhya shabd:** Shuruwat mein Ramayan ke mukhya patr ya sandarbh (jaise Ram, Ravan, Hanuman, Lakshman, Sita) ka naam zaroor shamil karein taaki vishay turant samajh aaye, jaise: *"Did Lord Rama eat
+
+## 2026-12-08
+- Chala: 1,219,322 views, 1,360 subs, score 896.6: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | desc: Hanuman 
+- Chala: 6,089,553 views, 7,170 subs, score 849.3: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Video me bolte hain "Samundar hata dijiye, toh Ram Setu ais
+- **Sawaal aur Anka (Question & Numbers):** Title mein seedha sawaal ya sankhya (jaise "14 saal") ka use karein, jisse darshak ke mann mein turant curiosity jaage, jaise: *"Lakshman 14 saal ek raat bhi nahi soye… par unki 
+- **Aam Shabhon ki Punaravritti (Repetitive Keywords):** Title aur pehli line mein "Ramayan", "Hanuman", "Ravan", "Sita", aur "Rahasya" jaise mukhya shabdon ka baar-baar upyog hota hai taaki vishay turant spasht ho, jaise:
+- **Shabdon ki Seema (Word Count):** Title 8 se 15 shabdon ke beech rakhein taaki mobile screen par ek hi baar mein poora padhne mein aaye aur click-through rate badhe, jaise: *"लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"
+- **Anokhi ya Ankahee Baat (Hidden Truth Hook):** Shuruat mein hi kisi ankahe ya kam jane gaye tathya ki or ishara karein, jaise: *"राम सेतु का अद्भुत सच! 🚩 - Samundar hata dijiye, toh Ram Setu aisa dikhta hai"*
+- **Pauranik Sandarbh aur Jigiyasa (Mythological Curiosity):** Katha ke kisi aise ghatna ya patra par sawaal uthayein jiska uttar paane ke liye darshak poora video dekhe, jaise: *"रावण ने कैलाश पर्वत उठाया, पर एक कुंडल क्य
+- **Shuruaat**: Hanuman aur Ram ka bike pe war zone mein aana.
+- **Mushkil**: Raavan aur uski sena ka samne aana.
+- **Mod**: Ram ka arrow chalakar Raavan pe hamla karna aur visfot hona.
+- **Appeal**: nahi hai
