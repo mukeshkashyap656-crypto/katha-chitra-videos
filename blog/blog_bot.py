@@ -440,21 +440,6 @@ def write_post(item):
                         quota_out = True
         except Exception as e:
             log("Gemini poora fail:", e)
-    okey = os.environ.get("OPENROUTER_API_KEY")
-    if okey:   # sahara: bina search ke, isliye srot sirf wahi jo khabar ka link hai
-        for model in openrouter_free():
-            try:
-                r = requests.post("https://openrouter.ai/api/v1/chat/completions", timeout=180,
-                                  headers={"Authorization": "Bearer " + okey},
-                                  json={"model": model, "messages": [{"role": "user", "content":
-                                        prompt + "\nDhyan: tumhare paas search nahi hai, isliye sirf wahi likho jo khabar ke shirshak se pakka ho."}]})
-                if "choices" not in r.json():
-                    raise RuntimeError(str(r.json())[:150])
-                post = parse_json(r.json()["choices"][0]["message"]["content"])
-                log("OpenRouter", model, "ok")
-                return post, []
-            except Exception as e:
-                log("OpenRouter", model, "fail:", str(e)[:120])
     nosearch = prompt + "\nDhyan: tumhare paas search nahi hai, isliye sirf wahi likho jo khabar ke shirshak se pakka ho."
     acc, ctok = os.environ.get("CLOUDFLARE_ACCOUNT_ID"), os.environ.get("CLOUDFLARE_API_TOKEN")
     if acc and ctok:   # sahara 3: Cloudflare Workers AI (free quota alag)
@@ -507,6 +492,21 @@ def write_post(item):
                 return post, []
             except Exception as e:
                 log(name, model, "fail:", str(e)[:150])
+    okey = os.environ.get("OPENROUTER_API_KEY")
+    if okey:   # aakhri sahara (kamzor, chhoti post deta hai, isliye sabse baad mein): bina search ke, isliye srot sirf wahi jo khabar ka link hai
+        for model in openrouter_free()[:3]:
+            try:
+                r = requests.post("https://openrouter.ai/api/v1/chat/completions", timeout=90,
+                                  headers={"Authorization": "Bearer " + okey},
+                                  json={"model": model, "messages": [{"role": "user", "content":
+                                        prompt + "\nDhyan: tumhare paas search nahi hai, isliye sirf wahi likho jo khabar ke shirshak se pakka ho."}]})
+                if "choices" not in r.json():
+                    raise RuntimeError(str(r.json())[:150])
+                post = parse_json(r.json()["choices"][0]["message"]["content"])
+                log("OpenRouter", model, "ok")
+                return post, []
+            except Exception as e:
+                log("OpenRouter", model, "fail:", str(e)[:120])
     return None, []
 
 
