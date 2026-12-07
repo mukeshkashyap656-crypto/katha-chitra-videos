@@ -548,7 +548,7 @@ def quality_ok(post, srcs, item):
     if words < MIN_WORDS: why.append(f"sirf {words} shabd")
     if not srcs and not item.get("link"): why.append("srot nahi")
     if re.search(r"(?i)\b(shocking|you won't believe|chaunk|चौंक)", post["title"]): why.append("clickbait heading")
-    if "<h1" in post["body_html"].lower(): why.append("h1 mana")
+    post["body_html"] = re.sub(r"<(/?)h1\b", r"<\1h2", post["body_html"], flags=re.I)   # h1 apne aap h2 (title alag se aata hai)
     if purana_mahina(post["title"]): why.append("heading mein mahino purani tareekh")
     bad_date = tareekh_galti("\n".join([post["title"], post.get("description", ""), plain(re.sub(r"(?i)</(p|li|h2|h3|tr)>", "\n", post["body_html"]))]))
     if bad_date: why.append(bad_date)
@@ -1181,8 +1181,9 @@ def main():
                 if not bad: break
                 log("quality fail:", bad, "-", item["title"][:60])
                 if any("shabd" in b for b in bad):
-                    item["retry_note"] = (f"Pichhli koshish bahut chhoti thi. body_html mein kam se kam {MIN_WORDS + 80} shabd likho: zyada subheading aur "
-                                          "padhne wale ke kaam ki samjhaish do. Naya tathya ya ank mat banao.")
+                    item["retry_note"] = (f"Pichhli koshish bahut chhoti thi (sirf {len(plain(post['body_html']).split()) if post else 0} shabd). body_html LAMBA likho: kam se kam {MIN_WORDS + 150} shabd, "
+                                          "6 se 8 <h2> subheading, har subheading ke neeche 2-3 paragraph (har paragraph 3-4 vaakya). Khabar, uski wajah, kise fayda/nuksan, "
+                                          "kaise use/apply karein, aage kya hoga - sab alag section mein samjhao. Naya tathya ya ank mat banao.")
             if bad: continue
             if any(same_story(post["title"], t) for t in done_titles):
                 log("yeh khabar blog par pehle aa chuki hai, chhod rahe hain -", post["title"][:60]); continue
