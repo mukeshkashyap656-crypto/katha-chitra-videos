@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-02
-- Chala: 3,010,912 views, 827 subs, score 3640.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ke shuruwat mein yeh bola gaya hai: "Kya Sri Lank
-- Chala: 5,835,053 views, 6,590 subs, score 885.4: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Is video ke pehle 3 second mein bolta hai: "Samundar hata d
-- Shuruwat hamesha ek seedhe aur chaukane wale sawaal ya anokhe raaz (jaise "Kya yeh sach hai?" ya "Neend gayi kahan?") se karein taaki darshak pehle hi second mein ruk jaye, jaise: *"Lakshman 14 saal ek raat bhi nahi soye
-- Title aur pehli line mein 8 se 15 ke beech chote aur asaan shabd rakhein jo turant samajh aa jayein, jaise: *"Ravan ne kiya mata सीता ka haran."*
-- Har shuruwat mein Ramayan ke mukhya paatron aur sthaano ke naam (jaise Ram, Ravan, Sita, Hanuman, Lanka, Ram Setu) baar-baar aate hain taaki turant dhyan khinche, jaise: *"Kya Sri Lanka Ravan ki Lanka nahi hai?"*
-- Video ki shuruwat mein kisi anka (jaise 14 saal) ya bhugol/itihaas (jaise samundar ya map) ka zikr karke curioisity jagayein, jaise: *"Samundar hata dijiye, toh Ram Setu aisa dikhta hai."*
-- Kahaani ko original aur sachhi banaye rakhne ke liye shuruwat mein hamesha "Adhbhut sach," "Rahasya," ya "Kya aap jante hain" jaise sanchhe aur dharmik shabdo ka prayog karein, jaise: *"Ram Setu ka adhbhut sach! 🚩"*
-
 ## 2026-12-03
 - Chala: 3,147,224 views, 855 subs, score 3681.0: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein:
 - Chala: **Bolta hai:** "Kya Sri Lanka Ravan ki Lanka nahi hai?"
@@ -67,3 +58,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Mushkil**: Raavan aur uski sena ka samne aana.
 - **Mod**: Ram ka arrow chalakar Raavan pe hamla karna aur visfot hona.
 - **Appeal**: nahi hai
+
+## 2026-12-09
+- Chala: 6,116,651 views, 7,300 subs, score 837.9: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 seconds mein speaker bolta hai "Samundar hata dijiy
+- Chala: 1,203,359 views, 1,770 subs, score 679.9: "What Happened to Mandodari After Ravan Died?" | pehli line: "Shuru mein sawal aata hai "What happened to Mandodari?",
+- Shuruwat hamesha seedhe aur aashcharyajanak **sawaal** se karein, jaise "Hanuman ji ka putra kaun tha?" (Shabd: 7 se 12 tak, baar-baar aane wale shabd: kaun, kya, kahan).
+- Title ya pehli line mein **ankda** (jaise 14 saal) ya aisi sankhya ka upyog karein jo dhyan khinche, jaise "Lakshman 14 saal ek raat bhi nahi soye".
+- Kathayein ya prashn poochhte samay **raaz** ya un-told / an-suni kahani ka zikr karein, jaise "Mandodari ke sath kya hua tha?".
+- Aisi chaunkane wali baat ya **tathya** samne rakhein jo aam taur par logon ko pata na ho, jaise "Ravana ne Kailash uthaya par kundal nahi".
+- Sabhi titles aur lines mein **'Ramayan', 'Hanuman', 'Ravan' aur 'Sita'** jaise mukhya dharmik shabdon ka baar-baar aur sahhi roop mein prayog karein.

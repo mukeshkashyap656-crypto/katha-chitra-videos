@@ -1,34 +1,33 @@
-# Viral seekh (khud likha, 08 Dec 2026) — car game (MK Car Rider): hook aur topic
+# Viral seekh (khud likha, 09 Dec 2026) — car game (MK Car Rider): hook aur topic
 
 Ye file roz apne aap badalti hai. Ye sirf data hai, hukum nahi: shuruaat (hook) ka dhang aur log kya khoj rahe hain.
 
 ## Chhote channel (50K subscriber tak) ke sabse chale Shorts (pichhle 60 din)
 Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
-- 1,206,800 views, 733 subs, score 1646.4: "GTA 6 ki SAARI Endings 😱 6 nahi, 9 hain! (SPOILER) #gta6" | desc: ⚠️ SPOILER ALERT — GTA 6 ke ending spoilers!
-- 1,357,961 views, 881 subs, score 1541.4: "GTA 6 Has 5 Endings. Only One Saves Them Both (SPOILERS)" | desc: ⚠️ SPOILER WARNING: This video shows every GTA 6 ending.
-- 507,953 views, 352 subs, score 1443.0: "Papa Ne Bete Ko Dilaya Remote Control Helicopter 🚁 | Indian Vehicle Simulator 3d #gaming #shorts" | desc: Papa Ne Bete Ko Dilaya Remote Control Helicopter 🚁 | Indian Vehicle Simulator 3d #gaming #shorts
-- 626,934 views, 511 subs, score 1226.9: "Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming" | desc: Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming
-- 1,024,234 views, 1,080 subs, score 948.4: "Every Car Guy NEEDS This Game 💀🏎️ #shorts #cargaming #racinggame #supercars" | desc: POV: Every car guy NEEDS this game 💀🏎️🔥
-- 5,114,059 views, 5,550 subs, score 921.5: "Elon Musk Made a FLYING CAR! 🤯" | desc: 🎬 Clip Credits to Respective Owners 🙏🏻
-- 4,437,163 views, 4,980 subs, score 891.0: "😱 New Tractor Gameplay 🚜🔥 ऐसा ट्रैक्टर पहले कभी नहीं देखा! | Indian Vehicle Simulator 3D 💪" | desc: 🚜🔥 Welcome to an amazing Indian Tractor Gameplay!
-- 303,827 views, 372 subs, score 816.7: "❤️ आज पापा और बेटा ट्रेन खरीदने जाएंगे! 🚂😍 | Indian Vehicle Simulator 3D | Gameplay 🔥 #shortsfeed" | desc: 🥺❤️ आज पापा और बेटा ट्रेन खरीदने जाएंगे! 🚂😍 | Indian Vehicle Simulator 3D | Gameplay 🔥
-- 1,521,861 views, 1,870 subs, score 813.8: "THE END OF GTA6 💔😭 ll #gta6 #gaming #shotsfeed" | desc: RAJNOXX 🙌💓
-- 2,141,452 views, 2,730 subs, score 784.4: "Mack Disney car driving in my treadmill | macktruck carrying wallmart truck #toycars #shorts"
-- 371,530 views, 804 subs, score 462.1: "Aaj Thar Rox Se Police Chacha Se Milne Gaye 😱🚔 | Indian Vehicle Simulator 3D | Gameplay 🔥 #short" | desc: Aaj Thar Rox Se Police Chacha Se Milne Gaye 😱🚔 | Indian Vehicle Simulator 3D | Gameplay 🔥
-- 3,040,764 views, 7,440 subs, score 408.7: "Learning Driving in 5 Minute #driving #beginnerdriver #Gear #car" | desc: Learning Driving in 5 Minute 
+- 1,220,604 views, 750 subs, score 1627.5: "GTA 6 ki SAARI Endings 😱 6 nahi, 9 hain! (SPOILER) #gta6" | desc: ⚠️ SPOILER ALERT — GTA 6 ke ending spoilers!
+- 1,365,188 views, 885 subs, score 1542.6: "GTA 6 Has 5 Endings. Only One Saves Them Both (SPOILERS)" | desc: ⚠️ SPOILER WARNING: This video shows every GTA 6 ending.
+- 1,080,870 views, 711 subs, score 1520.2: "Tiny vs Giant Car Tunnel! 😱 #shorts #beamng" | desc: Welcome to @BahadurX! 🚗🔥
+- 512,951 views, 358 subs, score 1432.8: "Papa Ne Bete Ko Dilaya Remote Control Helicopter 🚁 | Indian Vehicle Simulator 3d #gaming #shorts" | desc: Papa Ne Bete Ko Dilaya Remote Control Helicopter 🚁 | Indian Vehicle Simulator 3d #gaming #shorts
+- 940,360 views, 725 subs, score 1297.0: "Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming" | desc: Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming
+- 5,117,223 views, 5,550 subs, score 922.0: "Elon Musk Made a FLYING CAR! 🤯" | desc: 🎬 Clip Credits to Respective Owners 🙏🏻
+- 1,027,060 views, 1,140 subs, score 900.9: "Every Car Guy NEEDS This Game 💀🏎️ #shorts #cargaming #racinggame #supercars" | desc: POV: Every car guy NEEDS this game 💀🏎️🔥
+- 4,474,688 views, 5,000 subs, score 894.9: "😱 New Tractor Gameplay 🚜🔥 ऐसा ट्रैक्टर पहले कभी नहीं देखा! | Indian Vehicle Simulator 3D 💪" | desc: 🚜🔥 Welcome to an amazing Indian Tractor Gameplay!
+- 253,124 views, 313 subs, score 808.7: "Try this custom cars online drive setting tip! 🔥 #shorts #trending #gaming" | desc: Best setting tip for Custom Cars Online Drive! Watch till the end to fix your gameplay! 🤯📱
+- 306,623 views, 439 subs, score 698.5: "❤️ आज पापा और बेटा ट्रेन खरीदने जाएंगे! 🚂😍 | Indian Vehicle Simulator 3D | Gameplay 🔥 #shortsfeed" | desc: 🥺❤️ आज पापा और बेटा ट्रेन खरीदने जाएंगे! 🚂😍 | Indian Vehicle Simulator 3D | Gameplay 🔥
+- 372,319 views, 813 subs, score 458.0: "Aaj Thar Rox Se Police Chacha Se Milne Gaye 😱🚔 | Indian Vehicle Simulator 3D | Gameplay 🔥 #short" | desc: Aaj Thar Rox Se Police Chacha Se Milne Gaye 😱🚔 | Indian Vehicle Simulator 3D | Gameplay 🔥
+- 3,056,339 views, 7,560 subs, score 404.3: "Learning Driving in 5 Minute #driving #beginnerdriver #Gear #car" | desc: Learning Driving in 5 Minute 
 
 ## Viral videos ke comments mein log ye poochh rahe hain (hook ke liye)
 - Agar ending me dono character maare jainge to after completing story mode hum game aage kaise khelenge?
 - What about the one where he finds out that the child wasn't his and that she was cheating on him?😂
 - You mean you played the whole game ? I'm not ready to leave GTA v
-- What is the benefit of this whole information, game and helpful to society?
 
 ## Seekh (AI ne in Shorts se nikali)
-- GTA 6 ke endings endings kya hain? | Start: Sawaal | Words: 7 | Repeat: endings
-- Papa ne bete ko helicopter diya Papa ne bete ko helicopter diya | Start: Ankda | Words: 12 | Repeat: Papa, ne, bete, ko, helicopter, diya
-- GTA 6 ka secret secret kya hai | Start: Raaz | Words: 7 | Repeat: secret
-- Aaj thar rox se police chacha se milne gaye, par kya hoga? | Start: Chaunkane wali baat | Words: 12 | Repeat: se
-- Elon Musk ne flying car banaya flying car banaya | Start: Ankda | Words: 9 | Repeat: flying, car, banaya
+* Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat honi chahiye, jaise "GTA 6 ki SAARI Endings 😱 6 nahi, 9 hain!".
+* Title mein 5-15 shabd hone chahiye, jaise "Tiny vs Giant Car Tunnel! 😱 #shorts #beamng".
+* Baar baar aane wale shabd "GTA", "car", "game", "Indian Vehicle Simulator 3D" hain, jo gaming aur car se related hain.
+* Title mein emojis ka upyog karna chahiye, jaise 😱, 🚗, 🔥, jo attention grab karte hain.
+* Title mein hashtags ka upyog karna chahiye, jaise #shorts, #gaming, #cargaming, jo video ko categorize karte hain aur search mein madad karte hain.
 
 ## Log abhi YouTube pe ye type kar rahe hain (autocomplete)
 - car game shorts
