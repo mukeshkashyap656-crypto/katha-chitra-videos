@@ -1,7 +1,5 @@
 name: publish-day
-# YouTube: shaam 7 baje IST (din ki run private upload karke schedule karti hai).
-# Instagram: YouTube ke 1 din baad shaam 7 baje IST.
-# GitHub ki ghadi aksar 1 ghanta tak der se chalti hai, isliye kai ghadiyan hain.
+# YouTube par sirf PRIVATE upload (owner khud public karta hai, 8 Dec 2026). Instagram par apne aap post band.
 on:
   schedule:
     - cron: '37 2 * * *'   # 08:07 IST - subah 9 baje wale (ravivaar) ka upload + schedule

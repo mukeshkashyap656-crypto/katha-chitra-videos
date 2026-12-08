@@ -1,17 +1,13 @@
-"""Katha Chitra auto-post.
-YouTube: episode ki tarikh par shaam 7 baje IST. Pehle chale to private upload karke 7 baje par schedule.
-Instagram: YouTube ke 1 din baad shaam 7 baje IST.
+"""Katha Chitra auto-upload.
+Owner ka niyam (8 Dec 2026): video roz upload ho, par PRIVATE. Public owner khud karega.
+Isliye yahan se na YouTube par public/schedule hota hai, na Instagram par post.
 """
-import argparse, datetime, json, re, subprocess, sys, time
+import argparse, datetime, json, subprocess, sys
 from composio_mcp import MCP
 import post_youtube
 
 EP = "../episodes.json"
 IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
-POST_TIME = datetime.time(19, 0)
-MAX_WAIT = 90 * 60     # 7 baje se itni der pehle chale to 7 baje tak ruko
-SCHEDULE_GAP = 5 * 60  # 7 baje mein itna samay bacha ho tabhi schedule karo
-
 
 def now_ist():
     return datetime.datetime.now(IST)
@@ -51,9 +47,8 @@ def pending(eps):
             if eps[k].get("auto") and eps[k].get("status") != "posted" and episode_day(eps[k])]
 
 
-def youtube_early(m, eps, k, e, now, dry):
+def youtube_early(m, eps, k, e, dry):
     """YouTube upload. True = theek."""
-    slot = slot_of(e)
     checked, vid = post_youtube.find_existing(m, e["title"])
     if not checked:
         print(f"Bhag {k}: channel ki list nahi mili, dohri video se bachne ke liye upload roka")
@@ -62,44 +57,18 @@ def youtube_early(m, eps, k, e, now, dry):
         print(f"Bhag {k}: yeh video channel par pehle se hai ({vid}), dobara upload nahi")
         if not dry:
             e["youtube_id"] = vid
-            e["youtube_pending"] = True    # neeche jaanch hogi ki public hai ya nahi
+            e["status"] = "uploaded_private"
             save(eps, f"Bhag {k}: YouTube par pehle se tha ({vid})")
         return True
-    early = (slot - now).total_seconds() > SCHEDULE_GAP
-    # 7 baje se bilkul pehle: private daalo, neeche 7 baje public hoga
-    privacy = "private" if now < slot else "public"
-    ok, vid = post_youtube.upload(m, e, privacy=privacy, dry=dry)
+    # owner khud public karega: hamesha private, koi schedule nahi
+    ok, vid = post_youtube.upload(m, e, privacy="private", dry=dry)
     if not ok:
         return False
     if dry:
         return True
     e["youtube_id"] = vid
-    if privacy == "private":
-        e["youtube_pending"] = True
-    save(eps, f"Bhag {k}: YouTube par upload hua ({vid}, {privacy})")
-    if privacy == "private" and early:
-        utc = slot.astimezone(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-        if post_youtube.schedule(m, vid, utc):
-            e["youtube_publish_at"] = utc
-            save(eps, f"Bhag {k}: YouTube par 7 baje ke liye schedule")
-        else:
-            print(f"Bhag {k}: schedule nahi hua; 7 baje wali run ise public karegi")
-    return True
-
-
-def instagram(eps, k, e, dry):
-    cmd = [sys.executable, "post_instagram.py", "--bhag", k] + (["--dry-run"] if dry else [])
-    r = subprocess.run(cmd, capture_output=True, text=True)
-    print(r.stdout[-1500:], r.stderr[-500:])
-    mm = re.search(r"POSTED media_id (\d+)", r.stdout)
-    if mm and not dry:
-        e["instagram_id"] = mm.group(1)
-        save(eps, f"Bhag {k}: Instagram par post ho gaya ({mm.group(1)})")
-    elif "ALREADY_POSTED" in r.stdout and not dry:
-        e["instagram_id"] = "already"
-        save(eps, f"Bhag {k}: Instagram par pehle se tha")
-    elif not ("DRY_RUN" in r.stdout and dry):
-        return "ALREADY_POSTED" in r.stdout and dry
+    e["status"] = "uploaded_private"
+    save(eps, f"Bhag {k}: YouTube par private upload ({vid})")
     return True
 
 
@@ -129,42 +98,8 @@ def main():
     # 1) Aaj (ya chhooti hui purani tarikh) ki YouTube video upload
     for k, e in pending(eps):
         if episode_day(e) <= clock().date() and not e.get("youtube_id"):
-            if not youtube_early(client(), eps, k, e, clock(), a.dry_run):
+            if not youtube_early(client(), eps, k, e, a.dry_run):
                 failed.append(f"Bhag {k}: YouTube")
-
-    # 2) 7 baje wala kaam paas ho to ruko
-    if not a.dry_run:
-        now = now_ist()
-        waits = []
-        for _, e in pending(eps):
-            sl = slot_of(e)
-            if e.get("youtube_pending") and episode_day(e) == now.date():
-                waits.append((sl - now).total_seconds())
-            if (e.get("youtube_id") and not e.get("instagram_id")
-                    and episode_day(e) + datetime.timedelta(days=1) == now.date()):
-                waits.append((sl + datetime.timedelta(days=1) - now).total_seconds())
-        waits = [w for w in waits if 0 < w <= MAX_WAIT]
-        if waits:
-            wait = min(waits)
-            print(f"post ke samay tak {int(wait // 60)} minute ruk rahe hain")
-            time.sleep(wait + 20)
-
-    # 3) YouTube public pakka karo, aur 1 din purane bhaag Instagram par
-    for k, e in pending(eps):
-        now = clock()
-        if e.get("youtube_pending") and now >= slot_of(e) and not a.dry_run:
-            if post_youtube.make_public(client(), e["youtube_id"]):
-                e.pop("youtube_pending", None)
-                save(eps, f"Bhag {k}: YouTube par public")
-            else:
-                failed.append(f"Bhag {k}: YouTube public nahi hua")
-        ig_due = slot_of(e) + datetime.timedelta(days=1)
-        if e.get("youtube_id") and not e.get("youtube_pending") and not e.get("instagram_id") and now >= ig_due:
-            if not instagram(eps, k, e, a.dry_run):
-                failed.append(f"Bhag {k}: Instagram")
-        if e.get("youtube_id") and not e.get("youtube_pending") and e.get("instagram_id") and not a.dry_run:
-            e["status"] = "posted"
-            save(eps, f"Bhag {k}: dono jagah post poora")
 
     if failed:
         print("FAIL:", failed)
