@@ -1,0 +1,3 @@
+Machine jaanch: ✅ theek
+- ⚠️ lambai 62.4 sec, VIRAL.md ka target 40-60 sec hai
+- ℹ️ 1080x1920, 30.0 fps, 62.4 sec, zor -15.1 LUFS
