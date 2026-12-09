@@ -4,7 +4,7 @@
  "TAG": "शिवपुराण कथा",
  "BHAG": 102,
  "STYLE": "full",
- "VERSION": 3,
+ "VERSION": 4,
  "QUESTION": "कालभैरव ने ब्रह्मा जी का सिर क्यों काटा?",
  "LINES": {
   "n1": [
@@ -87,14 +87,14 @@
    "name": "कालभैरव",
    "kind": "m",
    "big": true,
-   "glow": "dark",
-   "skin": "#1a1a24",
-   "hair": "#8e1b1b",
-   "tunic": "#1a0f0a",
-   "sash": "#c0392b",
-   "upper": "#1a0f0a",
-   "lower": "#1a0f0a",
-   "hem": "#c0392b",
+   "glow": "gold",
+   "skin": "#2c3e50",
+   "hair": "#b02a2a",
+   "tunic": "#34222e",
+   "sash": "#e74c3c",
+   "upper": "#34222e",
+   "lower": "#34222e",
+   "hem": "#f39c12",
    "crown": true,
    "jewel": true,
    "bare": true,
@@ -105,18 +105,6 @@
    "mundamala": true,
    "trishul": true,
    "kapala": true
-  },
-  "dog": {
-   "name": "काला श्वान",
-   "kind": "m",
-   "skin": "#111116",
-   "hair": "#111116",
-   "tunic": "#111116",
-   "sash": "#111116",
-   "upper": "#111116",
-   "lower": "#111116",
-   "hem": "#111116",
-   "bare": true
   },
   "brahma": {
    "name": "ब्रह्मा जी",
@@ -169,6 +157,7 @@
   {
    "line": "n1",
    "bg": "divine",
+   "cam": "speaker",
    "mood": "wonder",
    "chip": "कालभैरव",
    "src": "शिव पुराण",
@@ -186,6 +175,7 @@
   {
    "line": "n2",
    "bg": "divine",
+   "cam": "two",
    "mood": "anger",
    "src": "शिव पुराण",
    "cast": [
@@ -209,8 +199,8 @@
   {
    "line": "sh1",
    "bg": "divine",
-   "mood": "anger",
    "cam": "speaker",
+   "mood": "anger",
    "src": "शिव पुराण",
    "cast": [
     {
@@ -233,6 +223,7 @@
   {
    "line": "n3",
    "bg": "divine",
+   "cam": "wide",
    "mood": "fear",
    "chip": "कालभैरव का प्रकट होना",
    "src": "शिव पुराण",
@@ -258,8 +249,8 @@
   {
    "line": "kb1",
    "bg": "divine",
-   "mood": "anger",
    "cam": "speaker",
+   "mood": "anger",
    "src": "शिव पुराण",
    "cast": [
     {
@@ -282,6 +273,7 @@
   {
    "line": "n4",
    "bg": "divine",
+   "cam": "two",
    "mood": "fear",
    "src": "शिव पुराण",
    "cast": [
@@ -313,6 +305,7 @@
   {
    "line": "n5",
    "bg": "palace",
+   "cam": "speaker",
    "mood": "joy",
    "chip": "काशी के कोतवाल",
    "src": "शिव पुराण",
@@ -330,26 +323,20 @@
   {
    "line": "n6",
    "bg": "palace",
+   "cam": "speaker",
    "mood": "wonder",
    "chip": "कमेंट करें",
    "src": "शिव पुराण",
    "cast": [
     {
      "who": "kalabhairav",
-     "x": 480,
+     "x": 680,
      "pose": "bless",
      "face": "smile",
      "look": "front"
-    },
-    {
-     "who": "dog",
-     "x": 860,
-     "pose": "stand",
-     "face": "neutral",
-     "look": "left"
     }
    ],
-   "show": "कालभैरव के साथ उनका वाहन काला श्वान (dog) साफ़ और स्पष्ट खड़ा है"
+   "show": "कालभैरव आशीर्वाद की मुद्रा में खड़े हैं और दर्शकों से प्रश्न पूछा जा रहा है"
   }
  ],
  "COVER": {
