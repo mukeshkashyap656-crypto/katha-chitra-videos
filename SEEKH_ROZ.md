@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-03
-- Chala: 3,147,224 views, 855 subs, score 3681.0: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein:
-- Chala: **Bolta hai:** "Kya Sri Lanka Ravan ki Lanka nahi hai?"
-- **Sawaal (Question) se shuru karein:** Darshakon ko turant sochne par majboor karne ke liye title ya pehli line mein "Kya..." ya "Kahan..." jaise sawaal rakhein, jaise: *"Kya Sri Lanka Ravan ki Lanka nahi hai?"*
-- **Ankda (Number) ka prayog karein:** Vidhi ya samay ki sankhya (jaise 14 saal) jodkar mahatvapurna tathya batayein, jaise: *"Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?"*
-- **Raaz (Mystery) ya Anjani baat batayein:** Ek aisa ankahe pehlu ya raaz samne rakhein jo aam taur par logon ko pata na ho, jaise: *"Hanuman ji ka putra kaun tha? Makardhwaj ki rahasyamayi janam katha."*
-- **Chaunkane wali (Shocking/Curiosity) line rakhein:** Ek aisi aashcharyajanak sthiti paida karein jo curiosity jagaye, jaise: *"Ravan ne Kailash parvat utha liya tha, par ek kundal kyon nahi utha paya?"*
-- **Shabdon ka sahee chayan (Keywords):** Title aur pehli line mein 'Ram', 'Ravan', 'Hanuman', 'Sita' aur 'Katha' jaise mukhya shabdon ka baar-baar aur sahaj prayog karein, jaise: *"Ravan ne kiya Mata Sita ka haran | Ramay
-
 ## 2026-12-04
 - Chala: 3,360,778 views, 904 subs, score 3717.7: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Is video ke pehle 3 second mein speaker bol raha hai "k
 - Chala: 1,185,851 views, 1,740 subs, score 681.5: "What Happened to Mandodari After Ravan Died?" | desc: Ravan is dead and Lanka has a new king. So what happened to his
@@ -67,3 +58,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Kathayein ya prashn poochhte samay **raaz** ya un-told / an-suni kahani ka zikr karein, jaise "Mandodari ke sath kya hua tha?".
 - Aisi chaunkane wali baat ya **tathya** samne rakhein jo aam taur par logon ko pata na ho, jaise "Ravana ne Kailash uthaya par kundal nahi".
 - Sabhi titles aur lines mein **'Ramayan', 'Hanuman', 'Ravan' aur 'Sita'** jaise mukhya dharmik shabdon ka baar-baar aur sahhi roop mein prayog karein.
+
+## 2026-12-10
+- Chala: 1,219,655 views, 1,360 subs, score 896.8: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: ""
+- Chala: 6,170,660 views, 7,420 subs, score 831.6: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: ""Samundar hata dijiye, toh Ram Setu aisa dikhta hai." - yeh
+- **Sawaal se shuruat:** Darshakon ko seedha ek anokha ya chaukane wala sawaal pucho (jaise: "Hanuman ji ka putra kaun tha?" ya "Urmila 14 saal kyun soi?"), jisse curious hokar log poora video dekhein.
+- **Ankda ya sankhya ka prayog:** Title ya pehli line mein kisi khaas sankhya (jaise 14 saal, Ram Setu ki sachchai) ka zikr karo jo dhyan khinch sake, jaise "14 saal kyun soi?".
+- **Raaz ya unhidden truth ka hook:** "Kya aap jaante hain?" ya "Adhbut sach" jaise shabdo se shuru karo taaki darshakon ko koi ansuuni ya gupt katha pata chalne ka ehsaas ho.
+- **Shabdon ki seema aur baar-baar aane wale shabd:** Title mein 6 se 10 shabdon ka istemal karo jismein 'Ramayan', 'Ravan', 'Hanuman', 'Kyun', aur 'Sach' jaise shabd baar-baar aakar video ke vishay ko turant saaf karte ha
+- **Bina sensationalism ke seedhi katha:** Bina kisi jhoothe dawa ya filmi bhasha ke, seedhe mool granth (Valmiki Ramayana) ke kisi romanchak aur satya prasang ko aakarshak dhang se pesh karo.
