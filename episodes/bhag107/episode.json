@@ -1,0 +1,414 @@
+{
+ "NAME": "Katha107_Dhruv_Tara",
+ "COVER_NAME": "Katha107_Cover",
+ "TAG": "श्रीमद्भागवत पुराण",
+ "BHAG": 107,
+ "VERSION": 4,
+ "QUESTION": "५ साल के ध्रुव को भगवान कैसे मिले?",
+ "LINES": {
+  "n1": [
+   "पाँच साल के बालक को भगवान विष्णु कैसे मिले?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "राजा उत्तानपाद के पुत्र ध्रुव को सौतेली माँ सुरुचि ने पिता की गोद से उतार दिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "suniti1": [
+   "बेटा, रो मत। जगतपिता नारायण की गोद सबसे बड़ी है।",
+   "+0%",
+   "+8Hz"
+  ],
+  "n3": [
+   "पाँच साल का बालक ध्रुव अकेले घने वन में तपस्या करने निकल पड़ा।",
+   "+0%",
+   "+0Hz"
+  ],
+  "narad1": [
+   "ध्रुव, तुम्हारी निष्ठा देखकर मैं तुम्हें ॐ नमो भगवते वासुदेवाय मंत्र देता हूँ।",
+   "-5%",
+   "+2Hz"
+  ],
+  "n4": [
+   "कठिन तपस्या से प्रसन्न होकर भगवान विष्णु स्वयं प्रकट हुए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "vishnu1": [
+   "ध्रुव, तुम्हारी भक्ति से प्रसन्न होकर मैं तुम्हें आकाश में अचल ध्रुव तारा बनाता हूँ।",
+   "-15%",
+   "-25Hz"
+  ],
+  "n5": [
+   "सच्ची भक्ति से ध्रुव अमर हो गए। लेकिन क्या अभिमन्यु चक्रव्यूह भेद पाए? कमेंट में लिखिए: ॐ नमो भगवते वासुदेवाय। कथा चित्रा को सब्सक्राइब कीजिए।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "suniti1": "suniti",
+  "narad1": "narad",
+  "vishnu1": "vishnu"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "विष्णु"
+  ],
+  "n2": [
+   "सुरुचि",
+   "ध्रुव"
+  ],
+  "suniti1": [
+   "नारायण"
+  ],
+  "n3": [
+   "तपस्या",
+   "वन"
+  ],
+  "narad1": [
+   "मंत्र",
+   "निष्ठा"
+  ],
+  "n4": [
+   "विष्णु",
+   "प्रकट"
+  ],
+  "vishnu1": [
+   "ध्रुव तारा",
+   "भक्ति"
+  ],
+  "n5": [
+   "वासुदेवाय",
+   "अभिमन्यु"
+  ]
+ },
+ "NEW_CHARS": {
+  "dhruv": {
+   "name": "ध्रुव",
+   "kind": "m",
+   "child": true,
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "tunic": "#f2c230",
+   "sash": "#e8902a",
+   "upper": "#f6f0e2",
+   "lower": "#f2c230",
+   "hem": "#d9342b",
+   "skirt": 1.1
+  },
+  "uttanpad": {
+   "name": "राजा उत्तानपाद",
+   "kind": "m",
+   "crown": true,
+   "jewel": "#d4af37",
+   "beard": "#2a1a10",
+   "mous": "#2a1a10",
+   "skin": "#e0a878",
+   "hair": "#2a1a10",
+   "tunic": "#8e1b1b",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#8e1b1b",
+   "hem": "#f2c230",
+   "skirt": 1.4,
+   "age": 1
+  },
+  "suruchi": {
+   "name": "सुरुचि",
+   "kind": "f",
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "saree": "#9b1b30",
+   "blouse": "#f2c230",
+   "border": "#d4af37",
+   "jewel": "#d4af37"
+  },
+  "suniti": {
+   "name": "सुनीति",
+   "kind": "f",
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "saree": "#2f6b9a",
+   "blouse": "#f6f0e2",
+   "border": "#f2c230",
+   "jewel": "#d4af37"
+  },
+  "narad": {
+   "name": "देवर्षि नारद",
+   "kind": "m",
+   "jatabun": "#4a2a10",
+   "tilak": true,
+   "mala": true,
+   "skin": "#e8b887",
+   "hair": "#4a2a10",
+   "tunic": "#e8902a",
+   "sash": "#f6f0e2",
+   "upper": "#f6f0e2",
+   "lower": "#e8902a",
+   "hem": "#d9342b",
+   "skirt": 1.3,
+   "glow": "gold"
+  },
+  "vishnu": {
+   "name": "भगवान विष्णु",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": "#d4af37",
+   "bare": true,
+   "skin": "#4b79b7",
+   "hair": "#140c08",
+   "tunic": "#f2c230",
+   "sash": "#d9342b",
+   "upper": "#f2c230",
+   "lower": "#f2c230",
+   "hem": "#d4af37",
+   "skirt": 1.5
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "ध्रुव की भक्ति",
+   "src": "श्रीमद्भागवत 4.8",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "dhruv",
+     "x": 380,
+     "pose": "walk",
+     "to_x": 480,
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "vishnu",
+     "x": 850,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "दिव्य आकाश में बालक ध्रुव भगवान विष्णु की ओर आगे बढ़ता है"
+  },
+  {
+   "line": "n1",
+   "at_word": "भगवान",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "ध्रुव की भक्ति",
+   "cam": "two",
+   "cast": [
+    {
+     "who": "dhruv",
+     "x": 480,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "vishnu",
+     "x": 850,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "भगवान विष्णु के सामने ध्रुव हाथ जोड़कर नमन करता है"
+  },
+  {
+   "line": "n2",
+   "bg": "palace",
+   "mood": "anger",
+   "chip": "कठोर वचन",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "dhruv",
+     "x": 350,
+     "pose": "dukh",
+     "face": "sad",
+     "look": "right"
+    },
+    {
+     "who": "uttanpad",
+     "x": 680,
+     "pose": "stand",
+     "face": "worry",
+     "look": "left"
+    },
+    {
+     "who": "suruchi",
+     "x": 980,
+     "pose": "angry",
+     "face": "angry",
+     "look": "left"
+    }
+   ],
+   "show": "राजमहल में सुरुचि क्रोध में बालक ध्रुव को पिता की गोद से दूर हटाती है"
+  },
+  {
+   "line": "suniti1",
+   "bg": "palace",
+   "mood": "none",
+   "cam": "two",
+   "cast": [
+    {
+     "who": "suniti",
+     "x": 500,
+     "pose": "bless",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "dhruv",
+     "x": 800,
+     "pose": "namaste",
+     "face": "sad",
+     "look": "left"
+    }
+   ],
+   "show": "माता सुनीति बालक ध्रुव को समझाती हैं कि भगवान नारायण की गोद ही सबसे बड़ी है"
+  },
+  {
+   "line": "n3",
+   "bg": "ghorvan",
+   "mood": "none",
+   "cam": "wide",
+   "chip": "घोर वन",
+   "cast": [
+    {
+     "who": "dhruv",
+     "x": 650,
+     "pose": "walk",
+     "face": "firm",
+     "look": "right",
+     "to_x": 950
+    }
+   ],
+   "show": "पाँच साल का ध्रुव दृढ़ संकल्प के साथ घने वन की ओर आगे बढ़ता है"
+  },
+  {
+   "line": "narad1",
+   "bg": "ghorvan",
+   "mood": "joy",
+   "chip": "देवर्षि नारद",
+   "cam": "two",
+   "cast": [
+    {
+     "who": "narad",
+     "x": 450,
+     "pose": "bless",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "dhruv",
+     "x": 800,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "देवर्षि नारद बालक ध्रुव को आशीर्वाद देकर वासुदेव मंत्र प्रदान करते हैं"
+  },
+  {
+   "line": "n4",
+   "bg": "ghorvan",
+   "mood": "wonder",
+   "chip": "भगवान प्रकट",
+   "src": "श्रीमद्भागवत 4.9",
+   "cam": "wide",
+   "cast": [
+    {
+     "who": "dhruv",
+     "x": 350,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "vishnu",
+     "x": 850,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "तपस्या से प्रसन्न होकर भगवान विष्णु दिव्य प्रकाश के साथ प्रकट होते हैं"
+  },
+  {
+   "line": "vishnu1",
+   "bg": "divine",
+   "mood": "wonder",
+   "cam": "speaker",
+   "chip": "ध्रुव तारा",
+   "cast": [
+    {
+     "who": "dhruv",
+     "x": 380,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "vishnu",
+     "x": 850,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ],
+   "show": "भगवान विष्णु ध्रुव को आकाश में सदा चमकने वाले अचल ध्रुव तारा का वरदान देते हैं"
+  },
+  {
+   "line": "n5",
+   "bg": "divine",
+   "mood": "joy",
+   "cam": "two",
+   "chip": "अचल भक्ति",
+   "cast": [
+    {
+     "who": "dhruv",
+     "x": 500,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "vishnu",
+     "x": 860,
+     "pose": "bless",
+     "face": "joy",
+     "look": "left"
+    }
+   ],
+   "show": "ध्रुव हाथ जोड़कर आनंद में खड़े हैं और भगवान विष्णु का आशीर्वाद बरसता है"
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "ध्रुव तारा का रहस्य!",
+  "cast": [
+   {
+    "who": "dhruv",
+    "x": 400,
+    "pose": "namaste",
+    "face": "smile",
+    "look": "right"
+   },
+   {
+    "who": "vishnu",
+    "x": 900,
+    "pose": "bless",
+    "face": "smile",
+    "look": "left"
+   }
+  ]
+ }
+}
