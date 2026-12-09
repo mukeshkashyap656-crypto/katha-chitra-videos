@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "fails": [],
+ "warns": [],
+ "facts": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30.0,
+  "dur": 40.761333,
+  "has_audio": true,
+  "black": [],
+  "frozen": [],
+  "silence": [],
+  "lufs": -14.7,
+  "lufs_parts": [
+   -14.3,
+   -14.4,
+   -14.6,
+   -15.6
+  ]
+ },
+ "text": "Machine jaanch: ✅ theek\n- ℹ️ 1080x1920, 30.0 fps, 40.8 sec, zor -14.7 LUFS"
+}
