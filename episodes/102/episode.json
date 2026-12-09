@@ -1,0 +1,349 @@
+{
+ "NAME": "Ramayan_Bhag102_Kalabhairav",
+ "COVER_NAME": "Ramayan_Bhag102_Cover",
+ "TAG": "रामायण कथा",
+ "BHAG": 102,
+ "STYLE": "full",
+ "VERSION": 2,
+ "QUESTION": "कालभैरव ने ब्रह्मा जी का सिर क्यों काटा?",
+ "LINES": {
+  "n1": [
+   "कालभैरव ने ब्रह्मा जी का सिर क्यों काटा?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "ब्रह्मा जी के पाँच मुख थे। अहंकार में आकर पाँचवें मुख ने भगवान शिव का अनादर किया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "sh1": [
+   "अहंकार का फल अवश्य मिलेगा!",
+   "-12%",
+   "-20Hz"
+  ],
+  "n3": [
+   "शिव जी के प्रचंड क्रोध से कालभैरव प्रकट हुए!",
+   "+0%",
+   "+0Hz"
+  ],
+  "kb1": [
+   "अहंकारी मस्तक इस लोक में नहीं रहेगा!",
+   "-15%",
+   "-25Hz"
+  ],
+  "n4": [
+   "कालभैरव ने अपने नाखून से ब्रह्मा जी का पाँचवाँ मुख काट दिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "ब्रह्म-हत्या के पाप से मुक्ति पाने कालभैरव काशी पहुँचे और काशी के कोतवाल कहलाए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "कालभैरव का वाहन कौन-सा पशु है? कमेंट में बताइए! सब्सक्राइब कीजिए।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "sh1": "shiv",
+  "kb1": "kalabhairav"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "कालभैरव",
+   "सिर"
+  ],
+  "n2": [
+   "ब्रह्मा",
+   "अहंकार"
+  ],
+  "sh1": [
+   "अहंकार"
+  ],
+  "n3": [
+   "क्रोध",
+   "कालभैरव"
+  ],
+  "kb1": [
+   "मस्तक"
+  ],
+  "n4": [
+   "काट"
+  ],
+  "n5": [
+   "काशी",
+   "कोतवाल"
+  ],
+  "n6": [
+   "वाहन"
+  ]
+ },
+ "NEW_CHARS": {
+  "kalabhairav": {
+   "name": "कालभैरव",
+   "kind": "m",
+   "big": true,
+   "glow": "dark",
+   "skin": "#1a1a24",
+   "hair": "#8e1b1b",
+   "tunic": "#1a0f0a",
+   "sash": "#c0392b",
+   "upper": "#1a0f0a",
+   "lower": "#1a0f0a",
+   "hem": "#c0392b",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skirt": 1.4,
+   "fangs": true,
+   "third_eye": true,
+   "flame": true,
+   "mundamala": true,
+   "trishul": true,
+   "kapala": true
+  },
+  "brahma": {
+   "name": "ब्रह्मा जी",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#f4c28a",
+   "hair": "#f4f1ea",
+   "tunic": "#f08a24",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#f08a24",
+   "hem": "#f2c230",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skirt": 1.5,
+   "beard": "#f4f1ea",
+   "mous": "#f4f1ea",
+   "heads": 5,
+   "arms4": {
+    "L": "veda",
+    "R": "mala"
+   }
+  },
+  "shiv": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#b8d0e8",
+   "hair": "#140c08",
+   "tunic": "#d98f3a",
+   "sash": "#f6f0e2",
+   "upper": "#d98f3a",
+   "lower": "#d98f3a",
+   "hem": "#2b140a",
+   "bare": true,
+   "skirt": 1.4,
+   "jatabun": "#140c08",
+   "tilak": true,
+   "third_eye": true,
+   "neelkanth": true,
+   "snake": true,
+   "moon": true,
+   "tiger": true
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "कालभैरव",
+   "src": "शिव पुराण",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 680,
+     "pose": "stand",
+     "face": "stern",
+     "look": "front"
+    }
+   ],
+   "show": "प्रचंड कालभैरव रूप में खड़े हैं, हाथ में त्रिशूल और कपाल, रौद्र रूप"
+  },
+  {
+   "line": "n2",
+   "bg": "divine",
+   "mood": "anger",
+   "cast": [
+    {
+     "who": "brahma",
+     "x": 420,
+     "pose": "talk",
+     "face": "stern",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 940,
+     "pose": "stand",
+     "face": "angry",
+     "look": "left"
+    }
+   ],
+   "show": "ब्रह्मा जी पाँच मुखों के साथ अहंकार से बोलते हुए; शिव जी क्रोध से उन्हें देख रहे हैं"
+  },
+  {
+   "line": "sh1",
+   "bg": "divine",
+   "mood": "anger",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 450,
+     "pose": "angry",
+     "face": "angry",
+     "look": "left"
+    },
+    {
+     "who": "brahma",
+     "x": 950,
+     "pose": "stand",
+     "face": "shock",
+     "look": "right"
+    }
+   ],
+   "show": "शिव जी अत्यंत क्रोध में गर्जना करते हैं; ब्रह्मा जी चकित"
+  },
+  {
+   "line": "n3",
+   "bg": "divine",
+   "mood": "fear",
+   "chip": "कालभैरव का प्रकट होना",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 680,
+     "pose": "raise",
+     "face": "angry",
+     "look": "front",
+     "shadow": true
+    }
+   ],
+   "show": "धुएँ और ज्वालाओं के बीच कालभैरव की भयानक छाया प्रकट होती है",
+   "fx": [
+    {
+     "type": "smoke",
+     "to": "kalabhairav",
+     "reveal_at_word": "प्रकट"
+    }
+   ]
+  },
+  {
+   "line": "kb1",
+   "bg": "divine",
+   "mood": "anger",
+   "cam": "speaker",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 420,
+     "pose": "point",
+     "face": "angry",
+     "look": "right"
+    },
+    {
+     "who": "brahma",
+     "x": 940,
+     "pose": "stand",
+     "face": "shock",
+     "look": "left"
+    }
+   ],
+   "show": "कालभैरव हाथ उठाकर ब्रह्मा जी को चेतावनी देते हैं"
+  },
+  {
+   "line": "n4",
+   "bg": "divine",
+   "mood": "fear",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 400,
+     "pose": "angry",
+     "face": "angry",
+     "look": "right"
+    },
+    {
+     "who": "brahma",
+     "x": 920,
+     "pose": "stand",
+     "face": "shock",
+     "look": "left"
+    }
+   ],
+   "show": "कालभैरव ब्रह्मा जी का पाँचवाँ मस्तक काटते हैं; मस्तक उड़कर उनके हाथ में जाता है",
+   "fx": [
+    {
+     "type": "headfly",
+     "from": "brahma",
+     "to": "kalabhairav",
+     "at_word": "काट"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "palace",
+   "mood": "joy",
+   "chip": "काशी के कोतवाल",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ],
+   "show": "काशी नगरी के दिव्य वातावरण में कालभैरव सौम्य और शांत रूप में विराजमान, नगर के रक्षक"
+  },
+  {
+   "line": "n6",
+   "bg": "palace",
+   "mood": "wonder",
+   "chip": "कमेंट करें",
+   "cast": [
+    {
+     "who": "kalabhairav",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "front"
+    }
+   ],
+   "show": "कालभैरव भक्तों को आशीर्वाद देते हैं, साथ में उनका वाहन काला श्वान खड़ा है"
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "कालभैरव का रहस्य!",
+  "cast": [
+   {
+    "who": "kalabhairav",
+    "x": 400,
+    "pose": "angry",
+    "face": "angry",
+    "look": "right"
+   },
+   {
+    "who": "brahma",
+    "x": 900,
+    "pose": "stand",
+    "face": "shock",
+    "look": "left"
+   }
+  ]
+ }
+}
