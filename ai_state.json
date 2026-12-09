@@ -2,5 +2,6 @@
  "issue": 44,
  "base": "0ec5775da77a2efc44a367b63b89877c03990400",
  "episode": "episodes/102",
- "fix_rounds": 0
+ "fix_rounds": 0,
+ "review_rounds": 1
 }

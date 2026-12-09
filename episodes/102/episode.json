@@ -1,10 +1,10 @@
 {
  "NAME": "Ramayan_Bhag102_Kalabhairav",
  "COVER_NAME": "Ramayan_Bhag102_Cover",
- "TAG": "रामायण कथा",
+ "TAG": "शिवपुराण कथा",
  "BHAG": 102,
  "STYLE": "full",
- "VERSION": 2,
+ "VERSION": 3,
  "QUESTION": "कालभैरव ने ब्रह्मा जी का सिर क्यों काटा?",
  "LINES": {
   "n1": [
@@ -106,6 +106,18 @@
    "trishul": true,
    "kapala": true
   },
+  "dog": {
+   "name": "काला श्वान",
+   "kind": "m",
+   "skin": "#111116",
+   "hair": "#111116",
+   "tunic": "#111116",
+   "sash": "#111116",
+   "upper": "#111116",
+   "lower": "#111116",
+   "hem": "#111116",
+   "bare": true
+  },
   "brahma": {
    "name": "ब्रह्मा जी",
    "kind": "m",
@@ -175,6 +187,7 @@
    "line": "n2",
    "bg": "divine",
    "mood": "anger",
+   "src": "शिव पुराण",
    "cast": [
     {
      "who": "brahma",
@@ -198,6 +211,7 @@
    "bg": "divine",
    "mood": "anger",
    "cam": "speaker",
+   "src": "शिव पुराण",
    "cast": [
     {
      "who": "shiv",
@@ -221,6 +235,7 @@
    "bg": "divine",
    "mood": "fear",
    "chip": "कालभैरव का प्रकट होना",
+   "src": "शिव पुराण",
    "cast": [
     {
      "who": "kalabhairav",
@@ -245,6 +260,7 @@
    "bg": "divine",
    "mood": "anger",
    "cam": "speaker",
+   "src": "शिव पुराण",
    "cast": [
     {
      "who": "kalabhairav",
@@ -267,6 +283,7 @@
    "line": "n4",
    "bg": "divine",
    "mood": "fear",
+   "src": "शिव पुराण",
    "cast": [
     {
      "who": "kalabhairav",
@@ -298,6 +315,7 @@
    "bg": "palace",
    "mood": "joy",
    "chip": "काशी के कोतवाल",
+   "src": "शिव पुराण",
    "cast": [
     {
      "who": "kalabhairav",
@@ -314,16 +332,24 @@
    "bg": "palace",
    "mood": "wonder",
    "chip": "कमेंट करें",
+   "src": "शिव पुराण",
    "cast": [
     {
      "who": "kalabhairav",
-     "x": 680,
-     "pose": "namaste",
+     "x": 480,
+     "pose": "bless",
      "face": "smile",
      "look": "front"
+    },
+    {
+     "who": "dog",
+     "x": 860,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "left"
     }
    ],
-   "show": "कालभैरव भक्तों को आशीर्वाद देते हैं, साथ में उनका वाहन काला श्वान खड़ा है"
+   "show": "कालभैरव के साथ उनका वाहन काला श्वान (dog) साफ़ और स्पष्ट खड़ा है"
   }
  ],
  "COVER": {
