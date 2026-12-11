@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-05
-- Chala: 3,528,718 views, 938 subs, score 3762.0: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Speaker puchta hai, "Kya Sri Lanka Ravan ki Lanka nahi 
-- Chala: 5,974,579 views, 6,860 subs, score 870.9: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Narrator kehta hai "Samundar hata dijiye toh Ram Setu aisa 
-- **Sawaal se shuruat karein:** Pehli hi line mein 'Kya', 'Kyun' ya 'Kaun' poochkar viewer ke andar turant jighasa jagayein (Example: "Kya aap jaante hain ki Hanuman Ji ka ek putra bhi tha?").
-- **Sateek ankde (Numbers) ka use karein:** Shuruat mein exact saal ya ginti ka zikr karke mystery ko specific banayein (Example: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi kahan?").
-- **Chaunkane wala virodhabhash (Contrast):** Shuruat mein hi do aisi baatein bolein jo ek sath asambhav lagti hon (Example: "Ravan ne Kailash parvat utha liya, par ek kuundal kyun nahi utha paya?").
-- **Khas trigger shabdon ko baar-baar dohrayein:** Hook mein 'Sach', 'Raaz', 'Adhbhut', 'Maya' ya 'Untold' jaise shabdon ka istemal karein (Example: "Ram Setu ka adbhut sach: Samundar hata dijiye toh Ram Setu aisa dikhta h
-- **Chhota hook (7 se 12 shabd):** Pehli line ko maximum 7-12 shabdon mein hi khatam karein taaki 3 second mein viewer ka dhyan atak jaye (Example: "Where Is Ravan's Lanka? Kya Sri Lanka Ravan ki Lanka nahi hai?").
-
 ## 2026-12-06
 - Chala: 1,219,036 views, 1,360 subs, score 896.4: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "A
 - Chala: 6,005,718 views, 6,930 subs, score 866.6: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 second mein narrator bolta hai "Samundar hata dijiy
@@ -67,3 +58,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Shuruat mein 8 se 15 shabdon ka istemal karein jo ek saans mein bole ja saken aur turant dhyan kheench len (Example: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा").
 - Kahani ya katha ke kisi ankahe ya kam jane gaye pehlu (jaise 14 saal sona, adhoore sapne, ya janm katha) se shuru karein taaki log poori baat sunne ke liye ruk jayen (Example: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?
 - Har shuruat mein paatra ki ghatna ya sthiti ko seedha rakhein bina kisi fizul baat ke, jaise "Ravan is dead" ya "Ravan achanak kyon kaamp utha" (Example: "रावण अगस्त्य ऋषि का नाम सुनकर क्यों कांप उठा?").
+
+## 2026-12-12
+- Chala: 1,220,062 views, 1,360 subs, score 897.1: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "P
+- Chala: 1,216,408 views, 1,790 subs, score 679.6: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ke starting me audio puchta hai "Ravan is dead... 
+- Shuruaat seedhe 6 se 8 shabdon ke "क्यों" ya "कौन" wale an-sune sawaal se karein; example: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"
+- Paatra ki shakti aur uski vivashata ke beech hairan karne wala contrast (virodhabhas) dikhakar shuru karein; example: "रावण ने कैलाश पर्वत उठाया, पर एक कुंडल क्यों नहीं उठा पाया?"
+- Pehli hi line mein pakka ankda (number) aur "आज भी" jaise shabd jodkar jigyasa jagayein; example: "आज भी ज़िंदा हैं ये 8 लोग 😱"
+- Badi ghatna ke baad kisi mukhya paatra ke an-dekhe pehlu par sawaal daal kar shuru karein; example: "What Happened to Mandodari After Ravan Died?"
+- 6 se 9 shabdon ke andar "रहस्य", "पुत्र", "कथा" jaise pramanik shabdon ke saath apratyashit sach saamne layein; example: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा"
