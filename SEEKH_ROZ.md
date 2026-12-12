@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-06
-- Chala: 1,219,036 views, 1,360 subs, score 896.4: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "A
-- Chala: 6,005,718 views, 6,930 subs, score 866.6: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 second mein narrator bolta hai "Samundar hata dijiy
-- 12-15 shabdon ke seedhe sawaal ya 'kya aap jaante hain' se shuru karein jismein "kaun", "kyun", "kahan" aur "rahasya" jaise shabd baar-baar aate hain. Example: "Hanuman ji ka putra kaun tha? Makardhwaj ki rahasyamayi jan
-- Anokhe ankde ya samay (jaise 14 saal) ko shuruat mein rakhkar darshakon ko hairan karein jismein "saal", "raat" aur "ek" shabd baar-baar aate hain. Example: "Lakshman 14 saal ek raat bhi nahi soye… par unki neend gayi ka
-- Ankhon dekhi ya sankalpna par aadharit rochak satya batakar shuru karein jismein "samundar", "sach", aur "aisa" shabd baar-baar aate hain. Example: "Ram Setu ka adbhut sach! Samundar hata dijiye toh Ram Setu aisa dikhta 
-- Ghatna ke baad ke ankahe pehlu ya anjaan sach par sawaal poochhein jismein "kya", "sita", aur "raavan" shabd baar-baar aate hain. Example: "Ravana jis Sita ko lanka le gaya… kya woh sach mein Sita thi?"
-- Ek chamatkar ya rochak paristhiti se shuruat karein jismein "jab", "sharir", aur "kyun" shabd baar-baar aate hain. Example: "Jab Hanuman ji parvat utha rahe the tab unka sharir patthar kyun banne laga?"
-
 ## 2026-12-07
 - Chala: 6,053,465 views, 7,090 subs, score 853.8: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 second mein speaker bolta hai "Samundar hata dijiye
 - Chala: 1,197,642 views, 1,750 subs, score 684.4: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 seconds mein sawaal pucha jata hai "What happene
@@ -67,3 +58,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Pehli hi line mein pakka ankda (number) aur "आज भी" jaise shabd jodkar jigyasa jagayein; example: "आज भी ज़िंदा हैं ये 8 लोग 😱"
 - Badi ghatna ke baad kisi mukhya paatra ke an-dekhe pehlu par sawaal daal kar shuru karein; example: "What Happened to Mandodari After Ravan Died?"
 - 6 se 9 shabdon ke andar "रहस्य", "पुत्र", "कथा" jaise pramanik shabdon ke saath apratyashit sach saamne layein; example: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा"
+
+## 2026-12-13
+- Chala: 4,364,814 views, 1,090 subs, score 4004.4: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein speaker kehta hai: "Ky
+- Chala: 1,220,204 views, 1,360 subs, score 897.2: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: ""
+- Title ya shuruaat mein seedha aur bada sawaal rakho (jaise "Kya Sri Lanka Ravan ki Lanka nahi hai?") taaki darshak pehle hi pal ruk kar sochne par majboor ho jaye.
+- Video ki shuruat mein anka ya sankhya ka prayog karo (jaise "8 log zinda hain" ya "14 saal") jisse ek nischit aakarshan aur curiosity banti hai.
+- 'Rahasya', 'kya aap jante hain' ya 'untold story' jaise shabdo ka istemal baar-baar karo jo ankahee ya anjaani sachai ka aabhaas karate hain (jaise "Makardhwaj ki rahasyamee janm katha").
+- Title aur pehli line mein 6 se 12 shabdo tak ka sankshepta (conciseness) rakho taaki mobile screen par ek hi baar mein poori baat samajh aa jaye.
+- Prachalit paatron ya kathaon ke alag pehlu ya anjane prashn uthao (jaise "Mandodari ko kya hua" ya "Maya Sita") bina kisi bhi vastavik katha ya granth ki sachai ko badle.
