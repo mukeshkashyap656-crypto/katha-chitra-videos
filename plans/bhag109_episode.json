@@ -1,0 +1,376 @@
+{
+ "NAME": "Katha109_Vivah_Panchami_Ram_Sita",
+ "COVER_NAME": "Katha109_Cover",
+ "BHAG": 109,
+ "TAG": "रामायण कथा",
+ "VERSION": 4,
+ "QUESTION": "शिव धनुष किसने तोड़ा?",
+ "LINES": {
+  "n1": [
+   "शिव का भारी धनुष तोड़कर सीता को किसने जीता?",
+   "+0%",
+   "+0Hz"
+  ],
+  "janak": [
+   "जो भी इस दिव्य धनुष को तोड़ेगा, सीता उसी की होगी।",
+   "-8%",
+   "-12Hz"
+  ],
+  "n2": [
+   "स्वयंवर में श्री राम शिव धनुष के समीप पहुँचे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "ram": [
+   "मैं इस दिव्य धनुष को उठाता हूँ।",
+   "+2%",
+   "+10Hz"
+  ],
+  "n3": [
+   "श्री राम ने सहज ही धनुष उठाया और प्रत्यंचा चढ़ाते ही वह टूट गया!",
+   "+0%",
+   "+0Hz"
+  ],
+  "sita": [
+   "प्रभु श्री राम ने शर्त पूरी की, मैं वरमाला पहनाती हूँ।",
+   "+0%",
+   "+10Hz"
+  ],
+  "n4": [
+   "मिथिला में चारों भाइयों का भव्य विवाह संपन्न हुआ और बारात विदा हुई।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "इसी पावन विवाह को विवाह पंचमी के रूप में मनाया जाता है।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "कमेंट में लिखिए: जय सिया राम! कथा चित्रा को सब्सक्राइब ज़रूर करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "janak": "janak",
+  "ram": "ram",
+  "sita": "sita"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "धनुष",
+   "सीता"
+  ],
+  "janak": [
+   "दिव्य धनुष"
+  ],
+  "n2": [
+   "श्री राम",
+   "धनुष"
+  ],
+  "ram": [
+   "दिव्य धनुष"
+  ],
+  "n3": [
+   "सहज",
+   "धनुष"
+  ],
+  "sita": [
+   "वरमाला"
+  ],
+  "n4": [
+   "विवाह",
+   "बारात"
+  ],
+  "n5": [
+   "विवाह पंचमी"
+  ],
+  "n6": [
+   "जय सिया राम",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "janak": {
+   "name": "राजा जनक",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "beard": "#3a2a1a",
+   "skin": "#e8b887",
+   "hair": "#3a2a1a",
+   "tunic": "#8e1b1b",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#8e1b1b",
+   "hem": "#f2c230",
+   "skirt": 1.4,
+   "age": 1
+  },
+  "sita": {
+   "name": "माता सीता",
+   "kind": "f",
+   "skin": "#f5d0a9",
+   "hair": "#140c08",
+   "saree": "#d9342b",
+   "blouse": "#f2c230",
+   "border": "#f2c230",
+   "jewel": true
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "सीता स्वयंवर",
+   "src": "रामायण कथा",
+   "show": "राजा जनक के भव्य दरबार में शिव धनुष रखा है और स्वयंवर की सभा सजी है",
+   "cast": [
+    {
+     "who": "janak",
+     "x": 420,
+     "pose": "stand",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 820,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "janak",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "none",
+   "chip": "जनक की प्रतिज्ञा",
+   "show": "राजा जनक हाथ उठाकर सभा को शिव धनुष उठाने की शर्त बताते हैं",
+   "cast": [
+    {
+     "who": "janak",
+     "x": 450,
+     "pose": "talk",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 850,
+     "pose": "stand",
+     "face": "worry",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "none",
+   "chip": "राम का आगमन",
+   "show": "श्री राम शांत भाव से शिव धनुष के समीप पहुँचे हैं",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 500,
+     "to_x": 720,
+     "pose": "walk",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 1020,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "ram",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "none",
+   "chip": "राम का संकल्प",
+   "show": "श्री राम शिव धनुष को उठाने का संकल्प लेते हैं",
+   "cast": [
+    {
+     "who": "lakshman",
+     "x": 440,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "ram",
+     "x": 760,
+     "pose": "namaste",
+     "face": "firm",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "धनुष भंग",
+   "src": "रामायण कथा",
+   "show": "श्री राम ने शिव धनुष पर प्रत्यंचा चढ़ाकर उसे बीच से तोड़ दिया, सभा में गर्जना और सब चकित",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 480,
+     "pose": "raise",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "janak",
+     "x": 780,
+     "pose": "stand",
+     "face": "joy",
+     "look": "left"
+    },
+    {
+     "who": "sita",
+     "x": 1080,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "sita",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "वरमाला",
+   "show": "माता सीता आनंदित होकर श्री राम के गले में वरमाला डालती हैं",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 520,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "sita",
+     "x": 840,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "चारों विवाह",
+   "show": "जनक जी चारों भाइयों को आशीर्वाद देते हैं और बारात विदा होती है",
+   "cast": [
+    {
+     "who": "janak",
+     "x": 380,
+     "pose": "bless",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "ram",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "left"
+    },
+    {
+     "who": "sita",
+     "x": 980,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "विवाह पंचमी",
+   "src": "रामायण कथा",
+   "show": "श्री राम और सीता युगल रूप में दर्शन देते हैं",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 500,
+     "pose": "stand",
+     "face": "smile",
+     "look": "front"
+    },
+    {
+     "who": "sita",
+     "x": 840,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "joy",
+   "chip": "जय श्री राम",
+   "show": "श्री राम और सीता आशीर्वाद देते हैं, चैनल सब्सक्राइब करने का संदेश",
+   "cast": [
+    {
+     "who": "ram",
+     "x": 500,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    },
+    {
+     "who": "sita",
+     "x": 840,
+     "pose": "bless",
+     "face": "joy",
+     "look": "front"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "palace",
+  "tag": "विवाह पंचमी का रहस्य!",
+  "cast": [
+   {
+    "who": "ram",
+    "x": 420,
+    "pose": "raise",
+    "face": "smile"
+   },
+   {
+    "who": "sita",
+    "x": 860,
+    "pose": "namaste",
+    "face": "joy"
+   }
+  ]
+ }
+}
