@@ -1,0 +1,401 @@
+{
+ "NAME": "Katha110_Parvati_Shiv_Tapasya",
+ "COVER_NAME": "Katha110_Cover",
+ "BHAG": 110,
+ "VERSION": 7,
+ "TAG": "शिव पुराण",
+ "QUESTION": "पार्वती ने शिव कैसे पाए",
+ "LINES": {
+  "n1": [
+   "देवर्षि नारद ने पर्वतराज की पुत्री के बारे में क्या भविष्यवाणी की?",
+   "+0%",
+   "+0Hz"
+  ],
+  "narad1": [
+   "राजन, आपकी पुत्री पार्वती का विवाह केवल देवाधिदेव महादेव शिव से ही होगा।",
+   "-5%",
+   "+0Hz"
+  ],
+  "n2": [
+   "परंतु भगवान शिव उस समय घोर समाधि और तपस्या में लीन थे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n3": [
+   "शिव को पति रूप में पाने के लिए पार्वती जी ने वन में अत्यंत कठिन तपस्या आरंभ की।",
+   "+0%",
+   "+0Hz"
+  ],
+  "parv1": [
+   "हे महादेव, यदि मेरा प्रेम और भक्ति सच्ची है, तो आप ही मेरे स्वामी होंगे।",
+   "+0%",
+   "+6Hz"
+  ],
+  "n4": [
+   "पार्वती जी की घोर तपस्या और अडिग निष्ठा देखकर भगवान शिव अत्यंत प्रसन्न हुए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "shiv1": [
+   "देवी पार्वती, तुम्हारी भक्ति से मैं संतुष्ट हूँ। मैं तुम्हें स्वीकार करता हूँ।",
+   "-14%",
+   "-20Hz"
+  ],
+  "n5": [
+   "फिर विधिपूर्वक भगवान शिव और माता पार्वती का परम पावन विवाह संपन्न हुआ।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "सच्ची तपस्या से ईश्वर भी वश में हो जाते हैं। कमेंट में लिखिए: हर हर महादेव! और कथा चित्रा को सब्सक्राइब करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "narad1": "narad",
+  "parv1": "parvati",
+  "shiv1": "shiv"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "भविष्यवाणी",
+   "नारद"
+  ],
+  "narad1": [
+   "पार्वती",
+   "महादेव"
+  ],
+  "n2": [
+   "समाधि",
+   "तपस्या"
+  ],
+  "n3": [
+   "कठिन",
+   "तपस्या"
+  ],
+  "parv1": [
+   "सच्ची",
+   "भक्ति"
+  ],
+  "n4": [
+   "प्रसन्न",
+   "शिव"
+  ],
+  "shiv1": [
+   "स्वीकार",
+   "संतुष्ट"
+  ],
+  "n5": [
+   "विवाह",
+   "संपन्न"
+  ],
+  "n6": [
+   "हर हर महादेव"
+  ]
+ },
+ "NEW_CHARS": {
+  "parvati": {
+   "name": "माता पार्वती",
+   "kind": "f",
+   "skin": "#f3c49a",
+   "hair": "#140c08",
+   "saree": "#d9342b",
+   "blouse": "#f2c230",
+   "border": "#ffd700",
+   "jewel": true,
+   "glow": "gold"
+  },
+  "shiv": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#9ec8e0",
+   "hair": "#1a0f0a",
+   "jatabun": "#1a0f0a",
+   "bare": true,
+   "tunic": "#d48a37",
+   "sash": "#d48a37",
+   "upper": "#d48a37",
+   "lower": "#d48a37",
+   "hem": "#9c581c",
+   "skirt": 1.3,
+   "tilak": true,
+   "mala": true
+  },
+  "narad": {
+   "name": "देवर्षि नारद",
+   "kind": "m",
+   "skin": "#e8b887",
+   "hair": "#6b3e1b",
+   "jatabun": "#6b3e1b",
+   "bare": true,
+   "tunic": "#f2c230",
+   "sash": "#e8902a",
+   "upper": "#f6f0e2",
+   "lower": "#f2c230",
+   "hem": "#e8902a",
+   "skirt": 1.4,
+   "tilak": true,
+   "mala": true
+  },
+  "himavan": {
+   "name": "पर्वतराज हिमवान",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "beard": "#e0e0e0",
+   "bare": true,
+   "skin": "#e0a878",
+   "hair": "#e0e0e0",
+   "tunic": "#2f6b9a",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#2f6b9a",
+   "hem": "#f2c230",
+   "skirt": 1.4,
+   "age": 1
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "नारद की वाणी",
+   "src": "शिव पुराण",
+   "show": "देवर्षि नारद पर्वतराज हिमवान के राजदरबार में पधारकर पार्वती के भविष्य की बात करते हैं",
+   "cast": [
+    {
+     "who": "himavan",
+     "x": 340,
+     "pose": "stand",
+     "face": "firm"
+    },
+    {
+     "who": "parvati",
+     "x": 640,
+     "pose": "stand",
+     "face": "smile"
+    },
+    {
+     "who": "narad",
+     "x": 960,
+     "pose": "talk",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "narad1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "नारद जी हाथ उठाकर शिव से विवाह होने की मंगल घोषणा करते हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 450,
+     "pose": "namaste",
+     "face": "smile"
+    },
+    {
+     "who": "narad",
+     "x": 850,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "cloudvan",
+   "cam": "wide",
+   "mood": "none",
+   "chip": "शिव समाधि",
+   "src": "शिव पुराण",
+   "show": "भगवान शिव पर्वत पर गहन ध्यान और तपस्या में शांत बैठे हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 350,
+     "pose": "stand",
+     "face": "worry"
+    },
+    {
+     "who": "shiv",
+     "x": 780,
+     "pose": "sit",
+     "face": "neutral",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "ghorvan",
+   "cam": "wide",
+   "mood": "none",
+   "chip": "कठिन तप",
+   "show": "पार्वती जी वन में निष्ठापूर्वक भूमि पर बैठकर तपस्या में लीन होती हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 680,
+     "pose": "stand",
+     "face": "firm",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "at_word": "तपस्या",
+   "bg": "ghorvan",
+   "cam": "speaker",
+   "mood": "none",
+   "chip": "कठिन तप",
+   "show": "पार्वती जी वन में निष्ठापूर्वक समाधि में बैठ जाती हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 680,
+     "pose": "sit",
+     "face": "firm",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "parv1",
+   "bg": "ghorvan",
+   "cam": "speaker",
+   "mood": "none",
+   "show": "पार्वती जी हाथ जोड़कर एकाग्र भाव से महादेव की प्रार्थना करती हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "cloudvan",
+   "cam": "two",
+   "mood": "wonder",
+   "chip": "शिव कृपा",
+   "show": "भगवान शिव प्रकट होकर तपस्यारत पार्वती जी के समक्ष प्रसन्नता प्रकट करते हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 380,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 800,
+     "pose": "raise",
+     "face": "joy",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "shiv1",
+   "bg": "cloudvan",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "महादेव पार्वती जी को आशीर्वाद देते हुए पत्नी रूप में स्वीकार करते हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 380,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 800,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "ashram",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "दिव्य विवाह",
+   "show": "भगवान शिव और माता पार्वती यज्ञवेदी के समक्ष विधिपूर्वक विवाह मंडप में खड़े हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 420,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 820,
+     "pose": "talk",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "जय शिव शंकर",
+   "show": "भगवान शिव आशीर्वाद देते हैं और माता पार्वती हाथ जोड़कर मुस्कुराती हैं",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 380,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 760,
+     "pose": "bless",
+     "face": "joy",
+     "look": "left"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "शिव-पार्वती की अमर कथा!",
+  "cast": [
+   {
+    "who": "parvati",
+    "x": 420,
+    "pose": "namaste",
+    "face": "joy"
+   },
+   {
+    "who": "shiv",
+    "x": 860,
+    "pose": "bless",
+    "face": "smile"
+   }
+  ]
+ }
+}
