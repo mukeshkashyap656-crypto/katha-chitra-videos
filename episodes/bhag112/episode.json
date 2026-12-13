@@ -2,7 +2,7 @@
  "NAME": "Katha112_Surya_Dev_ka_Rath",
  "COVER_NAME": "Katha112_Cover",
  "BHAG": 112,
- "VERSION": 1,
+ "VERSION": 2,
  "TAG": "पुराण",
  "QUESTION": "सूर्य के रथ का क्या रहस्य है?",
  "LINES": {
@@ -133,7 +133,7 @@
    "kind": "m",
    "skin": "#e8b887",
    "hair": "#2a1a10",
-   "jatabun": true,
+   "jatabun": "#2a1a10",
    "beard": "#2a1a10",
    "bare": true,
    "tunic": "#d97706",
