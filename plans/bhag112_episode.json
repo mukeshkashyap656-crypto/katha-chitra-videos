@@ -1,0 +1,364 @@
+{
+ "NAME": "Katha112_Surya_Dev_ka_Rath",
+ "COVER_NAME": "Katha112_Cover",
+ "BHAG": 112,
+ "VERSION": 1,
+ "TAG": "पुराण",
+ "QUESTION": "सूर्य के रथ का क्या रहस्य है?",
+ "LINES": {
+  "n1": [
+   "सूर्य देव के दिव्य रथ का क्या रहस्य है?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "धनु संक्रांति के पावन दिन सूर्य देव धनु राशि में जाते हैं।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n3": [
+   "इसी दिन से धनुर्मास, यानी खरमास का समय शुरू होता है।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n4": [
+   "पुराणों के अनुसार सूर्य देव का रथ संपूर्ण ब्रह्मांड में सबसे अनोखा है।",
+   "+0%",
+   "+0Hz"
+  ],
+  "aruna1": [
+   "मैं अरुण देव हूँ। मैं भगवान सूर्य के इस अलौकिक रथ का सारथी हूँ।",
+   "-5%",
+   "-10Hz"
+  ],
+  "surya1": [
+   "हमारे इस विशाल रथ में सात तेजस्वी घोड़े जुते हुए हैं।",
+   "-12%",
+   "-20Hz"
+  ],
+  "surya2": [
+   "ये सात घोड़े निरंतर चलकर पूरे जगत को प्रकाश और ऊर्जा देते हैं।",
+   "-12%",
+   "-20Hz"
+  ],
+  "n5": [
+   "धनु संक्रांति पर सूर्य देव की आराधना से जीवन में प्रकाश फैलता है।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "कमेंट में लिखिए: ॐ सूर्याय नमः! चैनल को सब्सक्राइब ज़रूर करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "aruna1": "arunadev",
+  "surya1": "suryadev",
+  "surya2": "suryadev"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "दिव्य",
+   "रथ"
+  ],
+  "n2": [
+   "धनु",
+   "संक्रांति"
+  ],
+  "n3": [
+   "खरमास"
+  ],
+  "n4": [
+   "पुराणों",
+   "अनोखा"
+  ],
+  "aruna1": [
+   "अरुण",
+   "सारथी"
+  ],
+  "surya1": [
+   "सात",
+   "घोड़े"
+  ],
+  "surya2": [
+   "प्रकाश",
+   "ऊर्जा"
+  ],
+  "n5": [
+   "आराधना"
+  ],
+  "n6": [
+   "सूर्याय",
+   "नमः"
+  ]
+ },
+ "NEW_CHARS": {
+  "suryadev": {
+   "name": "सूर्य देव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#f59e0b",
+   "hair": "#1a0f0a",
+   "tunic": "#ea580c",
+   "sash": "#fef08a",
+   "upper": "#fef08a",
+   "lower": "#ea580c",
+   "hem": "#fef08a",
+   "skirt": 1.4,
+   "tilak": true
+  },
+  "arunadev": {
+   "name": "सारथी अरुण",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#d97706",
+   "hair": "#140c08",
+   "tunic": "#b91c1c",
+   "sash": "#f59e0b",
+   "upper": "#fef3c7",
+   "lower": "#b91c1c",
+   "hem": "#f59e0b",
+   "skirt": 1.3,
+   "tilak": true
+  },
+  "bhakt": {
+   "name": "ऋषि",
+   "kind": "m",
+   "skin": "#e8b887",
+   "hair": "#2a1a10",
+   "jatabun": true,
+   "beard": "#2a1a10",
+   "bare": true,
+   "tunic": "#d97706",
+   "sash": "#fef3c7",
+   "upper": "#fef3c7",
+   "lower": "#d97706",
+   "hem": "#fef3c7",
+   "skirt": 1.2,
+   "mala": true,
+   "tilak": true
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "दिव्य रथ",
+   "src": "पुराण",
+   "show": "सूर्य देव का भव्य दिव्य रूप और उनका तेजस्वी प्रकाश।",
+   "cast": [
+    {
+     "who": "suryadev",
+     "x": 680,
+     "pose": "raise",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "morning",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "धनु संक्रांति",
+   "show": "धनु संक्रांति पर ऋषि सूर्य देव को नमन कर रहे हैं और सूर्य देव आशीर्वाद दे रहे हैं।",
+   "cast": [
+    {
+     "who": "bhakt",
+     "x": 360,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "suryadev",
+     "x": 820,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "morning",
+   "cam": "speaker",
+   "mood": "none",
+   "chip": "खरमास आरंभ",
+   "show": "ऋषि खरमास के पावन समय में सूर्य देव का ध्यान कर रहे हैं।",
+   "cast": [
+    {
+     "who": "bhakt",
+     "x": 680,
+     "pose": "namaste",
+     "face": "firm",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "divine",
+   "cam": "two",
+   "mood": "wonder",
+   "src": "पुराण",
+   "show": "दिव्य रथ पर सारथी अरुण और भगवान सूर्य देव उपस्थित हैं।",
+   "cast": [
+    {
+     "who": "arunadev",
+     "x": 420,
+     "pose": "stand",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "suryadev",
+     "x": 840,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "aruna1",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "none",
+   "chip": "सारथी अरुण",
+   "show": "सारथी अरुण रथ की बागडोर संभालते हुए अपनी सेवा का वर्णन कर रहे हैं।",
+   "cast": [
+    {
+     "who": "arunadev",
+     "x": 400,
+     "pose": "talk",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "suryadev",
+     "x": 840,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "surya1",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "wonder",
+   "chip": "सात घोड़े",
+   "show": "सूर्य देव अपने रथ के सात तेजस्वी घोड़ों के बारे में बता रहे हैं।",
+   "cast": [
+    {
+     "who": "arunadev",
+     "x": 400,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "suryadev",
+     "x": 840,
+     "pose": "talk",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "surya2",
+   "bg": "divine",
+   "cam": "two",
+   "mood": "joy",
+   "show": "सूर्य देव संसार को ऊर्जा और प्रकाश का वरदान दे रहे हैं।",
+   "cast": [
+    {
+     "who": "arunadev",
+     "x": 400,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "suryadev",
+     "x": 840,
+     "pose": "bless",
+     "face": "joy",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "morning",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "सूर्य आराधना",
+   "show": "संसार में सूर्य की कृपा से प्रकाश और आनंद फैल रहा है।",
+   "cast": [
+    {
+     "who": "bhakt",
+     "x": 380,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "suryadev",
+     "x": 820,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "ॐ सूर्याय नमः",
+   "show": "सूर्य देव आशीर्वाद दे रहे हैं और दर्शक नमन कर रहे हैं।",
+   "cast": [
+    {
+     "who": "suryadev",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "सूर्य देव का दिव्य रथ!",
+  "cast": [
+   {
+    "who": "arunadev",
+    "x": 380,
+    "pose": "stand",
+    "face": "firm"
+   },
+   {
+    "who": "suryadev",
+    "x": 840,
+    "pose": "bless",
+    "face": "smile"
+   }
+  ]
+ }
+}
