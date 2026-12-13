@@ -85,3 +85,9 @@ Chhote vaakya, bolchaal ke shabd, mushkil/tech shabd ka aasan matlab, shuru mein
 - Khoj mein GTA 6 aur "aane wale phone ki tareekh" jode gaye. Tareekh pakki na ho to "tay nahi/afwaah" likho.
 - Stock/IPO: rule 13 ke hisaab se bot abhi nahi likhta (code mein BLOCKED bhi hai). Owner ne IPO/share par likhne ki baat uthayi; faisla baaki: likhna ho to sirf tathya (tareekh, price band, apply kaise, asli NSE/BSE/company link), "kharido/becho" kabhi nahi, aur pehle Owner se pakka haan.
 - Roz ki jaanch (Claude): 2 post gayi ya nahi, title mein hashtag, srot link, aur kaun si post chali; jo galat ho wahi theek karna.
+
+## 13 Dec 2026 ki sudhaar (owner: "Google blog ke liye jo theek karna hai woh karo")
+- 8 Dec ke baad ki saari post par 0 views thi. Wajah: Sarkari Naukri / Yojana post fact-check mein roz atak jaati thi (AI srot mein na likhe ank, jaise 12345678, daal deta tha), isliye sirf gadget post ja rahi thi.
+- Ab: prompt mein "udaharan/placeholder ank kabhi nahi"; jaanch fail hone par AI se wo ank hatwa kar 2 baar dobara likhwate hain; fir bhi fail ho to post nahi jaati (jhooti khabar ka niyam waisa hi).
+- Photo: pichhli 12 post mein lagi photo dobara nahi; har photo ka link khulta hai ya nahi jaanchte hain, toot-phoot photo post mein nahi jaati.
+- Label: sirf vishay ka ek label bhejte hain. Title mein #hashtag Apps Script jodta hai (owner ke Google account mein), repo se nahi; label kam karke dekha ja raha hai.

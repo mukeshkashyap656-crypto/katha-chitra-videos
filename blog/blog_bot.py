@@ -218,6 +218,7 @@ Niyam (zaroori):
 - Aam aadmi wali seedhi bolchaal (aap); mushkil ya tech shabd ka aasan matlab saath mein, chhote vaakya, ek paragraph mein 2-3 line se zyada nahi. Bhari-bharkam shabd mana.
 - Heading seedhi aur sachchi, clickbait nahi.
 - Daam/tareekh/spec/update ki details sirf tab jab srot mein ho.
+- ANK (zaroori): koi bhi ank (daam, tareekh, pad, vetan, helpline/phone number, ID) tabhi likho jab woh srot mein likha ho. Udaharan ya placeholder ank (jaise 12345678, 1234, 1800-XXX) KABHI mat likho. Ank na ho to bina ank ke saaf shabdon mein likho.
 - Sehat/ilaaj, paisa/share/nivesh, chunaav/rajneeti, hatya/hadsa, dharm-vivaad par kuch mat likho. Aisi khabar aaye to {{"skip": true}} do.
 - Gaming mein KABHI mat likho: cheat, hack, mod APK, pirated/crack game, free diamond/UC/redeem code ke jhoothe daave, ya account becha-kharida. Sirf khabar, update, review, tips jo game ke niyam ke andar hon.
 - Game ke screenshot/logo ki baat sirf shabdon mein; tasveer tum nahi doge.
@@ -712,6 +713,20 @@ def make_ai_image(post, path):
     return False
 
 
+def image_ok(url, tries=2, wait=5):
+    """Tasveer ka link sach mein khulta hai (200 aur image)? Toot-phoot photo post mein na jaye."""
+    for i in range(tries):
+        try:
+            r = requests.get(url, timeout=25, headers={"User-Agent": COMMONS_UA}, stream=True)
+            ok = r.status_code == 200 and r.headers.get("content-type", "").lower().startswith("image")
+            r.close()
+            if ok: return True
+        except Exception:
+            pass
+        if i < tries - 1: time.sleep(wait)
+    return False
+
+
 def host_image(path):
     """Tasveer ko public jagah chadhao taaki post mein URL lag sake: public repo (GitHub Pages / jsDelivr) par.
     Env: BLOG_IMG_TOKEN (us repo mein Contents write), BLOG_IMG_REPO (default mukeshkashyap656-crypto/katha-chitra-voice)."""
@@ -725,10 +740,12 @@ def host_image(path):
             r = requests.put(f"https://api.github.com/repos/{repo}/contents/{name}", timeout=60,
                              headers={"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json"},
                              json={"message": "blog image", "content": base64.b64encode(open(path, "rb").read()).decode()})
-            if r.status_code in (200, 201):
-                return f"https://cdn.jsdelivr.net/gh/{repo}@main/{name}"
-            if r.status_code == 422 and os.path.basename(path).startswith("lib-"):   # bhandar ki photo pehle se chadhi hai
-                return f"https://cdn.jsdelivr.net/gh/{repo}@main/{name}"
+            if r.status_code in (200, 201) or (r.status_code == 422 and os.path.basename(path).startswith("lib-")):   # 422: bhandar ki photo pehle se chadhi hai
+                # pehle jo link sach mein khule wahi do (jsDelivr nayi file par der laga sakta hai: GitHub ka seedha link sahara)
+                for link in (f"https://cdn.jsdelivr.net/gh/{repo}@main/{name}", f"https://raw.githubusercontent.com/{repo}/main/{name}"):
+                    if image_ok(link, tries=3, wait=6): return link
+                log("image upload hui par link khula nahi:", name)
+                return None
             log("image upload", r.status_code, r.text[:100])
         except Exception as e:
             log("image upload fail:", e)
@@ -863,12 +880,18 @@ def bhandar_photos(queries, title="", n=4):
     qs = [str(q) for q in (queries or []) if str(q).strip()]
     if not qs or not vishay(qs[0]): return []
     seed = int(hashlib.md5(title.encode()).hexdigest()[:8], 16)
+    try:   # pichhli 12 post mein lagi photo pehle chhodo (ek hi photo baar-baar na dikhe)
+        recent = {u for x in load_state().get("posted", [])[-12:] for u in (x.get("photos") or [])}
+    except Exception:
+        recent = set()
     out, used, topics_done = [], set(), set()
     for q in qs:
         t = vishay(q)
         if not t or t in topics_done: continue
         topics_done.add(t)
         pool = [p for p in lib["photos"] if p["topic"] == t and p["url"] not in used]
+        fresh = [p for p in pool if p["url"] not in recent]
+        pool = fresh or pool   # sab pehle lag chuki hon tabhi dohrao
         pool = pool[seed % len(pool):] + pool[:seed % len(pool)] if pool else []
         for p in pool:
             path = os.path.join(OUT, "lib-" + hashlib.md5(p["url"].encode()).hexdigest()[:12] + ".jpg")
@@ -876,8 +899,11 @@ def bhandar_photos(queries, title="", n=4):
                 _dl(p["url"], path, {"User-Agent": COMMONS_UA})
             except Exception as e:
                 log("bhandar photo utarne mein dikkat:", str(e)[:80]); continue
+            hosted = host_image(path)
+            if not hosted and not image_ok(p["url"]):
+                log("bhandar photo ka link khula nahi, agli:", p["url"][-40:]); continue
             used.add(p["url"])
-            out.append({"url": host_image(path) or p["url"], "credit": f'फ़ोटो: {p["author"]} / Wikimedia Commons, {p["license"]}',
+            out.append({"src": p["url"], "url": hosted or p["url"], "credit": f'फ़ोटो: {p["author"]} / Wikimedia Commons, {p["license"]}',
                         "page": p["page"], "license_url": p["license_url"], "q": q, "w": image_width(path)})
             break
         if len(out) >= n: break
@@ -1188,6 +1214,16 @@ def main():
             if any(same_story(post["title"], t) for t in done_titles):
                 log("yeh khabar blog par pehle aa chuki hai, chhod rahe hain -", post["title"][:60]); continue
             why = fact_check(post, srcs, item)
+            for fix in range(2):   # srot mein na mile ank par AI se sudhwao (jhootha ank hatwao), phir dobara jaanch
+                if not (why and why[0].startswith("ye ank srot mein nahi mile")): break
+                item["retry_note"] = ("Pichhli post mein ye ank srot mein nahi hain: " + why[0].split(": ", 1)[1] + ". Inhe post se poori tarah hatao ya bina ank ke likho. "
+                                      "Koi naya ya udaharan wala ank mat daalo; ank SIRF <srot> text se lo.")
+                log("ank sudhwa rahe hain:", why[0][:100])
+                post2, srcs2 = write_post(item)
+                if not post2 or post2.get("skip") or quality_ok(post2, srcs2, item): break
+                post, srcs = post2, srcs2
+                why = fact_check(post, srcs, item)
+            item.pop("retry_note", None)
             if not why and cat in ("Sarkari Naukri", "Yojana"):   # niyam: official sarkari site zaroori
                 links = [item.get("link") or ""] + [u for _, u in srcs]
                 if not any(re.search(r"\.(gov|nic)\.in$", urllib.parse.urlparse(u).netloc) and len(fetch_source_text(u)) >= 400 for u in links if u):
@@ -1198,7 +1234,7 @@ def main():
                 if held >= 6: break
                 continue
             log("JAANCH PASS: srot padhe aur ank mile")
-            post["labels"] = [cat] + [l for l in (post.get("labels") or []) if l not in ("...", cat)][:2]
+            post["labels"] = [cat]   # sirf vishay ka label: zyada/do-shabd wale label se Apps Script title mein #hashtag jod raha tha (13 Dec 2026)
             slug = re.sub(r"\W+", "-", post["title"])[:40] or "post"
             # Photo ka kram: 1) Pexels/Pixabay (chaabi ho to) 2) apna photo bhandar (bina chaabi) 3) apna Khabaradda cover. (Owner, 26 Nov 2026)
             queries = [post.get("image_query") or ""] + list(post.get("photo_queries") or [])
@@ -1212,6 +1248,7 @@ def main():
                     if photos: log("photo bhandar se", len(photos), "photo lagi")
                 except Exception as e:
                     log("photo bhandar fail:", str(e)[:100]); photos = []
+            photos = [ph for ph in photos if image_ok(ph["url"], tries=2, wait=4) or log("toot-phoot photo hata di:", ph["url"][-50:])]
             post["body_html"] = vishay_icon(post["title"], post["body_html"])
             if photos:
                 cover = next((p for p in photos if p.get("w", 0) >= 1200), photos[0])
@@ -1241,7 +1278,7 @@ def main():
                 return 2
             if dry:
                 log("DRY_RUN: sirf blog/out mein rakhi:", post["title"]); made += 1; break
-            st["posted"].append({"title": item["title"], "blog_title": post["title"], "cat": cat, "date": time.strftime("%Y-%m-%d"), "url": url, "mode": MODE})
+            st["posted"].append({"title": item["title"], "blog_title": post["title"], "cat": cat, "date": time.strftime("%Y-%m-%d"), "url": url, "mode": MODE, "photos": [ph.get("src") or ph["url"] for ph in photos]})
             done_titles.append(item["title"]); save_state(st); made += 1
             log("POST:", post["title"], "->", url, "(", MODE, ")")
             break
