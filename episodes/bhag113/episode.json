@@ -1,0 +1,377 @@
+{
+ "NAME": "Katha113_Mata_Annapurna_Shiv_Bhiksha",
+ "COVER_NAME": "Katha113_Cover",
+ "BHAG": 113,
+ "VERSION": 1,
+ "STYLE": "full",
+ "TAG": "पुराण",
+ "QUESTION": "भगवान शिव को भिक्षा क्यों मांगनी पड़ी?",
+ "LINES": {
+  "n1": [
+   "भगवान शिव को माता अन्नपूर्णा से भिक्षा क्यों मांगनी पड़ी?",
+   "+0%",
+   "+0Hz"
+  ],
+  "sh1": [
+   "पार्वती जी, यह पूरा संसार माया है, और अन्न भी केवल एक छलावा है।",
+   "-15%",
+   "-25Hz"
+  ],
+  "par1": [
+   "यदि अन्न माया है, तो संसार को इसकी सत्यता समझनी होगी।",
+   "+0%",
+   "+8Hz"
+  ],
+  "n2": [
+   "माता पार्वती अंतर्ध्यान हो गईं। धरती पर अन्न का एक दाना भी नहीं बचा और सब व्याकुल हो गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n3": [
+   "तब माता पार्वती ने काशी में अन्नपूर्णा रूप धारण किया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "sh2": [
+   "हे माता अन्नपूर्णा, मुझे भिक्षा दीजिए। संसार के संचालन के लिए अन्न अति आवश्यक है।",
+   "-15%",
+   "-25Hz"
+  ],
+  "ann1": [
+   "स्वामी, अन्न ही जीवों का प्राण है। ग्रहण कीजिए यह दिव्य अन्न।",
+   "+0%",
+   "+8Hz"
+  ],
+  "n4": [
+   "शिव जी ने अन्न का महत्व स्वीकार किया। कमेंट में लिखिए: नमः शिवाय!",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "ऐसे ही पौराणिक रहस्यों के लिए कथा चित्र को अभी सब्सक्राइब करें!",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "sh1": "shiv",
+  "par1": "parvati",
+  "sh2": "shiv",
+  "ann1": "annapurna"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "भिक्षा",
+   "शिव"
+  ],
+  "sh1": [
+   "माया",
+   "अन्न"
+  ],
+  "par1": [
+   "सत्यता"
+  ],
+  "n2": [
+   "अंतर्ध्यान",
+   "व्याकुल"
+  ],
+  "n3": [
+   "काशी",
+   "अन्नपूर्णा"
+  ],
+  "sh2": [
+   "भिक्षा",
+   "आवश्यक"
+  ],
+  "ann1": [
+   "प्राण",
+   "अन्न"
+  ],
+  "n4": [
+   "महत्व",
+   "नमः शिवाय"
+  ],
+  "n5": [
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "shiv": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": false,
+   "bare": true,
+   "skin": "#8bb2d0",
+   "hair": "#140c08",
+   "tunic": "#d87a28",
+   "sash": "#f6f0e2",
+   "upper": "#f6f0e2",
+   "lower": "#d87a28",
+   "hem": "#f2c230",
+   "jatabun": true,
+   "tilak": true,
+   "mala": true,
+   "beard": false
+  },
+  "parvati": {
+   "name": "माता पार्वती",
+   "kind": "f",
+   "big": true,
+   "glow": "gold",
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "saree": "#d9342b",
+   "blouse": "#f2c230",
+   "border": "#f2c230",
+   "jewel": true,
+   "crown": true
+  },
+  "annapurna": {
+   "name": "माता अन्नपूर्णा",
+   "kind": "f",
+   "big": true,
+   "glow": "gold",
+   "skin": "#f0c890",
+   "hair": "#140c08",
+   "saree": "#f2c230",
+   "blouse": "#d9342b",
+   "border": "#d9342b",
+   "jewel": true,
+   "crown": true
+  },
+  "nagarvasi": {
+   "name": "नगरवासी",
+   "kind": "m",
+   "skin": "#e0a878",
+   "hair": "#140c08",
+   "tunic": "#2f6b9a",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#2f6b9a",
+   "hem": "#f2c230",
+   "mous": "#140c08"
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "शिव और भिक्षा",
+   "src": "शिव पुराण",
+   "show": "भगवान शिव और माता अन्नपूर्णा कैलाश में खड़े हैं, शिव जी के हाथ में भिक्षा पात्र है।",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 480,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "right"
+    },
+    {
+     "who": "annapurna",
+     "x": 880,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "sh1",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "none",
+   "show": "भगवान शिव माता पार्वती से गंभीरता से बात करते हुए कह रहे हैं कि संसार और अन्न माया हैं।",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 450,
+     "pose": "talk",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "parvati",
+     "x": 850,
+     "pose": "stand",
+     "face": "stern",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "par1",
+   "bg": "divine",
+   "cam": "two",
+   "mood": "none",
+   "show": "माता पार्वती शांत और गंभीर होकर शिव जी की बात का उत्तर दे रही हैं।",
+   "cast": [
+    {
+     "who": "parvati",
+     "x": 850,
+     "pose": "talk",
+     "face": "firm",
+     "look": "left"
+    },
+    {
+     "who": "shiv",
+     "x": 450,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "cloudvan",
+   "cam": "wide",
+   "mood": "sorrow",
+   "chip": "अन्न का अकाल",
+   "show": "माता पार्वती के गायब होने पर नगरवासी अन्न न मिलने से दुखी और परेशान खड़े हैं।",
+   "cast": [
+    {
+     "who": "nagarvasi",
+     "x": 680,
+     "pose": "dukh",
+     "face": "sad",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "काशी में प्रकट",
+   "src": "शिव पुराण",
+   "show": "काशी के दिव्य भवन में माता अन्नपूर्णा स्वर्ण रूप में भोजन का पात्र लिए प्रकट हुई हैं।",
+   "cast": [
+    {
+     "who": "annapurna",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "sh2",
+   "bg": "palace",
+   "cam": "two",
+   "mood": "none",
+   "show": "भगवान शिव नम्र होकर माता अन्नपूर्णा के सामने हाथ फैलाकर भिक्षा मांग रहे हैं।",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 420,
+     "pose": "namaste",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "annapurna",
+     "x": 880,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "ann1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "माता अन्नपूर्णा मुस्कुराते हुए शिव जी को दिव्य भिक्षा दे रही हैं।",
+   "cast": [
+    {
+     "who": "annapurna",
+     "x": 880,
+     "pose": "bless",
+     "face": "joy",
+     "look": "left"
+    },
+    {
+     "who": "shiv",
+     "x": 420,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "अन्न का महत्व",
+   "show": "भगवान शिव और माता अन्नपूर्णा प्रसन्न मुद्रा में एक साथ खड़े हैं।",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 480,
+     "pose": "bless",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "annapurna",
+     "x": 880,
+     "pose": "stand",
+     "face": "joy",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "सब्सक्राइब करें",
+   "show": "कथा चित्र का समापन दृश्य जहां शिव जी और माता अन्नपूर्णा का दिव्य रूप दिख रहा है।",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 480,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "annapurna",
+     "x": 880,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "palace",
+  "tag": "शिव को भिक्षा क्यों मांगनी पड़ी?",
+  "cast": [
+   {
+    "who": "shiv",
+    "x": 400,
+    "pose": "namaste",
+    "face": "firm"
+   },
+   {
+    "who": "annapurna",
+    "x": 900,
+    "pose": "bless",
+    "face": "smile"
+   }
+  ]
+ }
+}
