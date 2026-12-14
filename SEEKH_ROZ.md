@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-08
-- Chala: 1,219,322 views, 1,360 subs, score 896.6: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | desc: Hanuman 
-- Chala: 6,089,553 views, 7,170 subs, score 849.3: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Video me bolte hain "Samundar hata dijiye, toh Ram Setu ais
-- **Sawaal aur Anka (Question & Numbers):** Title mein seedha sawaal ya sankhya (jaise "14 saal") ka use karein, jisse darshak ke mann mein turant curiosity jaage, jaise: *"Lakshman 14 saal ek raat bhi nahi soye… par unki 
-- **Aam Shabhon ki Punaravritti (Repetitive Keywords):** Title aur pehli line mein "Ramayan", "Hanuman", "Ravan", "Sita", aur "Rahasya" jaise mukhya shabdon ka baar-baar upyog hota hai taaki vishay turant spasht ho, jaise:
-- **Shabdon ki Seema (Word Count):** Title 8 se 15 shabdon ke beech rakhein taaki mobile screen par ek hi baar mein poora padhne mein aaye aur click-through rate badhe, jaise: *"लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"
-- **Anokhi ya Ankahee Baat (Hidden Truth Hook):** Shuruat mein hi kisi ankahe ya kam jane gaye tathya ki or ishara karein, jaise: *"राम सेतु का अद्भुत सच! 🚩 - Samundar hata dijiye, toh Ram Setu aisa dikhta hai"*
-- **Pauranik Sandarbh aur Jigiyasa (Mythological Curiosity):** Katha ke kisi aise ghatna ya patra par sawaal uthayein jiska uttar paane ke liye darshak poora video dekhe, jaise: *"रावण ने कैलाश पर्वत उठाया, पर एक कुंडल क्य
-- **Shuruaat**: Hanuman aur Ram ka bike pe war zone mein aana.
-- **Mushkil**: Raavan aur uski sena ka samne aana.
-- **Mod**: Ram ka arrow chalakar Raavan pe hamla karna aur visfot hona.
-- **Appeal**: nahi hai
-
 ## 2026-12-09
 - Chala: 6,116,651 views, 7,300 subs, score 837.9: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 seconds mein speaker bolta hai "Samundar hata dijiy
 - Chala: 1,203,359 views, 1,770 subs, score 679.9: "What Happened to Mandodari After Ravan Died?" | pehli line: "Shuru mein sawal aata hai "What happened to Mandodari?",
@@ -67,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Title aur description mein **"Kya"**, **"Kyon"**, **"Rahasya"**, aur **"Kaun"** jaise shabdon ka baar-baar upyog karo jo curiosity badhate hain, jaise: *"Kya aap jaante hain..."*
 - Kahani ke kisi **ansuni ya kam-charcha wale tathya (fact)** se video ki shuruat karo bina mul katha ko badle, jaise: *"Lakshman ki patni Urmila 14 saal kyon soyin?"*
 - Darshakon ke man mein chhupe **sandeho ya ankaadon** ko shuruat mein hi samne rakh kar unka dhyan kheecho, jaise: *"Hazaaron saalon se is dharti par 8 log zinda hain..."*
+
+## 2026-12-15
+- Chala: 4,400,109 views, 1,100 subs, score 4000.1: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "00:00 se 00:03 tak, speaker puchta hai: "kya Sri Lank
+- Chala: 1,220,461 views, 1,350 subs, score 904.0: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "I
+- Title ya shuruat mein seedha ek chota sawaal rakho jisse curiosity bane, jaise: "Kya Sri Lanka Ravan ki Lanka nahi hai?" (10 se 15 shabdon ke andar).
+- Title mein "kaun", "kya", "kyun", aur "rahasya" jaise shabdon ka use baar-baar karo taaki log turant click karein, jaise: "Hanuman ji ka putra kaun tha?"
+- Shuruat mein hi aisi anokhi ya kam pata baatein rakho jo aam taur par TV ya serials mein nahi dikhai jaati, jaise: "Valmiki Ramayana is the raw one."
+- Video ki shuruat mein hi chote aur seedhe ankde ya sankhya (numbers) ka use karo jo dhyan kheench sakein, jaise: "Aaj bhi zinda hain ye 8 log."
+- Kahani ya granth ke mool tatva ko bina badle, kisi ankahe ya kam jane gaye prasang (untold story) ko highlight karo, jaise: "Maya Sita ka sach."
