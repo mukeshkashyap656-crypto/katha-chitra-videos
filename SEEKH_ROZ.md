@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-09
-- Chala: 6,116,651 views, 7,300 subs, score 837.9: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: "Pehle 3 seconds mein speaker bolta hai "Samundar hata dijiy
-- Chala: 1,203,359 views, 1,770 subs, score 679.9: "What Happened to Mandodari After Ravan Died?" | pehli line: "Shuru mein sawal aata hai "What happened to Mandodari?",
-- Shuruwat hamesha seedhe aur aashcharyajanak **sawaal** se karein, jaise "Hanuman ji ka putra kaun tha?" (Shabd: 7 se 12 tak, baar-baar aane wale shabd: kaun, kya, kahan).
-- Title ya pehli line mein **ankda** (jaise 14 saal) ya aisi sankhya ka upyog karein jo dhyan khinche, jaise "Lakshman 14 saal ek raat bhi nahi soye".
-- Kathayein ya prashn poochhte samay **raaz** ya un-told / an-suni kahani ka zikr karein, jaise "Mandodari ke sath kya hua tha?".
-- Aisi chaunkane wali baat ya **tathya** samne rakhein jo aam taur par logon ko pata na ho, jaise "Ravana ne Kailash uthaya par kundal nahi".
-- Sabhi titles aur lines mein **'Ramayan', 'Hanuman', 'Ravan' aur 'Sita'** jaise mukhya dharmik shabdon ka baar-baar aur sahhi roop mein prayog karein.
-
 ## 2026-12-10
 - Chala: 1,219,655 views, 1,360 subs, score 896.8: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: ""
 - Chala: 6,170,660 views, 7,420 subs, score 831.6: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: ""Samundar hata dijiye, toh Ram Setu aisa dikhta hai." - yeh
@@ -63,3 +54,16 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Shuruat mein hi aisi anokhi ya kam pata baatein rakho jo aam taur par TV ya serials mein nahi dikhai jaati, jaise: "Valmiki Ramayana is the raw one."
 - Video ki shuruat mein hi chote aur seedhe ankde ya sankhya (numbers) ka use karo jo dhyan kheench sakein, jaise: "Aaj bhi zinda hain ye 8 log."
 - Kahani ya granth ke mool tatva ko bina badle, kisi ankahe ya kam jane gaye prasang (untold story) ko highlight karo, jaise: "Maya Sita ka sach."
+
+## 2026-12-16
+- Chala: 757,220 views, 794 subs, score 953.7: "Jai hanuman #shorts #trending #viral #public #hanumanji #goviral" | desc: Jai hanuman #shorts #trending #viral #public #h
+- Chala: 1,220,593 views, 1,350 subs, score 904.1: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "0
+- **Sawaal ya aashcharya (Hook):** Shuruaat seedhe ek aisi curious baat ya sawaal se karo jo darshak ke mann mein jigyasa jagaye, jaise: *"हनुमान जी का पुत्र कौन था?"*
+- **Chote shabd aur sankhya (Length):** Title aur pehli line mein 5 se 12 ke beech sankshipt aur asaan shabd rakho taaki padhte hi samajh aa jaye, jaise: *"लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"*
+- **Prachalit shabd (Keywords):** Title mein 'Ram', 'Hanuman', 'Ravan', 'Sita', aur 'Katha' jaise shabdon ka baar-baar upyog karo jisse log turant connect kar sakein, jaise: *"Ram Sita Ravan Katha"*.
+- **Bhav aur maryada (Tone):** Katha ki shuruaat hamesha shraddha aur maryada ke daayre mein karo bina kisi film ya actor ka naam liye, jaise: *"श्रीराम का माता सीता के लिए अटूट प्रेम ❤️"*
+- **Gupt ya ankahe raaz (Mystery):** Shuruaat mein kisi anjaane ya kam suney gaye prasang ka zikr karo jo aam taur par log nahi jaante, jaise: *"रावण अगस्त्य ऋषि का नाम सुनकर क्यों कांप उठा?"*
+- **Shuruaat**: Zameen par rakhi hui choti lohe ki chhalang lagane wali ring pakadta hai.
+- **Mushkil**: Chhote shareer wale vyakti ko pahalwan pakad kar patak deta hai aur uski peeth par chadh jata hai.
+- **Mod**: Pahalwan dwara girane par wo chota vyakti zameen se wahi lohe ki ring uthakar hath mein pehenta hai aur shakti badhti hai.
+- **Appeal**: 'Jai hanuman' likha gaya hai.
