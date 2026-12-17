@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-10
-- Chala: 1,219,655 views, 1,360 subs, score 896.8: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: ""
-- Chala: 6,170,660 views, 7,420 subs, score 831.6: "राम सेतु का अद्भुत सच! 🚩 #ramsetu #shorts" | pehli line: ""Samundar hata dijiye, toh Ram Setu aisa dikhta hai." - yeh
-- **Sawaal se shuruat:** Darshakon ko seedha ek anokha ya chaukane wala sawaal pucho (jaise: "Hanuman ji ka putra kaun tha?" ya "Urmila 14 saal kyun soi?"), jisse curious hokar log poora video dekhein.
-- **Ankda ya sankhya ka prayog:** Title ya pehli line mein kisi khaas sankhya (jaise 14 saal, Ram Setu ki sachchai) ka zikr karo jo dhyan khinch sake, jaise "14 saal kyun soi?".
-- **Raaz ya unhidden truth ka hook:** "Kya aap jaante hain?" ya "Adhbut sach" jaise shabdo se shuru karo taaki darshakon ko koi ansuuni ya gupt katha pata chalne ka ehsaas ho.
-- **Shabdon ki seema aur baar-baar aane wale shabd:** Title mein 6 se 10 shabdon ka istemal karo jismein 'Ramayan', 'Ravan', 'Hanuman', 'Kyun', aur 'Sach' jaise shabd baar-baar aakar video ke vishay ko turant saaf karte ha
-- **Bina sensationalism ke seedhi katha:** Bina kisi jhoothe dawa ya filmi bhasha ke, seedhe mool granth (Valmiki Ramayana) ke kisi romanchak aur satya prasang ko aakarshak dhang se pesh karo.
-
 ## 2026-12-11
 - Chala: 1,219,858 views, 1,360 subs, score 897.0: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "0
 - Chala: 1,212,743 views, 1,780 subs, score 681.3: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ke pehle 3 second mein "Ravan is dead" bola gaya h
@@ -67,3 +58,8 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Mushkil**: Chhote shareer wale vyakti ko pahalwan pakad kar patak deta hai aur uski peeth par chadh jata hai.
 - **Mod**: Pahalwan dwara girane par wo chota vyakti zameen se wahi lohe ki ring uthakar hath mein pehenta hai aur shakti badhti hai.
 - **Appeal**: 'Jai hanuman' likha gaya hai.
+
+## 2026-12-17
+- Chala: 4,438,438 views, 1,110 subs, score 3998.6: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein speaker "kya Sri Lanka
+- Chala: 1,008,043 views, 1,010 subs, score 998.1: "Jai hanuman #shorts #trending #viral #public #hanumanji #goviral" | pehli line: "Is video ke pehle 3 second mein ek l
+- Title ya pehli line mein seedha anjaan ya chaukane wala sawaal rakhein (jaise: "kya Sri Lanka Ravan ki Lanka nahi hai?" ya "हनुमान जी का पुत्र कौन था?"); shuruat mein 4 se 8 shabd rakhein aur "kya", "kaun", "kya aap jant
