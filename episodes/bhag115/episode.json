@@ -1,0 +1,318 @@
+{
+ "NAME": "Katha115_Gita_Jayanti_Krishna_Arjun",
+ "COVER_NAME": "Katha115_Cover",
+ "BHAG": 115,
+ "VERSION": 2,
+ "TAG": "श्रीमद्भगवद्गीता",
+ "STYLE": "full",
+ "QUESTION": "अर्जुन ने धनुष क्यों रख दिया?",
+ "LINES": {
+  "n1": [
+   "कुरुक्षेत्र में सबसे बड़े धनुर्धर अर्जुन ने अपना धनुष क्यों रख दिया?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "युद्धभूमि में अपने ही सगे-संबंधियों को सामने देखकर अर्जुन का मन कांप उठा।",
+   "+0%",
+   "+0Hz"
+  ],
+  "arjun": [
+   "हे माधव! अपनों को मारकर मुझे कोई विजय या राज्य नहीं चाहिए।",
+   "+2%",
+   "+8Hz"
+  ],
+  "n3": [
+   "तब उनके सारथी, स्वयं भगवान श्री कृष्ण ने अर्जुन को गीता का दिव्य उपदेश दिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "krishna": [
+   "पार्थ! केवल कर्म पर तुम्हारा अधिकार है, फल पर कभी नहीं। धर्म के लिए खड़े हो जाओ!",
+   "-10%",
+   "-14Hz"
+  ],
+  "n4": [
+   "प्रभु की वाणी सुनकर अर्जुन का मोह नष्ट हो गया और वे कर्तव्य के लिए तत्पर हुए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "मार्गशीर्ष शुक्ल एकादशी के इसी पावन दिन को गीता जयंती के रूप में मनाया जाता है।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "कमेंट में लिखिए: जय श्री कृष्ण! और ऐसी पावन कथाओं के लिए चैनल सब्सक्राइब ज़रूर कीजिए।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "arjun": "arjun",
+  "krishna": "krishna"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "कुरुक्षेत्र",
+   "धनुष"
+  ],
+  "n2": [
+   "सगे-संबंधियों"
+  ],
+  "arjun": [
+   "माधव",
+   "विजय"
+  ],
+  "n3": [
+   "सारथी",
+   "गीता"
+  ],
+  "krishna": [
+   "कर्म",
+   "धर्म"
+  ],
+  "n4": [
+   "मोह",
+   "कर्तव्य"
+  ],
+  "n5": [
+   "मार्गशीर्ष",
+   "गीता जयंती"
+  ],
+  "n6": [
+   "जय श्री कृष्ण",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "krishna": {
+   "name": "भगवान श्री कृष्ण",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#3a60a8",
+   "hair": "#140c08",
+   "tunic": "#f2c230",
+   "sash": "#d9342b",
+   "upper": "#f2c230",
+   "lower": "#f2c230",
+   "hem": "#d9342b",
+   "skirt": 1.4
+  },
+  "arjun": {
+   "name": "अर्जुन",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#d89c74",
+   "hair": "#140c08",
+   "tunic": "#2f6b9a",
+   "sash": "#f2c230",
+   "upper": "#d4af37",
+   "lower": "#2f6b9a",
+   "hem": "#f2c230",
+   "skirt": 1.4
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "cloudvan",
+   "cam": "speaker",
+   "mood": "sorrow",
+   "chip": "कुरुक्षेत्र",
+   "show": "अर्जुन व्याकुल होकर जमीन पर अपना गांडीव धनुष रख रहे हैं",
+   "cast": [
+    {
+     "who": "arjun",
+     "x": 480,
+     "pose": "dukh",
+     "face": "sad",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "cloudvan",
+   "cam": "two",
+   "mood": "sorrow",
+   "show": "अर्जुन रथ के पास खड़े होकर सामने देखते हैं और मन भारी हो जाता है",
+   "cast": [
+    {
+     "who": "krishna",
+     "x": 350,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "right"
+    },
+    {
+     "who": "arjun",
+     "x": 700,
+     "pose": "dukh",
+     "face": "worry",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "arjun",
+   "bg": "cloudvan",
+   "cam": "speaker",
+   "mood": "sorrow",
+   "show": "अर्जुन हाथ जोड़कर श्री कृष्ण से अपनी व्यथा कह रहे हैं",
+   "cast": [
+    {
+     "who": "arjun",
+     "x": 700,
+     "pose": "namaste",
+     "face": "sad",
+     "look": "left"
+    },
+    {
+     "who": "krishna",
+     "x": 350,
+     "pose": "stand",
+     "face": "sad",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "divine",
+   "cam": "two",
+   "mood": "wonder",
+   "chip": "गीता का उपदेश",
+   "src": "श्रीमद्भगवद्गीता 2.47",
+   "show": "भगवान श्री कृष्ण अपने सारथी रूप में दिव्य तेज के साथ अर्जुन को देखते हैं",
+   "cast": [
+    {
+     "who": "krishna",
+     "x": 380,
+     "pose": "bless",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "arjun",
+     "x": 720,
+     "pose": "bow",
+     "face": "shock",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "krishna",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "wonder",
+   "src": "श्रीमद्भगवद्गीता",
+   "show": "भगवान श्री कृष्ण हाथ उठाकर निष्काम कर्म का अमर संदेश दे रहे हैं",
+   "cast": [
+    {
+     "who": "krishna",
+     "x": 420,
+     "pose": "talk",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "arjun",
+     "x": 760,
+     "pose": "namaste",
+     "face": "neutral",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "cloudvan",
+   "cam": "two",
+   "mood": "joy",
+   "show": "अर्जुन का मोह दूर हो जाता है और वे पुनः तत्पर होकर खड़े होते हैं",
+   "cast": [
+    {
+     "who": "arjun",
+     "x": 720,
+     "pose": "raise",
+     "face": "firm",
+     "look": "left"
+    },
+    {
+     "who": "krishna",
+     "x": 380,
+     "pose": "bless",
+     "face": "smile",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "गीता जयंती",
+   "show": "मार्गशीर्ष शुक्ल एकादशी का पावन पर्व और गीता का आलोक",
+   "cast": [
+    {
+     "who": "krishna",
+     "x": 500,
+     "pose": "bless",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "arjun",
+     "x": 840,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "joy",
+   "chip": "जय श्री कृष्ण",
+   "show": "भगवान श्री कृष्ण भक्तों को आशीर्वाद देते हैं",
+   "cast": [
+    {
+     "who": "krishna",
+     "x": 680,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "front"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "गीता जयंती का रहस्य!",
+  "cast": [
+   {
+    "who": "krishna",
+    "x": 460,
+    "pose": "bless",
+    "face": "smile"
+   },
+   {
+    "who": "arjun",
+    "x": 860,
+    "pose": "dukh",
+    "face": "sad"
+   }
+  ]
+ }
+}
