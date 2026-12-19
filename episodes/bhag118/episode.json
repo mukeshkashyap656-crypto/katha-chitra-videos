@@ -1,0 +1,418 @@
+{
+ "NAME": "Katha118_Dattatreya_ke_24_Guru",
+ "COVER_NAME": "Katha118_Cover",
+ "BHAG": 118,
+ "VERSION": 1,
+ "STYLE": "full",
+ "TAG": "श्रीमद्भागवत पुराण",
+ "QUESTION": "दत्तात्रेय के 24 गुरु कौन थे?",
+ "LINES": {
+  "n1": [
+   "भगवान दत्तात्रेय के चौबीस गुरु कौन थे?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "महर्षि अत्रि और माता अनुसूया के पुत्र भगवान दत्तात्रेय सदा शांत रहते थे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "yadu1": [
+   "हे महात्मा! इस संसार में आप इतने शांत और आनंद में कैसे रहते हैं?",
+   "+0%",
+   "+2Hz"
+  ],
+  "datta1": [
+   "हे राजन! मैंने किसी एक को नहीं, चौबीस गुरुओं को धारण किया है।",
+   "-10%",
+   "-12Hz"
+  ],
+  "yadu2": [
+   "चौबीस गुरु? प्रकृति से आपने क्या सीखा?",
+   "+0%",
+   "+2Hz"
+  ],
+  "datta2": [
+   "पृथ्वी से मैंने धैर्य सीखा, वायु से अनासक्त रहना, और आकाश से अनंत विस्तार।",
+   "-10%",
+   "-12Hz"
+  ],
+  "datta3": [
+   "जल से पवित्रता, अग्नि से तेज, और सूर्य से निस्वार्थ भाव से चमकना सीखा।",
+   "-10%",
+   "-12Hz"
+  ],
+  "datta4": [
+   "यहाँ तक कि कबूतर से मोह का संकट और अजगर से संतोष की सीख ली।",
+   "-10%",
+   "-12Hz"
+  ],
+  "n3": [
+   "संसार के हर कण में सीख देखने वाला ही सच्चा ज्ञानी है।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n4": [
+   "कमेंट में लिखिए: ॐ गुरुदेव! कथा चित्रा को सब्सक्राइब ज़रूर करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "yadu1": "yadu",
+  "datta1": "dattatreya",
+  "yadu2": "yadu",
+  "datta2": "dattatreya",
+  "datta3": "dattatreya",
+  "datta4": "dattatreya"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "दत्तात्रेय",
+   "चौबीस"
+  ],
+  "n2": [
+   "अत्रि",
+   "अनुसूया"
+  ],
+  "yadu1": [
+   "शांत",
+   "आनंद"
+  ],
+  "datta1": [
+   "चौबीस",
+   "गुरुओं"
+  ],
+  "yadu2": [
+   "प्रकृति"
+  ],
+  "datta2": [
+   "पृथ्वी",
+   "आकाश"
+  ],
+  "datta3": [
+   "जल",
+   "सूर्य"
+  ],
+  "datta4": [
+   "कबूतर",
+   "अजगर"
+  ],
+  "n3": [
+   "सच्चा",
+   "ज्ञानी"
+  ],
+  "n4": [
+   "गुरुदेव",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "dattatreya": {
+   "name": "भगवान दत्तात्रेय",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "jatabun": true,
+   "bare": true,
+   "skin": "#e2a970",
+   "hair": "#2b1810",
+   "beard": "#2b1810",
+   "tunic": "#d86b20",
+   "sash": "#f2c230",
+   "upper": "#f4eedb",
+   "lower": "#d86b20",
+   "hem": "#f2c230",
+   "tilak": true,
+   "mala": true,
+   "kamandalu": true,
+   "skirt": 1.4
+  },
+  "yadu": {
+   "name": "राजा यदु",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "mous": "#140c08",
+   "skin": "#e6b88a",
+   "hair": "#140c08",
+   "tunic": "#982024",
+   "sash": "#f2c230",
+   "upper": "#fdf8ee",
+   "lower": "#982024",
+   "hem": "#f2c230",
+   "bare": true,
+   "skirt": 1.4
+  },
+  "atri": {
+   "name": "महर्षि अत्रि",
+   "kind": "m",
+   "jatabun": true,
+   "beard": "#e0d8cf",
+   "hair": "#e0d8cf",
+   "bare": true,
+   "skin": "#d8a478",
+   "tunic": "#c86020",
+   "sash": "#e8c878",
+   "upper": "#f4eedb",
+   "lower": "#c86020",
+   "hem": "#e8c878",
+   "tilak": true,
+   "mala": true,
+   "age": 1
+  },
+  "anasuya": {
+   "name": "माता अनुसूया",
+   "kind": "f",
+   "skin": "#e2ad82",
+   "hair": "#140c08",
+   "saree": "#993333",
+   "blouse": "#e8c878",
+   "border": "#f2c230",
+   "jewel": true
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "24 गुरु",
+   "src": "श्रीमद्भागवत पुराण",
+   "show": "भगवान दत्तात्रेय दिव्य रूप में शांत खड़े हैं और ज्ञान का रहस्य शुरू होता है।",
+   "cast": [
+    {
+     "who": "dattatreya",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "ashram",
+   "mood": "joy",
+   "show": "महर्षि अत्रि और माता अनुसूया अपने परम तेजस्वी पुत्र दत्तात्रेय के साथ आश्रम में दिखते हैं।",
+   "cast": [
+    {
+     "who": "atri",
+     "x": 300,
+     "pose": "bless",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "anasuya",
+     "x": 580,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 960,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "yadu1",
+   "bg": "morning",
+   "cam": "two",
+   "mood": "none",
+   "show": "राजा यदु हाथ जोड़कर दत्तात्रेय से उनकी गहरी शांति का रहस्य पूछते हैं।",
+   "cast": [
+    {
+     "who": "yadu",
+     "x": 320,
+     "pose": "namaste",
+     "face": "worry",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 750,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "datta1",
+   "bg": "morning",
+   "cam": "speaker",
+   "mood": "wonder",
+   "src": "श्रीमद्भागवत 11.7.33–35",
+   "show": "दत्तात्रेय मुस्कुराते हुए राजा यदु को अपने चौबीस गुरुओं के बारे में बताते हैं।",
+   "cast": [
+    {
+     "who": "yadu",
+     "x": 300,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 750,
+     "pose": "talk",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "yadu2",
+   "bg": "river",
+   "cam": "two",
+   "show": "राजा यदु आश्चर्यचकित होकर पूछते हैं कि प्रकृति से क्या सीखा।",
+   "cast": [
+    {
+     "who": "yadu",
+     "x": 320,
+     "pose": "talk",
+     "face": "shock",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 750,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "datta2",
+   "bg": "cloudvan",
+   "cam": "wide",
+   "mood": "wonder",
+   "show": "दत्तात्रेय पृथ्वी, वायु और आकाश की ओर संकेत करते हुए उनसे मिले ज्ञान को समझाते हैं।",
+   "cast": [
+    {
+     "who": "yadu",
+     "x": 280,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 720,
+     "pose": "point",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "datta3",
+   "bg": "river",
+   "cam": "wide",
+   "mood": "joy",
+   "show": "दत्तात्रेय जल, अग्नि और सूर्य से निष्काम भाव और पवित्रता सीखने का उपदेश देते हैं।",
+   "cast": [
+    {
+     "who": "yadu",
+     "x": 280,
+     "pose": "stand",
+     "face": "smile",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 720,
+     "pose": "talk",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "datta4",
+   "bg": "morning",
+   "cam": "wide",
+   "mood": "none",
+   "show": "दत्तात्रेय कबूतर और अजगर जैसे जीवों से मिली वैराग्य व संतोष की सीख बताते हैं।",
+   "cast": [
+    {
+     "who": "yadu",
+     "x": 280,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 720,
+     "pose": "talk",
+     "face": "firm",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "ashram",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "राजा यदु नतमस्तक होते हैं और दत्तात्रेय उन्हें परम शांति का आशीर्वाद देते हैं।",
+   "cast": [
+    {
+     "who": "yadu",
+     "x": 320,
+     "pose": "bow",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "dattatreya",
+     "x": 750,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "जय गुरुदेव",
+   "show": "दत्तात्रेय का भव्य आशीर्वाद रूप और दर्शकों के लिए कमेंट व सब्सक्राइब का आह्वान।",
+   "cast": [
+    {
+     "who": "dattatreya",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "morning",
+  "tag": "24 गुरुओं का रहस्य!",
+  "cast": [
+   {
+    "who": "yadu",
+    "x": 350,
+    "pose": "namaste",
+    "face": "worry"
+   },
+   {
+    "who": "dattatreya",
+    "x": 800,
+    "pose": "bless",
+    "face": "smile"
+   }
+  ]
+ }
+}
