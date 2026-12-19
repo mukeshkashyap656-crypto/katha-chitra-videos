@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-12
-- Chala: 1,220,062 views, 1,360 subs, score 897.1: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "P
-- Chala: 1,216,408 views, 1,790 subs, score 679.6: "What Happened to Mandodari After Ravan Died?" | pehli line: "Video ke starting me audio puchta hai "Ravan is dead... 
-- Shuruaat seedhe 6 se 8 shabdon ke "क्यों" ya "कौन" wale an-sune sawaal se karein; example: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"
-- Paatra ki shakti aur uski vivashata ke beech hairan karne wala contrast (virodhabhas) dikhakar shuru karein; example: "रावण ने कैलाश पर्वत उठाया, पर एक कुंडल क्यों नहीं उठा पाया?"
-- Pehli hi line mein pakka ankda (number) aur "आज भी" jaise shabd jodkar jigyasa jagayein; example: "आज भी ज़िंदा हैं ये 8 लोग 😱"
-- Badi ghatna ke baad kisi mukhya paatra ke an-dekhe pehlu par sawaal daal kar shuru karein; example: "What Happened to Mandodari After Ravan Died?"
-- 6 se 9 shabdon ke andar "रहस्य", "पुत्र", "कथा" jaise pramanik shabdon ke saath apratyashit sach saamne layein; example: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा"
-
 ## 2026-12-13
 - Chala: 4,364,814 views, 1,090 subs, score 4004.4: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein speaker kehta hai: "Ky
 - Chala: 1,220,204 views, 1,360 subs, score 897.2: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: ""
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Raaz ya rahasyamayi shabd:** Katha ke ankahe ya chhupe hue sach ko samne lane ke liye 'rahasya' ya 'mystery' jaise shabdo ka istemal karo; jaise "मकरध्वज की रहस्यमयी जन्म कथा".
 - **Shabdo ki sankhya aur punravriti:** Pehli line ya title hamesha 5 se 12 shabdo ke beech rakho jisme 'Ram', 'Hanuman', aur 'Ramayana' jaise mukhya shabd baar-baar aate hain.
 - **Chونکane wali aur suchak baatein:** Aisi aashcharyajanak ya anjaani baat se shuru karo jo aam taur par sabko pata na ho; jaise "Did you know that Hanumanji also wrote Ramayan".
+
+## 2026-12-19
+- Chala: 4,537,835 views, 1,130 subs, score 4015.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: ""Kya Sri Lanka Ravan ki Lanka nahi hai?" Yeh bolta au
+- Chala: 1,220,889 views, 1,350 subs, score 904.4: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "V
+- Title ya pehli line mein seedha anjaan aur gehra sawaal rakhein ("Kya Sri Lanka Ravan ki Lanka nahi hai?" ya "Hanuman ji ka putra kaun tha?"), taaki darshak ruk kar soche.
+- Lambe titles ke badle 6 se 12 shabdon (words) ka chhota, spasht aur seedha title rakhein jo turant kathasikhar aur vishay par dhyan khinche.
+- Title aur shuruaat mein 'Ram', 'Ramayan', 'Hanuman', 'Ravan' aur 'Shorts' jaise prasiddh shabdon ka baar-baar istemaal karein taaki search mein madad mile.
+- Shuruaat mein kisi anjaane ya kam-jaane gaye tathya ka zikr karein jaise "Mandodari ka kya hua?" ya "8 log aaj bhi zinda hain", jisse curiosity bane.
+- Khel ya film jaisi baaton ke bina, sirf mool katha, granth (Valmiki Ramayana) aur parampara ke adhaar par hi katha ki shuruaat karein.
