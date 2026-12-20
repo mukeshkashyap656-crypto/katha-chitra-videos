@@ -3,7 +3,7 @@
  "COVER_NAME": "Katha119_Cover",
  "TAG": "श्रीमद्भागवत पुराण",
  "BHAG": 119,
- "VERSION": 1,
+ "VERSION": 2,
  "QUESTION": "गजेंद्र को मगरमच्छ से किसने बचाया?",
  "LINES": {
   "n1": [
@@ -125,7 +125,7 @@
    "lower": "#e5a93b",
    "hem": "#b83b26",
    "skirt": 1.4,
-   "build": "heavy",
+   "build": 1.2,
    "tall": true
   },
   "grah": {
@@ -142,7 +142,7 @@
    "lower": "#1e382b",
    "hem": "#8b1e1e",
    "skirt": 1.4,
-   "build": "heavy"
+   "build": 1.2
   },
   "garud": {
    "name": "गरुड़ देव",
