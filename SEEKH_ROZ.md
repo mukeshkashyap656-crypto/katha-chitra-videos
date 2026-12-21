@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-14
-- Chala: 4,376,257 views, 1,090 subs, score 4014.9: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Yeh sawal hai: "kya Sri Lanka Ravan ki Lanka nahi hai
-- Chala: 1,220,330 views, 1,360 subs, score 897.3: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | desc: Hanuman 
-- Shuruat hamesha ek seedhe aur chaukane wale **sawaal** se karo jo darshakon ke man mein jigyasa jagaye, jaise: *"Kya Sri Lanka Ravan ki Lanka nahi hai?"*
-- Pehli line ya title mein kam se kam **5 se 10 shabdon** ka istemal karo taaki yeh ekdum sankshipt aur asardaar lage, jaise: *"Hanuman Ji ka putra kaun tha?"*
-- Title aur description mein **"Kya"**, **"Kyon"**, **"Rahasya"**, aur **"Kaun"** jaise shabdon ka baar-baar upyog karo jo curiosity badhate hain, jaise: *"Kya aap jaante hain..."*
-- Kahani ke kisi **ansuni ya kam-charcha wale tathya (fact)** se video ki shuruat karo bina mul katha ko badle, jaise: *"Lakshman ki patni Urmila 14 saal kyon soyin?"*
-- Darshakon ke man mein chhupe **sandeho ya ankaadon** ko shuruat mein hi samne rakh kar unka dhyan kheecho, jaise: *"Hazaaron saalon se is dharti par 8 log zinda hain..."*
-
 ## 2026-12-15
 - Chala: 4,400,109 views, 1,100 subs, score 4000.1: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "00:00 se 00:03 tak, speaker puchta hai: "kya Sri Lank
 - Chala: 1,220,461 views, 1,350 subs, score 904.0: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "I
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Anokhe ya kam sunay diye gaye raaz (mystery/secrets) ko shuruaat mein hi highlight karein taaki poori katha dekhne ki ichha ho, jaise: *"Hanuman ji ka putra kaun tha?"* (Avg. shabd: 7-9, Baar-baar aane wale shabd: Rahasy
 - Aise vishay ya sandeh par sawaal banayein jo aam taur par logon ke mann mein aate hain, bina katha badle asal shastro ke sandarbh dein, jaise: *"Did Lord Rama eat meat?"* (Avg. shabd: 7-10, Baar-baar aane wale shabd: Ram
 - Shuruaat mein bhakti aur shraddha wale shabdo ya seedhe prashn ke sath 5-10 shabdon ki choti limit rakhein jo mobile screen par ek baar mein dikh jayein, jaise: *"Lakshman ki patni Urmila 14 saal kyon soyin?"* (Avg. shab
+
+## 2026-12-21
+- Chala: 4,635,337 views, 1,150 subs, score 4030.7: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ke pehle 3 second mein speaker bolta hai: "Kya 
+- Chala: 1,221,052 views, 1,350 subs, score 904.5: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "V
+- Shuruat mein seedha ek chaukane wala sawaal ya anka (jaise "Kya...") rakhein jo 5 se 10 shabdon ka ho taaki darshak turant ruk jaye.
+- Title ya pehli line mein "Ram", "Hanuman", ya "Ravan" jaise mukhya shabdon ka prayog baar-baar karein taaki vishay turant spasht ho.
+- Kisi ankahe ya kam-gyat raaz (jaise "putr", "rahasyamayi", ya "patni") ko shuruat mein hi highlight karein jisse curiosity bane.
+- Shabdaavali hamesha mool katha aur grantho (jaise Valmiki Ramayan) par adharit rakhein, bina kisi film ya kalpnik badlav ke.
+- Shuruat mein hi prashn vachak chin (?) ka upyog karke darshakon ke man mein jigyasa jagayein, jaise: "Kya Hanuman ji ka bhi ek putra tha?"
