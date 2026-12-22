@@ -1,0 +1,389 @@
+{
+ "NAME": "Katha120_Bhagirath_Ganga_Dharti_Par",
+ "COVER_NAME": "Katha120_Cover",
+ "BHAG": 120,
+ "VERSION": 2,
+ "TAG": "वाल्मीकि रामायण (बालकाण्ड)",
+ "QUESTION": "गंगा धरती पर क्यों आईं?",
+ "LINES": {
+  "n1": [
+   "गंगा स्वर्ग से धरती पर क्यों उतरीं?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "राजा सगर के साठ हजार पुत्र कपिल मुनि के श्राप से भस्म हो गए थे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "kapil": [
+   "तुम्हारे अहंकार का यही दंड है!",
+   "-10%",
+   "-10Hz"
+  ],
+  "n3": [
+   "पूर्वजों के उद्धार के लिए भागीरथ ने गंगा को धरती पर लाने की ठानी।",
+   "+0%",
+   "+0Hz"
+  ],
+  "bhag": [
+   "हे देवी, पूर्वजों की मुक्ति के लिए धरती पर पधारिए।",
+   "+0%",
+   "+4Hz"
+  ],
+  "n4": [
+   "पर गंगा का वेग धरती संभाल नहीं सकती थी।",
+   "+0%",
+   "+0Hz"
+  ],
+  "shiv": [
+   "भागीरथ, मैं गंगा के वेग को अपनी जटाओं में थामूँगा।",
+   "-15%",
+   "-20Hz"
+  ],
+  "n5": [
+   "भगवान शिव ने स्वर्ग से गिरती गंगा को अपनी जटाओं में धारण कर लिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "फिर शांत होकर गंगा भागीरथ के पीछे-पीछे धरती पर बह निकलीं।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n7": [
+   "गंगा के पावन जल से सबका उद्धार हुआ। कमेंट में लिखिए: हर हर गंगे! और सब्सक्राइब करें!",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "kapil": "kapil",
+  "bhag": "bhagirath",
+  "shiv": "shiv"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "गंगा",
+   "स्वर्ग"
+  ],
+  "n2": [
+   "कपिल",
+   "श्राप"
+  ],
+  "kapil": [
+   "अहंकार"
+  ],
+  "n3": [
+   "भागीरथ",
+   "उद्धार"
+  ],
+  "bhag": [
+   "देवी"
+  ],
+  "n4": [
+   "वेग",
+   "धरती"
+  ],
+  "shiv": [
+   "जटाओं"
+  ],
+  "n5": [
+   "धारण"
+  ],
+  "n6": [
+   "पीछे-पीछे"
+  ],
+  "n7": [
+   "हर हर गंगे"
+  ]
+ },
+ "NEW_CHARS": {
+  "kapil": {
+   "name": "कपिल मुनि",
+   "kind": "m",
+   "beard": "#2a1a10",
+   "jatabun": true,
+   "tilak": true,
+   "mala": true,
+   "skin": "#d89b65",
+   "tunic": "#c85a17",
+   "sash": "#f2c230",
+   "bare": true,
+   "ajina": "#8e5020",
+   "age": 2
+  },
+  "bhagirath": {
+   "name": "भागीरथ",
+   "kind": "m",
+   "crown": true,
+   "skin": "#e0a878",
+   "tunic": "#943015",
+   "sash": "#f2c230",
+   "lower": "#943015",
+   "hem": "#f2c230",
+   "bare": true,
+   "mous": "#140c08"
+  },
+  "sagar_putra": {
+   "name": "सगर पुत्र",
+   "kind": "m",
+   "crown": true,
+   "skin": "#e8b887",
+   "tunic": "#2b547e",
+   "sash": "#d98719",
+   "bare": true
+  },
+  "ganga": {
+   "name": "गंगा देवी",
+   "kind": "f",
+   "big": true,
+   "glow": "gold",
+   "skin": "#f0f8ff",
+   "saree": "#ffffff",
+   "blouse": "#6aa6d8",
+   "border": "#6aa6d8",
+   "crown": true,
+   "jewel": true
+  },
+  "shiv": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "skin": "#9ec8e0",
+   "jatabun": true,
+   "tilak": true,
+   "mala": true,
+   "bare": true,
+   "tunic": "#e8902a",
+   "sash": "#c85a17",
+   "ajina": "#e8902a"
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "स्वर्ग से गंगा",
+   "src": "वाल्मीकि रामायण (बालकाण्ड)",
+   "show": "गंगा देवी दिव्य रूप में स्वर्ग के प्रकाश में चमकती हुई शांत भाव से प्रकट होती हैं",
+   "cast": [
+    {
+     "who": "ganga",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "ashram",
+   "cam": "two",
+   "mood": "sorrow",
+   "chip": "कपिल मुनि का श्राप",
+   "show": "सगर पुत्र कपिल मुनि के सामने भयभीत खड़ा है और मुनि क्रोध में उसे देख रहे हैं",
+   "cast": [
+    {
+     "who": "sagar_putra",
+     "x": 360,
+     "pose": "dukh",
+     "face": "sad",
+     "look": "right"
+    },
+    {
+     "who": "kapil",
+     "x": 840,
+     "pose": "angry",
+     "face": "angry",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "kapil",
+   "bg": "ashram",
+   "cam": "speaker",
+   "mood": "anger",
+   "show": "कपिल मुनि हाथ उठाकर कठोर वाणी में सगर पुत्रों को भस्म होने का श्राप देते हैं",
+   "cast": [
+    {
+     "who": "kapil",
+     "x": 680,
+     "pose": "angry",
+     "face": "stern",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "morning",
+   "cam": "wide",
+   "mood": "none",
+   "chip": "कठिन तपस्या",
+   "show": "भागीरथ वन में हाथ जोड़कर एकाग्र मन से गंगा देवी का ध्यान और तपस्या कर रहे हैं",
+   "cast": [
+    {
+     "who": "bhagirath",
+     "x": 680,
+     "pose": "namaste",
+     "face": "firm",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "bhag",
+   "bg": "morning",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "भागीरथ हाथ जोड़कर विनीत भाव से गंगा देवी से धरती पर आने की प्रार्थना करते हैं",
+   "cast": [
+    {
+     "who": "bhagirath",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "cloudvan",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "गंगा का वेग",
+   "show": "भागीरथ हाथ जोड़कर खड़े हैं और भगवान शिव ध्यान मुद्रा में उनकी पुकार सुनते हैं",
+   "cast": [
+    {
+     "who": "bhagirath",
+     "x": 300,
+     "pose": "namaste",
+     "face": "worry",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 800,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "shiv",
+   "bg": "cloudvan",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "भगवान शिव वरदान की मुद्रा में भागीरथ को गंगा का वेग थामने का आश्वासन देते हैं",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "जटाओं में गंगा",
+   "src": "वाल्मीकि रामायण (बालकाण्ड)",
+   "show": "भगवान शिव गंगा के वेग को शांत करने के लिए अपनी जटाएं खोलकर उसे थामते हैं",
+   "cast": [
+    {
+     "who": "ganga",
+     "x": 300,
+     "pose": "stand",
+     "face": "neutral",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 800,
+     "pose": "raise",
+     "face": "firm",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "river",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "धरती पर गंगा",
+   "show": "भागीरथ आगे-आगे चल रहे हैं और गंगा देवी शांत रूप में उनके पीछे-पीछे धरती पर आ रही हैं",
+   "cast": [
+    {
+     "who": "bhagirath",
+     "x": 420,
+     "to_x": 300,
+     "pose": "walk",
+     "face": "joy",
+     "look": "left"
+    },
+    {
+     "who": "ganga",
+     "x": 920,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n7",
+   "bg": "river",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "पावन गंगा",
+   "show": "भागीरथ हाथ जोड़कर नमन करते हैं और गंगा देवी मंद मुस्कान से जगत को आशीर्वाद देती हैं",
+   "cast": [
+    {
+     "who": "bhagirath",
+     "x": 320,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "ganga",
+     "x": 800,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "river",
+  "tag": "गंगा अवतरण का रहस्य!",
+  "cast": [
+   {
+    "who": "bhagirath",
+    "x": 360,
+    "pose": "namaste",
+    "face": "firm"
+   },
+   {
+    "who": "ganga",
+    "x": 840,
+    "pose": "bless",
+    "face": "smile"
+   }
+  ]
+ }
+}
