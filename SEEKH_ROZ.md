@@ -1,19 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-16
-- Chala: 757,220 views, 794 subs, score 953.7: "Jai hanuman #shorts #trending #viral #public #hanumanji #goviral" | desc: Jai hanuman #shorts #trending #viral #public #h
-- Chala: 1,220,593 views, 1,350 subs, score 904.1: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "0
-- **Sawaal ya aashcharya (Hook):** Shuruaat seedhe ek aisi curious baat ya sawaal se karo jo darshak ke mann mein jigyasa jagaye, jaise: *"हनुमान जी का पुत्र कौन था?"*
-- **Chote shabd aur sankhya (Length):** Title aur pehli line mein 5 se 12 ke beech sankshipt aur asaan shabd rakho taaki padhte hi samajh aa jaye, jaise: *"लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"*
-- **Prachalit shabd (Keywords):** Title mein 'Ram', 'Hanuman', 'Ravan', 'Sita', aur 'Katha' jaise shabdon ka baar-baar upyog karo jisse log turant connect kar sakein, jaise: *"Ram Sita Ravan Katha"*.
-- **Bhav aur maryada (Tone):** Katha ki shuruaat hamesha shraddha aur maryada ke daayre mein karo bina kisi film ya actor ka naam liye, jaise: *"श्रीराम का माता सीता के लिए अटूट प्रेम ❤️"*
-- **Gupt ya ankahe raaz (Mystery):** Shuruaat mein kisi anjaane ya kam suney gaye prasang ka zikr karo jo aam taur par log nahi jaante, jaise: *"रावण अगस्त्य ऋषि का नाम सुनकर क्यों कांप उठा?"*
-- **Shuruaat**: Zameen par rakhi hui choti lohe ki chhalang lagane wali ring pakadta hai.
-- **Mushkil**: Chhote shareer wale vyakti ko pahalwan pakad kar patak deta hai aur uski peeth par chadh jata hai.
-- **Mod**: Pahalwan dwara girane par wo chota vyakti zameen se wahi lohe ki ring uthakar hath mein pehenta hai aur shakti badhti hai.
-- **Appeal**: 'Jai hanuman' likha gaya hai.
-
 ## 2026-12-17
 - Chala: 4,438,438 views, 1,110 subs, score 3998.6: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein speaker "kya Sri Lanka
 - Chala: 1,008,043 views, 1,010 subs, score 998.1: "Jai hanuman #shorts #trending #viral #public #hanumanji #goviral" | pehli line: "Is video ke pehle 3 second mein ek l
@@ -63,3 +50,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Granth ya itihaas ke shabdo ko baar-baar dohrayein jaise 'Ramayan', 'Valmiki', 'Hanuman', aur 'Lanka'.
 - Shuruat mein hi kisi anka (jaise: "14 saal") ya gehre rahasya (jaise: "rahasyamayi janm katha") ka zikr karein.
 - Bina kisi badlav ke granth ki sachhi ghatna ko hi seedha aur saral roop mein shuru karein (jaise: "lakshman ki patni Urmila 14 saal kyon soi?").
+
+## 2026-12-23
+- Chala: 4,732,509 views, 1,160 subs, score 4079.7: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Pehle 3 second mein speaker poochhta hai "Kya Sri Lan
+- Chala: 4,713,710 views, 2,850 subs, score 1653.9: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Video ki shuruat mein ek lad
+- Shuruat mein seedha ek chaukane wala ya anokha sawaal poochhein taaki darshak ruk jaaye, jaise: "Kya Sri Lanka Ravan ki Lanka nahi hai?"
+- Title ya pehli line mein 8 se 15 shabdo ka prayog karein taaki poora dhyan vishay par rahe, jaise: "हनुमान जी का पुत्र कौन था?"
+- Title aur pehli line mein 'Ram', 'Hanuman', aur 'Ravan' jaise mukhya shabdo ka baar-baar upyog karein, jaise: "Hanuman ji ke hath se laddu chhut Gaya".
+- Vidhi ya ghatna ka ek chhota sa raaz ya ansujhi baat shuru mein hi bata dein, jaise: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"
+- Darshako ke man mein jigyasa jagane ke liye 'kya aap jaante hain' ya 'kaise' jaise shabdo se shuru karein, jaise: "प्रभु श्रीराम तक कैसे पहुँची हनुमान जी की गदा?"
