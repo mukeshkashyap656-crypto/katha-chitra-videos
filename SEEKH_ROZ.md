@@ -1,11 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-17
-- Chala: 4,438,438 views, 1,110 subs, score 3998.6: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak ke video mein speaker "kya Sri Lanka
-- Chala: 1,008,043 views, 1,010 subs, score 998.1: "Jai hanuman #shorts #trending #viral #public #hanumanji #goviral" | pehli line: "Is video ke pehle 3 second mein ek l
-- Title ya pehli line mein seedha anjaan ya chaukane wala sawaal rakhein (jaise: "kya Sri Lanka Ravan ki Lanka nahi hai?" ya "हनुमान जी का पुत्र कौन था?"); shuruat mein 4 se 8 shabd rakhein aur "kya", "kaun", "kya aap jant
-
 ## 2026-12-18
 - Chala: 4,460,514 views, 1,120 subs, score 3982.6: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak, speaker bolta hai: "kya sri lanka r
 - Chala: 1,158,874 views, 1,140 subs, score 1016.6: "Jai hanuman #shorts #trending #viral #public #hanumanji #goviral" | pehli line: "video ke 0:00 se 0:03 tak screen pa
@@ -59,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Title aur pehli line mein 'Ram', 'Hanuman', aur 'Ravan' jaise mukhya shabdo ka baar-baar upyog karein, jaise: "Hanuman ji ke hath se laddu chhut Gaya".
 - Vidhi ya ghatna ka ek chhota sa raaz ya ansujhi baat shuru mein hi bata dein, jaise: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?"
 - Darshako ke man mein jigyasa jagane ke liye 'kya aap jaante hain' ya 'kaise' jaise shabdo se shuru karein, jaise: "प्रभु श्रीराम तक कैसे पहुँची हनुमान जी की गदा?"
+
+## 2026-12-24
+- Chala: 4,742,986 views, 1,170 subs, score 4053.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | desc: Is Sri Lanka not the real Ravan's Lanka?
+- Chala: 4,716,849 views, 3,200 subs, score 1474.0: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Is video mein Hanuman ji ki 
+- **Sawaal se shuruwat:** Pehli line mein seedha "Kya aap jaante hain" ya "Kyu/Kaise" wala prashn poochhein (Ex: "Did you know that Hanumanji also wrote Ramayan?").
+- **Ghatna ke baad ka raaz:** Kathanak ke kisi pramukh mod ke baad kya hua, us rahasya se hook banayein (Ex: "What Happened to Mandodari After Ravan Died?").
+- **Shabd sankhya ki seema:** Hook ya title ko hamesha 6 se 10 shabdon ke beech chhota aur spasht rakhein taaki 2 second mein samajh aaye (Ex: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?").
+- **Bar-bar aane wale trigger shabd:** Title aur pehli line mein "Kyu", "Kaise", "Rahasya", "Katha" aur "Valmiki Ramayana" jaise shabdon ka istemaal karein (Ex: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा").
+- **Pramanik chaunkane wala tathya:** Shastra ke kisi satya aur an-sune prashn se darshako ko chaunkayein (Ex: "Did Lord Rama Eat Meat? What Valmiki Ramayana Say").
