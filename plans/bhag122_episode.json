@@ -1,0 +1,446 @@
+{
+ "NAME": "Katha122_Markandeya_Shiv_Puran",
+ "COVER_NAME": "Katha122_Cover",
+ "BHAG": 122,
+ "VERSION": 1,
+ "TAG": "शिव पुराण",
+ "QUESTION": "यमराज भी क्यों हार गए?",
+ "LINES": {
+  "n1": [
+   "काल के देवता यमराज को शिवजी ने क्यों रोक दिया?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "बालक मार्कंडेय की आयु बहुत कम थी, पर वे भगवान शिव के अनन्य भक्त थे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "m1": [
+   "हे देवाधिदेव महादेव! मेरे प्राण सदा आपके ही चरणों में समर्पित हैं।",
+   "+4%",
+   "+10Hz"
+  ],
+  "n3": [
+   "जब मार्कंडेय का अंतिम समय आया, तो यमराज के दूत उन्हें लेने पहुँचे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n4": [
+   "मृत्यु के भय से बालक मार्कंडेय दौड़कर पावन शिवलिंग से लिपट गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "yam": [
+   "संसार का कोई भी प्राणी काल के इस पाश से बच नहीं सकता!",
+   "-10%",
+   "-30Hz"
+  ],
+  "n5": [
+   "यमराज का पाश जैसे ही मार्कंडेय और शिवलिंग पर पड़ा, स्वयं शिव प्रकट हो गए!",
+   "+0%",
+   "+0Hz"
+  ],
+  "shiv1": [
+   "ठहरो यमराज! मेरे अनन्य भक्त पर प्रहार करने का साहस मत करो।",
+   "-15%",
+   "-25Hz"
+  ],
+  "n6": [
+   "महाकाल के रौद्र रूप को देखकर यमराज वहीं थम गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "shiv2": [
+   "मार्कंडेय, तुम्हारी अनन्य भक्ति से मैं अत्यंत प्रसन्न हूँ। तुम सदा अमर रहोगे।",
+   "-15%",
+   "-25Hz"
+  ],
+  "n7": [
+   "कमेंट में लिखिए: हर हर महादेव!",
+   "+0%",
+   "+0Hz"
+  ],
+  "n8": [
+   "कथा चित्र को सब्सक्राइब करना न भूलें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "m1": "markandeya",
+  "yam": "yamraj",
+  "shiv1": "shiv",
+  "shiv2": "shiv"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "यमराज",
+   "शिवजी"
+  ],
+  "n2": [
+   "मार्कंडेय",
+   "भक्त"
+  ],
+  "m1": [
+   "महादेव",
+   "चरणों"
+  ],
+  "n3": [
+   "अंतिम समय",
+   "दूत"
+  ],
+  "n4": [
+   "शिवलिंग",
+   "लिपट"
+  ],
+  "yam": [
+   "काल",
+   "पाश"
+  ],
+  "n5": [
+   "शिव प्रकट"
+  ],
+  "shiv1": [
+   "ठहरो",
+   "भक्त"
+  ],
+  "n6": [
+   "महाकाल",
+   "रौद्र"
+  ],
+  "shiv2": [
+   "अमर रहोगे"
+  ],
+  "n7": [
+   "हर हर महादेव"
+  ],
+  "n8": [
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "markandeya": {
+   "name": "मार्कंडेय",
+   "kind": "m",
+   "child": true,
+   "skin": "#e8b887",
+   "hair": "#2a1a10",
+   "jatabun": true,
+   "tilak": true,
+   "bare": true,
+   "tunic": "#e8902a",
+   "sash": "#f6f0e2",
+   "upper": "#f6f0e2",
+   "lower": "#e8902a",
+   "hem": "#f2c230",
+   "skirt": 1.3
+  },
+  "yamdoot": {
+   "name": "यमदूत",
+   "kind": "m",
+   "big": true,
+   "glow": "dark",
+   "skin": "#2a3038",
+   "hair": "#101010",
+   "mous": "#101010",
+   "tunic": "#2c1c1c",
+   "sash": "#8e1b1b",
+   "upper": "#2c1c1c",
+   "lower": "#2c1c1c",
+   "hem": "#8e1b1b",
+   "skirt": 1.4
+  },
+  "yamraj": {
+   "name": "यमराज",
+   "kind": "m",
+   "big": true,
+   "glow": "dark",
+   "crown": true,
+   "jewel": true,
+   "mous": "#140c08",
+   "skin": "#3a4a58",
+   "hair": "#140c08",
+   "tunic": "#1c242c",
+   "sash": "#8e1b1b",
+   "upper": "#1c242c",
+   "lower": "#1c242c",
+   "hem": "#8e1b1b",
+   "skirt": 1.5
+  },
+  "shiv": {
+   "name": "भगवान शिव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "jatabun": true,
+   "tilak": true,
+   "skin": "#c8dce8",
+   "hair": "#140c08",
+   "bare": true,
+   "tunic": "#d9822b",
+   "sash": "#f6f0e2",
+   "upper": "#d9822b",
+   "lower": "#d9822b",
+   "hem": "#f2c230",
+   "skirt": 1.5
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "src": "शिव पुराण",
+   "chip": "काल और महाकाल",
+   "show": "Yamaraj krodhit mudra mein khade hain aur piche divya aakash mein ghanaghor aabha hai",
+   "cast": [
+    {
+     "who": "yamraj",
+     "x": 680,
+     "pose": "point",
+     "face": "stern",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "ashram",
+   "cam": "speaker",
+   "show": "Balak Markandeya shaant bhaav se Shiv aaraadhna mein leen khade hain",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "m1",
+   "bg": "ashram",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "Markandeya haath jodkar bhaktibhav se prarthana kar rahe hain",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 680,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "ashram",
+   "cam": "two",
+   "mood": "fear",
+   "show": "Yamdoot ka aashram mein pravesh, Markandeya chintit aur aashcharyachakit",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 340,
+     "pose": "stand",
+     "face": "worry",
+     "look": "right"
+    },
+    {
+     "who": "yamdoot",
+     "x": 820,
+     "pose": "angry",
+     "face": "stern",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "ashram",
+   "cam": "speaker",
+   "mood": "fear",
+   "show": "Markandeya dar kar pranaam aur samarpan ki mudra mein jhukte hain",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 680,
+     "pose": "bow",
+     "face": "sad",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "yam",
+   "bg": "ashram",
+   "cam": "two",
+   "mood": "anger",
+   "chip": "यमराज का पाश",
+   "show": "Yamraj gusse mein aate hain aur aage badhkar Markandeya par nigaah daalte hain",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 340,
+     "pose": "dukh",
+     "face": "worry",
+     "look": "right"
+    },
+    {
+     "who": "yamraj",
+     "x": 820,
+     "pose": "point",
+     "face": "angry",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "divine",
+   "cam": "two",
+   "mood": "wonder",
+   "src": "शिव पुराण",
+   "chip": "महाकाल का प्राकट्य",
+   "show": "Sunehre divya prakash mein Bhagwan Shiv prakat hote hain, Yamraj hairan",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 460,
+     "pose": "stand",
+     "face": "firm",
+     "look": "right"
+    },
+    {
+     "who": "yamraj",
+     "x": 940,
+     "pose": "stand",
+     "face": "shock",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "shiv1",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "anger",
+   "show": "Bhagwan Shiv gusse aur dhridhta ke saath Yamraj ko rokne ka aadesh dete hain",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 680,
+     "pose": "point",
+     "face": "firm",
+     "look": "right"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "divine",
+   "cam": "wide",
+   "show": "Yamraj nirmal hokar pranam mudra mein aate hain aur Shivji beech mein khade hain",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 260,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 620,
+     "pose": "stand",
+     "face": "smile",
+     "look": "left"
+    },
+    {
+     "who": "yamraj",
+     "x": 1020,
+     "pose": "bow",
+     "face": "neutral",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "shiv2",
+   "bg": "divine",
+   "cam": "two",
+   "mood": "joy",
+   "show": "Bhagwan Shiv Markandeya ko aashirvaad dete hain aur Markandeya pranaam karte hain",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 340,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "right"
+    },
+    {
+     "who": "shiv",
+     "x": 820,
+     "pose": "bless",
+     "face": "smile",
+     "look": "left"
+    }
+   ]
+  },
+  {
+   "line": "n7",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "joy",
+   "chip": "हर हर महादेव",
+   "show": "Bhagwan Shiv divya aashirvaad mudra mein muskurate hue",
+   "cast": [
+    {
+     "who": "shiv",
+     "x": 680,
+     "pose": "bless",
+     "face": "smile",
+     "look": "front"
+    }
+   ]
+  },
+  {
+   "line": "n8",
+   "bg": "ashram",
+   "cam": "speaker",
+   "show": "Markandeya anandit hokar dono haath jodkar pranam karte hain",
+   "cast": [
+    {
+     "who": "markandeya",
+     "x": 680,
+     "pose": "namaste",
+     "face": "joy",
+     "look": "front"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "divine",
+  "tag": "महाकाल और यमराज!",
+  "cast": [
+   {
+    "who": "shiv",
+    "x": 460,
+    "pose": "point",
+    "face": "firm"
+   },
+   {
+    "who": "yamraj",
+    "x": 920,
+    "pose": "stand",
+    "face": "shock"
+   }
+  ]
+ }
+}
