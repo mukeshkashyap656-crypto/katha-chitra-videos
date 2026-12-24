@@ -133,3 +133,4 @@ Ek doosre creator ki "Direct, don't describe" video ke chune hue frames se sirf 
 6. Jhatka nahi: roshni, chamak ya badlaav ek frame mein achanak na aaye; kai frame mein bane aur utre.
 Dhyan: 4 aur 5 engine mein na ban sakein to pehle chhote test mein jaancho; na ban paaye to "ho gaya" mat likho.
 ## Nayi seekh (26 Nov 2026 ke baad; AI ko yahi hissa jaata hai)
+- NEW_CHARS mein jatabun boolean (true) nahi, baalon ka rang (hex string jaise "#2a1a10") hona chahiye varna set_source_rgb crash karta hai.
