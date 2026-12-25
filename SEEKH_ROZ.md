@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-18
-- Chala: 4,460,514 views, 1,120 subs, score 3982.6: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "0:00 se 0:03 tak, speaker bolta hai: "kya sri lanka r
-- Chala: 1,158,874 views, 1,140 subs, score 1016.6: "Jai hanuman #shorts #trending #viral #public #hanumanji #goviral" | pehli line: "video ke 0:00 se 0:03 tak screen pa
-- **Sawaal se shuruwat:** Shuru mein direct ek aisa chintan-sawaal rakho jo darshak ko turant sochne par majboor karde; jaise "kya sri lanka ravan ki lanka nahi hai?".
-- **Ankda ya sankhya ka prayog:** Title ya pehli line mein specific sankhya (jaise 14 saal) jodh kar curiosity paida karo; jaise "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?".
-- **Raaz ya rahasyamayi shabd:** Katha ke ankahe ya chhupe hue sach ko samne lane ke liye 'rahasya' ya 'mystery' jaise shabdo ka istemal karo; jaise "मकरध्वज की रहस्यमयी जन्म कथा".
-- **Shabdo ki sankhya aur punravriti:** Pehli line ya title hamesha 5 se 12 shabdo ke beech rakho jisme 'Ram', 'Hanuman', aur 'Ramayana' jaise mukhya shabd baar-baar aate hain.
-- **Chونکane wali aur suchak baatein:** Aisi aashcharyajanak ya anjaani baat se shuru karo jo aam taur par sabko pata na ho; jaise "Did you know that Hanumanji also wrote Ramayan".
-
 ## 2026-12-19
 - Chala: 4,537,835 views, 1,130 subs, score 4015.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: ""Kya Sri Lanka Ravan ki Lanka nahi hai?" Yeh bolta au
 - Chala: 1,220,889 views, 1,350 subs, score 904.4: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "V
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - **Shabd sankhya ki seema:** Hook ya title ko hamesha 6 se 10 shabdon ke beech chhota aur spasht rakhein taaki 2 second mein samajh aaye (Ex: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?").
 - **Bar-bar aane wale trigger shabd:** Title aur pehli line mein "Kyu", "Kaise", "Rahasya", "Katha" aur "Valmiki Ramayana" jaise shabdon ka istemaal karein (Ex: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा").
 - **Pramanik chaunkane wala tathya:** Shastra ke kisi satya aur an-sune prashn se darshako ko chaunkayein (Ex: "Did Lord Rama Eat Meat? What Valmiki Ramayana Say").
+
+## 2026-12-25
+- Chala: 4,754,033 views, 1,170 subs, score 4063.3: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "video ke shuru mein speaker poochhta hai ki kya Sri L
+- Chala: 4,718,485 views, 3,260 subs, score 1447.4: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Hanumanji laddu khate hue gi
+- Sawaal ya raaz se shuru karein jaise "Kya aap jaante hain..." ya "Where is..." taaki pehle hi 8 se 12 shabdon mein dhyan kheench sakein.
+- Title aur pehli line mein 'Ram', 'Hanuman', aur 'Ravan jaise mukhya shabdon ka baar-baar istemaal karein taaki vishay turant samajh aaye.
+- Anmol ya kam suni gayi kathaon ka zikr karein jaise "Hanuman ji ka putra kaun tha?" taaki darshkon ki jigyasa bani rahe.
+- Seedhe aur sachhe prasang rakhein bina kisi badlav ke, jaise Valmiki Ramayan ke sandarbh ya sthaan ki satya 10 se 15 shabdon mein batana.
+- Chaukane wale ya vichar-uttejak sawaal poochein jaise "Kya Ravan ki Lanka wahi hai?" jo lagbhag 10 shabdon mein naye sanket de.

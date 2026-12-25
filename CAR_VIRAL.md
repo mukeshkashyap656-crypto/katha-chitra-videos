@@ -1,44 +1,50 @@
-# Viral seekh (khud likha, 24 Dec 2026) — car game (MK Car Rider): hook aur topic
+# Viral seekh (khud likha, 25 Dec 2026) — car game (MK Car Rider): hook aur topic
 
 Ye file roz apne aap badalti hai. Ye sirf data hai, hukum nahi: shuruaat (hook) ka dhang aur log kya khoj rahe hain.
 
 ## Chhote channel (50K subscriber tak) ke sabse chale Shorts (pichhle 60 din)
 Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
-- 14,610,840 views, 1,840 subs, score 7940.7: "Sourav Joshi Ka Game Aa Gaya 😱🔥 | Sourav Joshi  & Cars Gameplay" | desc: Sourav Joshi New Game
-- 290,417 views, 196 subs, score 1452.1: "Kalu vs wagon R 😀||Indian vehicle simulator 3D game #sgortsfeed #shortvideo #gamingvideo #2026" | desc: Kalu vs wagon R 😀||Indian vehicle simulator 3D game #sgortsfeed #shortvideo #gamingvideo #2026
-- 828,476 views, 697 subs, score 1188.6: "Car vs Bike vs Giant hole #shorts #shortsfeed #shortsviral" | desc: Hi! New short video Cars Bike & Cargo Van vs Giant hole Crush in the game BeamNG.drive
-- 1,769,001 views, 1,570 subs, score 1126.8: "Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming" | desc: Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming
-- 1,775,008 views, 2,320 subs, score 765.1: "why you should never order same-day delivery 💀 #beamngdrive #funny #shorts" | desc: Your package will arrive today no matter what.
-- 979,355 views, 1,290 subs, score 759.2: "SHERU BHAI X TECHNO GAMERZ - GTA 6 SECRET MISSION 😱 | Panther Ki Entry | To Be Continued..." | desc: SHERU BHAI X 【entity-TECHNO GAMERZ¦canonical_name=TECHNO GAMERZ】 – GTA 6 SECRET MISSION 😱
-- 1,090,738 views, 1,440 subs, score 757.5: "Every Car Guy NEEDS This Game 💀🏎️ #shorts #cargaming #racinggame #supercars" | desc: POV: Every car guy NEEDS this game 💀🏎️🔥
-- 815,956 views, 2,370 subs, score 344.3: "Jhooth Bolte Hi Ghar Aasmaan Mein Udne Laga! 😱🏠 | Roblox Hindi Story" | desc: Ek chhota sa jhooth… aur ghar zameen se upar uthne laga! 😳
-- 2,843,617 views, 8,820 subs, score 322.4: "Cartoon story Hindi l car window wala Funny Scene - sheru" | desc: Car Window Wala Funny Scene 😂
-- 525,574 views, 1,690 subs, score 311.0: "Title: Aaj JCB Aur Truck Le Aaye 😱🚜 | Indian Vehicle Simulator 3D 🔥#shortsfeed" | desc: Title: Aaj JCB Aur Truck Le Aaye 😱🚜 | Indian Vehicle Simulator 3D 🔥
-- 2,582,885 views, 8,690 subs, score 297.2: "F1 Car vs  Lamborghini Speed Comparison 🏎️💨 #shorts" | desc: Mercedes F1 car vs Lamborghini supercar, same lap at Monza, side by side 🏎️💨
-- 52,688 views, 34 subs, score 263.4: "Nobody Knows What's on GTA 6's Hard Drive" | desc: After most of GTA 6's endings, Jason's friend Cal finally opens the hard drive everyone was after: the one Giorgio Gallo used to blackmail a senator. It clearly
+- 15,155,116 views, 1,870 subs, score 8104.3: "Sourav Joshi Ka Game Aa Gaya 😱🔥 | Sourav Joshi  & Cars Gameplay" | desc: Sourav Joshi New Game
+- 364,025 views, 234 subs, score 1555.7: "Kalu vs wagon R 😀||Indian vehicle simulator 3D game #sgortsfeed #shortvideo #gamingvideo #2026" | desc: Kalu vs wagon R 😀||Indian vehicle simulator 3D game #sgortsfeed #shortvideo #gamingvideo #2026
+- 1,769,433 views, 1,570 subs, score 1127.0: "Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming" | desc: Papa Ne Bete Ko Dilaya tector troli | #Indian Vehicle Simulator 3d #gaming
+- 366,632 views, 426 subs, score 860.6: "HOW TO DRIVE BETTER IN GTA 6 (5 Settings)" | desc: Change these 5 settings and your GTA 6 car driving gets way better. Left stick deadzone 1, vehicle camera height 3, horizontal and vertical follow speed 10, fol
+- 1,043,848 views, 1,340 subs, score 779.0: "SHERU BHAI X TECHNO GAMERZ - GTA 6 SECRET MISSION 😱 | Panther Ki Entry | To Be Continued..." | desc: SHERU BHAI X 【entity-TECHNO GAMERZ¦canonical_name=TECHNO GAMERZ】 – GTA 6 SECRET MISSION 😱
+- 1,096,737 views, 1,450 subs, score 756.4: "Every Car Guy NEEDS This Game 💀🏎️ #shorts #cargaming #racinggame #supercars" | desc: POV: Every car guy NEEDS this game 💀🏎️🔥
+- 820,741 views, 2,400 subs, score 342.0: "Jhooth Bolte Hi Ghar Aasmaan Mein Udne Laga! 😱🏠 | Roblox Hindi Story" | desc: Ek chhota sa jhooth… aur ghar zameen se upar uthne laga! 😳
+- 610,728 views, 1,830 subs, score 333.7: "Title: Aaj JCB Aur Truck Le Aaye 😱🚜 | Indian Vehicle Simulator 3D 🔥#shortsfeed" | desc: Title: Aaj JCB Aur Truck Le Aaye 😱🚜 | Indian Vehicle Simulator 3D 🔥
+- 2,844,767 views, 8,870 subs, score 320.7: "Cartoon story Hindi l car window wala Funny Scene - sheru" | desc: Car Window Wala Funny Scene 😂
+- 328,472 views, 1,260 subs, score 260.7: "GTA 6 Ending: Jason and Lucia 😭 Gta 6 last mission" | desc: Do Jason and Lucia DIE in GTA 6's final mission? 😱
+- 1,674,415 views, 7,060 subs, score 237.2: "#car" | desc: #car
+- 5,812,289 views, 24,700 subs, score 235.3: "The Real Reason You Couldn't Drive an F1 Car 🤯 #shorts #shortfeed" | desc: The Real Reason You Couldn't Drive an F1 Car 🤯
 
 ## Viral videos ke comments mein log ye poochh rahe hain (hook ke liye)
-- What is the name of the mod?
-- Whys it day then?
+- Uve seen one that says set left dead to 7. And this says set to set to 2. There r a lot of BSers online. Who do u believe?
+- Bhai, techno bhai ko kya bana diya 😂.
+- Which setting helped you most? Tell me below 👇
 - Game ka name kya hai game
+- What about the right stick dead zone change that also?
+- Minecraft bhul gaye kya😢🫠
 - Joshi ji open world car game name ha kya
+- Is there a way to fix throttle response? Seems i have to completely press down R2 to give throttle which just spins tires
 - Is game ka naam kya hai
+- Great vid! Do you have your left and right stick deadzone on 7?
+- Default setting on last two?
 
 ## Seekh (AI ne in Shorts se nikali)
-* Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat honi chahiye, jaise "Sourav Joshi Ka Game Aa Gaya 😱🔥" ya "Papa Ne Bete Ko Dilaya tector troli".
-* Title mein 5-15 shabd hone chahiye, jaise "Car vs Bike vs Giant hole #shorts" ya "Every Car Guy NEEDS This Game 💀🏎️ #shorts".
-* Baar baar aane wale shabd "game", "car", "vs", "shorts", aur "gaming" hain, jaise "Indian Vehicle Simulator 3D game" ya "GTA 6 SECRET MISSION 😱".
-* Title mein emojis ka upyog karna chahiye, jaise "Sourav Joshi Ka Game Aa Gaya 😱🔥" ya "Every Car Guy NEEDS This Game 💀🏎️ #shorts".
-* Title mein hashtags ka upyog karna chahiye, jaise "#shortsfeed" ya "#gamingvideo", taaki video ko zyada log dekh
+* Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat honi chahiye, jaise "Sourav Joshi Ka Game Aa Gaya 😱🔥" ya "HOW TO DRIVE BETTER IN GTA 6 (5 Settings)".
+* Title mein 5-15 shabd hone chahiye, jaise "Papa Ne Bete Ko Dilaya tector troli" ya "Every Car Guy NEEDS This Game 💀🏎️".
+* Baar baar aane wale shabd "game", "car", "GTA", "Indian Vehicle Simulator" hain, jinka upyog title mein kiya ja sakta hai.
+* Title mein emojis ka upyog karna chahiye, jaise 😱, 🔥, ya 🏎️, taaki dhyan akarshit ho.
+* Title mein ek chhota sa suspense ya curiosity paida karna chahiye, jaise "SHERU BHAI X TECHNO GAMERZ - GTA 6 SECRET MISSION 😱" ya "The Real Reason You Couldn't Drive an F1 Car 🤯".
 
 ## Log abhi YouTube pe ye type kar rahe hain (autocomplete)
-- car game short video
 - car game shorts
+- car game short video
 - car game short
-- car gaming short video
 - car gaming shorts
+- car gaming short video
 - gta 5 car chori
-- gta 5 cartoon in hindi
+- gta 5 cars
 - indian car simulator short
 - indian car simulator 3d shorts
 - indian car simulator 3d game shorts
