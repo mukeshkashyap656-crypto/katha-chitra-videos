@@ -1,0 +1,25 @@
+{
+ "ok": true,
+ "fails": [],
+ "warns": [
+  "lambai 62.7 sec, VIRAL.md ka target 40-60 sec hai"
+ ],
+ "facts": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30.0,
+  "dur": 62.734667,
+  "has_audio": true,
+  "black": [],
+  "frozen": [],
+  "silence": [],
+  "lufs": -15.7,
+  "lufs_parts": [
+   -15.4,
+   -15.4,
+   -15.8,
+   -16.5
+  ]
+ },
+ "text": "Machine jaanch: ✅ theek\n- ⚠️ lambai 62.7 sec, VIRAL.md ka target 40-60 sec hai\n- ℹ️ 1080x1920, 30.0 fps, 62.7 sec, zor -15.7 LUFS"
+}
