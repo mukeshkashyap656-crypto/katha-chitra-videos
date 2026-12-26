@@ -1,26 +1,24 @@
-# Viral seekh (khud likha, 25 Dec 2026) — mobile gaming (MK Gaming): hook aur topic
+# Viral seekh (khud likha, 26 Dec 2026) — mobile gaming (MK Gaming): hook aur topic
 
 Ye file roz apne aap badalti hai. Ye sirf data hai, hukum nahi: shuruaat (hook) ka dhang aur log kya khoj rahe hain.
 
 ## Chhote channel (50K subscriber tak) ke sabse chale Shorts (pichhle 60 din)
 Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
-- 41,228,049 views, 10,200 subs, score 4042.0: "sheru bhai ka game New update 😱 ☠️💸 #shorts" | desc: Welcome to Sheru Bhai's amazing gaming world! 🦁🔥
-- 7,977,002 views, 2,490 subs, score 3203.6: "GTA 6 Wins Best Score & Music Awards! 🏆 #gta #gameawards" | desc: GTA 6 takes home the Best Score & Music award at The Game Awards 2026! Another huge win for Rockstar Games and the incredible music of Grand Theft Auto VI!
-- 3,406,654 views, 2,230 subs, score 1527.6: "Sheru Bhai Life Simulator Game New Update Viral Game" | desc: Sheru Bhai Life Simulator Game New Update Viral Game
-- 1,822,408 views, 1,660 subs, score 1097.8: "#pubg #freefire #funny #bgmi #unfrez #automobil #bollywood #hindi #gaming #duet"
-- 1,096,737 views, 1,450 subs, score 756.4: "Every Car Guy NEEDS This Game 💀🏎️ #shorts #cargaming #racinggame #supercars" | desc: POV: Every car guy NEEDS this game 💀🏎️🔥
-- 980,516 views, 1,320 subs, score 742.8: "Hindi Horror Story |bhoot wala |bhoot walaXcartoon |bhutiya cartoon |Horror cartoon storyHindi" | desc: Hindi Horror Story | bhoot wala |
-- 11,714,659 views, 18,700 subs, score 626.5: "GTA 6 Lucia Hates Getting Typecast!" | desc: Manni L Perez who plays Lucia Caminos in GTA 6 talks about how she always gets typecast into a specific role.
-- 7,449,664 views, 13,000 subs, score 573.1: "Sheru Bhai Ki College Mein Badmashi 😂 | Haryanvi Comedy #shorts" | desc: Title: Sheru Bhai Ki College Mein Badmashi 😂 | Haryanvi Comedy #shorts
-- 5,536,879 views, 13,500 subs, score 410.1: "SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai #ai" | desc: SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai 
-- 3,190,127 views, 10,000 subs, score 319.0: "SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai" | desc: SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai
-- 768,506 views, 2,740 subs, score 280.5: "AJJUBHAI PLAY GTA VI HINDI DUBBED 💀 #gta6 #gaming #ajjubhaiX #totalgaming #shorts" | desc: AJJUBHAI PLAY GTA VI HINDI DUBBED
-- 250,603 views, 952 subs, score 263.2: "BGMI AIR FOR 2GB RAM [NO LAG] #bgmishorts #pubgflash #trendingshorts" | desc: Welcome to my channel! ❤️🎮
+- 42,261,126 views, 10,400 subs, score 4063.6: "sheru bhai ka game New update 😱 ☠️💸 #shorts" | desc: Welcome to Sheru Bhai's amazing gaming world! 🦁🔥
+- 4,322,267 views, 2,740 subs, score 1577.5: "Sheru Bhai Life Simulator Game New Update Viral Game" | desc: Sheru Bhai Life Simulator Game New Update Viral Game
+- 15,785,496 views, 10,800 subs, score 1461.6: "Get STRONGER FAST in GTA 6! (Secret Workout)" | desc: Want to make Jason way TOUGHER in GTA 6? 💪 This secret workout routine builds his stats fast, and most players have no idea it exists
+- 1,103,829 views, 1,450 subs, score 761.3: "Every Car Guy NEEDS This Game 💀🏎️ #shorts #cargaming #racinggame #supercars" | desc: POV: Every car guy NEEDS this game 💀🏎️🔥
+- 11,786,251 views, 18,900 subs, score 623.6: "GTA 6 Lucia Hates Getting Typecast!" | desc: Manni L Perez who plays Lucia Caminos in GTA 6 talks about how she always gets typecast into a specific role.
+- 8,119,259 views, 14,200 subs, score 571.8: "Sheru Bhai Ki College Mein Badmashi 😂 | Haryanvi Comedy #shorts" | desc: Title: Sheru Bhai Ki College Mein Badmashi 😂 | Haryanvi Comedy #shorts
+- 6,428,798 views, 14,400 subs, score 446.4: "SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai #ai" | desc: SHERU BHAI KI ASLI POWER 😈💸 #freefire #SheruBhai 
+- 834,918 views, 2,810 subs, score 297.1: "AJJUBHAI PLAY GTA VI HINDI DUBBED 💀 #gta6 #gaming #ajjubhaiX #totalgaming #shorts" | desc: AJJUBHAI PLAY GTA VI HINDI DUBBED
+- 251,989 views, 953 subs, score 264.4: "BGMI AIR FOR 2GB RAM [NO LAG] #bgmishorts #pubgflash #trendingshorts" | desc: Welcome to my channel! ❤️🎮
+- 3,682,568 views, 14,400 subs, score 255.7: "🔥 FREE FIRE DAY SPECIAL 📈 | EPIC GAMEPLAY & INSANE CLUTCHES 😱 | LONG VIDEO #freefire #shorts #video" | desc: 🔥 FREE FIRE DAY SPECIAL 📈 | EPIC GAMEPLAY & INSANE CLUTCHES 😱 | LONG VIDEO #freefire #ka #shorts #video 
+- 4,162,132 views, 16,300 subs, score 255.3: "Emotional 😭 Franklin And Jack Video  | Indian Bike Driving 3D #shorts #gaming #shortsfeed #viral" | desc: Emotional 😭 Franklin And Jack Video  | Indian Bike Driving 3D #shorts #gaming #shortsfeed #viral
+- 551,926 views, 2,280 subs, score 242.1: "GAMER FLEET HOUSE ADDED 🤯 IN SOURAV JOSHI GAME ‎⁨@souravjvlogs⁩  #shorts #souravjoshivlogs" | desc: GAMER FLEET HOUSE ADDED 🤯 IN SOURAV JOSHI GAME ‎⁨@souravjvlogs⁩  #shorts #souravjoshivlogs 
 
 ## Viral videos ke comments mein log ye poochh rahe hain (hook ke liye)
-- Well deserved?
-- Was that doja cat?😂
-- Who won dad? We all won son, we all won.
+- : Do you have GTA 6 ? : No : Did you watch it fully? : Yes
 - Hay sheru bhai main aapka friend hun kya tum mujhse Milana chahte ho
 - Ye game se earning hota h kya?
 - Bhai names kya hey game ka
@@ -30,11 +28,11 @@ Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
 - Game ka kya name hai bro
 
 ## Seekh (AI ne in Shorts se nikali)
-* Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat ka istemal karo, jaise "Sheru bhai ka game New update 😱" ya "GTA 6 Wins Best Score & Music Awards! 🏆".
-* Title mein 5-15 shabd ka istemal karo, jaise "Sheru Bhai Life Simulator Game New Update Viral Game" ya "Every Car Guy NEEDS This Game 💀🏎️".
-* Baar baar aane wale shabd jaise "Sheru Bhai", "GTA", "Game", "Update", aur "Viral" ka istemal karo.
-* Emojis ka istemal karo, jaise 😱, ☠️, 💸, ya 🏎️, taaki title aakarshak lagay.
-* Title mein ek specific game, character, ya topic ka naam shamil karo, jaise "GTA 6" ya "Sheru Bhai".
+* Shuruaat mein ek sawaal, ankda, raaz, ya chaunkane wali baat honi chahiye, jaise "Sheru bhai ka game New update 😱" ya "Get STRONGER FAST in GTA 6!".
+* Title mein 5-15 shabd hone chahiye, jaise "Sheru Bhai Life Simulator Game New Update Viral Game" ya "Every Car Guy NEEDS This Game 💀🏎️".
+* Baar-baar aane wale shabd hain "Sheru Bhai", "GTA", "Game", "New Update", aur "Viral", jo darshakon ko aakarshit karte hain.
+* Emojis ka upyog karna chahiye, jaise 😱, ☠️, 💸, ya 🔥, jo title ko attractive banate hain.
+* Title mein ek specific game ya character ka naam hona chahiye, jaise "GTA 6" ya "Sheru Bhai", jo darshakon ko samjhne mein madad karta hai ki video kis bare mein hai.
 
 ## Log abhi YouTube pe ye type kar rahe hain (autocomplete)
 - free fire shorts hindi
