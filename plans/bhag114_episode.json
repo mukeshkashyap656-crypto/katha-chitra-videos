@@ -1,0 +1,362 @@
+{
+ "NAME": "Katha114_Ekalavya_ka_Angootha",
+ "COVER_NAME": "Katha114_Cover",
+ "BHAG": 114,
+ "VERSION": 1,
+ "TAG": "महाभारत",
+ "STYLE": "full",
+ "QUESTION": "एकलव्य ने अंगूठा क्यों काटा?",
+ "LINES": {
+  "n1": [
+   "एकलव्य ने अपना अंगूठा गुरु को क्यों दान कर दिया?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "एकलव्य निषाद का बेटा था, पर द्रोणाचार्य ने उसे शिष्य बनाने से मना कर दिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "drona1": [
+   "मैं केवल राजकुमारों को ही धनुर्विद्या सिखाता हूँ।",
+   "-10%",
+   "-12Hz"
+  ],
+  "n3": [
+   "निराश न होकर, एकलव्य ने मिट्टी से द्रोण की प्रतिमा बनाई और अकेले ही धनुर्विद्या सीखी।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n4": [
+   "एक दिन एक कुत्ते के भौंकने पर, उसने बाणों से उसका मुंह भर दिया, पर कोई चोट नहीं लगी।",
+   "+0%",
+   "+0Hz"
+  ],
+  "arjun1": [
+   "गुरुदेव, ऐसा अचूक संधान संसार में कोई दूसरा नहीं कर सकता!",
+   "+2%",
+   "+6Hz"
+  ],
+  "drona2": [
+   "यदि तुम मुझे गुरु मानते हो, तो गुरु-दक्षिणा में अपने दायें हाथ का अंगूठा दो।",
+   "-10%",
+   "-12Hz"
+  ],
+  "ekalavya1": [
+   "गुरुदेव, आपका आदेश मेरे लिए सर्वोपरि है।",
+   "+1%",
+   "+2Hz"
+  ],
+  "n5": [
+   "बिना एक पल सोचे, एकलव्य ने अपना अंगूठा काटकर गुरु के चरणों में अर्पित कर दिया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "सच्ची गुरुभक्ति के लिए कमेंट में लिखिए: जय गुरुदेव! और कथा चित्र को सब्सक्राइब करना न भूलें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "drona1": "drona",
+  "arjun1": "arjun",
+  "drona2": "drona",
+  "ekalavya1": "ekalavya"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "अंगूठा",
+   "दान"
+  ],
+  "n2": [
+   "द्रोणाचार्य",
+   "मना"
+  ],
+  "drona1": [
+   "राजकुमारों"
+  ],
+  "n3": [
+   "प्रतिमा",
+   "धनुर्विद्या"
+  ],
+  "n4": [
+   "बाणों",
+   "चोट"
+  ],
+  "arjun1": [
+   "अचूक संधान"
+  ],
+  "drona2": [
+   "गुरु-दक्षिणा",
+   "अंगूठा"
+  ],
+  "ekalavya1": [
+   "आदेश"
+  ],
+  "n5": [
+   "अर्पित"
+  ],
+  "n6": [
+   "जय गुरुदेव"
+  ]
+ },
+ "NEW_CHARS": {
+  "ekalavya": {
+   "name": "एकलव्य",
+   "kind": "m",
+   "skin": "#8b5a2b",
+   "hair": "#140c08",
+   "tunic": "#a0522d",
+   "sash": "#f5deb3",
+   "upper": "#a0522d",
+   "lower": "#8b4513",
+   "hem": "#d2b48c",
+   "skirt": 1.2
+  },
+  "drona": {
+   "name": "द्रोणाचार्य",
+   "kind": "m",
+   "beard": "#e0e0e0",
+   "hair": "#e0e0e0",
+   "jatabun": true,
+   "skin": "#e8b887",
+   "tunic": "#f5deb3",
+   "sash": "#d27d2d",
+   "upper": "#f6f0e2",
+   "lower": "#d27d2d",
+   "hem": "#f2c230",
+   "skirt": 1.4,
+   "tilak": true,
+   "mala": true,
+   "age": 2
+  },
+  "arjun": {
+   "name": "अर्जुन",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "skin": "#e0a878",
+   "hair": "#140c08",
+   "tunic": "#2f6b9a",
+   "sash": "#f2c230",
+   "upper": "#2f6b9a",
+   "lower": "#f2c230",
+   "hem": "#f6f0e2",
+   "skirt": 1.3
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "ghorvan",
+   "cam": "speaker",
+   "mood": "wonder",
+   "src": "महाभारत (आदि पर्व)",
+   "chip": "एकलव्य की कथा",
+   "show": "Ekalavya hath jodkar khada hai, chehre par gahan bhakti aur dridh sankalp",
+   "cast": [
+    {
+     "who": "ekalavya",
+     "x": 680,
+     "pose": "namaste",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "ashram",
+   "cam": "two",
+   "show": "Ekalavya Dronacharya se prarthana karta hai aur Drona asahmat dikhte hain",
+   "cast": [
+    {
+     "who": "ekalavya",
+     "x": 420,
+     "pose": "bow",
+     "face": "sad"
+    },
+    {
+     "who": "drona",
+     "x": 940,
+     "pose": "stand",
+     "face": "stern"
+    }
+   ]
+  },
+  {
+   "line": "drona1",
+   "bg": "ashram",
+   "cam": "speaker",
+   "show": "Dronacharya niyam batate hue shishya banane se inkaar karte hain",
+   "cast": [
+    {
+     "who": "ekalavya",
+     "x": 380,
+     "pose": "stand",
+     "face": "sad"
+    },
+    {
+     "who": "drona",
+     "x": 920,
+     "pose": "talk",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "ghorvan",
+   "cam": "wide",
+   "src": "महाभारत (आदि पर्व)",
+   "chip": "कठिन अभ्यास",
+   "show": "Ekalavya van mein akele teer chalane ka abhyas kar raha hai",
+   "cast": [
+    {
+     "who": "ekalavya",
+     "x": 680,
+     "pose": "point",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "cloudvan",
+   "cam": "two",
+   "mood": "wonder",
+   "show": "Arjun kutte ke muh mein lage baanon ka chamatkar dekhkar chakit khada hai",
+   "cast": [
+    {
+     "who": "arjun",
+     "x": 520,
+     "pose": "stand",
+     "face": "shock"
+    },
+    {
+     "who": "drona",
+     "x": 920,
+     "pose": "stand",
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "line": "arjun1",
+   "bg": "cloudvan",
+   "cam": "speaker",
+   "show": "Arjun Dronacharya se baanon ke kaushal ke baare mein bolta hai",
+   "cast": [
+    {
+     "who": "arjun",
+     "x": 460,
+     "pose": "talk",
+     "face": "shock"
+    },
+    {
+     "who": "drona",
+     "x": 920,
+     "pose": "stand",
+     "face": "stern"
+    }
+   ]
+  },
+  {
+   "line": "drona2",
+   "bg": "ghorvan",
+   "cam": "two",
+   "mood": "none",
+   "chip": "गुरु-दक्षिणा",
+   "show": "Dronacharya Ekalavya ke samne guru dakshina mein angootha mangte hain",
+   "cast": [
+    {
+     "who": "drona",
+     "x": 420,
+     "pose": "talk",
+     "face": "firm"
+    },
+    {
+     "who": "ekalavya",
+     "x": 940,
+     "pose": "stand",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "ekalavya1",
+   "bg": "ghorvan",
+   "cam": "speaker",
+   "show": "Ekalavya bina jhijhak guru ke aage haath jodkar unka aadesh sweekar karta hai",
+   "cast": [
+    {
+     "who": "drona",
+     "x": 400,
+     "pose": "stand",
+     "face": "stern"
+    },
+    {
+     "who": "ekalavya",
+     "x": 900,
+     "pose": "namaste",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "ghorvan",
+   "cam": "two",
+   "mood": "wonder",
+   "show": "Ekalavya apna angootha samarpit karta hai aur Drona aashcharyachakit hote hain",
+   "cast": [
+    {
+     "who": "drona",
+     "x": 460,
+     "pose": "bless",
+     "face": "shock"
+    },
+    {
+     "who": "ekalavya",
+     "x": 940,
+     "pose": "bow",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "परम गुरुभक्त",
+   "show": "Ekalavya divya aabha mein guru bhakti ki misaal ban kar khada hai",
+   "cast": [
+    {
+     "who": "ekalavya",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "ghorvan",
+  "tag": "एकलव्य का महात्याग!",
+  "cast": [
+   {
+    "who": "ekalavya",
+    "x": 400,
+    "pose": "namaste",
+    "face": "firm"
+   },
+   {
+    "who": "drona",
+    "x": 900,
+    "pose": "stand",
+    "face": "stern"
+   }
+  ]
+ }
+}
