@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-21
-- Chala: 4,635,337 views, 1,150 subs, score 4030.7: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ke pehle 3 second mein speaker bolta hai: "Kya 
-- Chala: 1,221,052 views, 1,350 subs, score 904.5: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "V
-- Shuruat mein seedha ek chaukane wala sawaal ya anka (jaise "Kya...") rakhein jo 5 se 10 shabdon ka ho taaki darshak turant ruk jaye.
-- Title ya pehli line mein "Ram", "Hanuman", ya "Ravan" jaise mukhya shabdon ka prayog baar-baar karein taaki vishay turant spasht ho.
-- Kisi ankahe ya kam-gyat raaz (jaise "putr", "rahasyamayi", ya "patni") ko shuruat mein hi highlight karein jisse curiosity bane.
-- Shabdaavali hamesha mool katha aur grantho (jaise Valmiki Ramayan) par adharit rakhein, bina kisi film ya kalpnik badlav ke.
-- Shuruat mein hi prashn vachak chin (?) ka upyog karke darshakon ke man mein jigyasa jagayein, jaise: "Kya Hanuman ji ka bhi ek putra tha?"
-
 ## 2026-12-22
 - Chala: 4,715,364 views, 1,160 subs, score 4065.0: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "video ke pehle 3 second mein, speaker bolta hai "kya 
 - Chala: 4,708,970 views, 2,830 subs, score 1663.9: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | desc: #bhakti #bhajan #viral #trending
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Title aur description mein "Hanuman", "Ram", "Ramayana", aur "Shorts" jaise shabdo ka baar-baar aur uchit istemaal karein taaki reach badhe.
 - Kahani ki shuruvat mein ek gupt ya kam-pata rochak tathya (raaz) samne rakhein, jaise: "Kya aap jaante hain ki Ramayan ki shuruvat ek mrityu se hui thi?"
 - Darshak ko video se jodne ke liye unke naam ke pehle akshar ya unki niji astha se judi shuruvat karein, jaise: "Hanuman ji ki kripa milne wali hai, naam ka pehla akshar dekhiye."
+
+## 2026-12-28
+- Chala: 4,804,117 views, 1,170 subs, score 4106.1: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: ""kya Sri Lanka Ravana ki Lanka nahi hai?" Yeh bolta a
+- Chala: 1,221,536 views, 1,350 subs, score 904.8: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "Y
+- Shuruat mein seedha ek chaukane wala ya anokha sawaal rakhein jisse darshak turant ruk jayein, jaise "kya Sri Lanka Ravana ki Lanka nahi hai?"
+- Title aur pehli line mein 7 se 12 shabdon ka prayog karein taaki sandesh ekdum spasht aur chhota rahe, jaise "Hanuman Ji Ka Putra Kaun Tha?".
+- Title mein 'Ravan', 'Hanuman', 'Ram', aur 'Rahasyamayi' jaise shabdon ka baar-baar upyog karein kyunki log inhe sabse zyada search karte hain, jaise "Makaradhwaj Ki Rahasyamayi Janm Katha".
+- Ghatna ya prashn ke peeche ke 'raaz' ya 'kya aap jaante hain' wali bhavna se shuru karein, jaise "kya aap jaante hain ki Hanuman ji ka ek putra bhi tha?".
+- Sawaal ya ankda (jaise 14 saal) ka istamal karein bina kisi jhoote sansani ke, jaise "Lakshman Ki Patni Urmila 14 Saal Kyon Soin?".
