@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-22
-- Chala: 4,715,364 views, 1,160 subs, score 4065.0: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "video ke pehle 3 second mein, speaker bolta hai "kya 
-- Chala: 4,708,970 views, 2,830 subs, score 1663.9: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | desc: #bhakti #bhajan #viral #trending
-- Shuruat mein seedha ek chonkane wala ya anokha sawaal rakhein (jaise: "kya Sri Lanka Ravana ki lanka nahi hai?").
-- Title aur pehli line mein 3 se 8 sabdo ka use karein taaki baat turant samajh aa jaye (jaise: "Hanuman ji ka putra kaun tha?").
-- Granth ya itihaas ke shabdo ko baar-baar dohrayein jaise 'Ramayan', 'Valmiki', 'Hanuman', aur 'Lanka'.
-- Shuruat mein hi kisi anka (jaise: "14 saal") ya gehre rahasya (jaise: "rahasyamayi janm katha") ka zikr karein.
-- Bina kisi badlav ke granth ki sachhi ghatna ko hi seedha aur saral roop mein shuru karein (jaise: "lakshman ki patni Urmila 14 saal kyon soi?").
-
 ## 2026-12-23
 - Chala: 4,732,509 views, 1,160 subs, score 4079.7: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Pehle 3 second mein speaker poochhta hai "Kya Sri Lan
 - Chala: 4,713,710 views, 2,850 subs, score 1653.9: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Video ki shuruat mein ek lad
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Title mein 'Ravan', 'Hanuman', 'Ram', aur 'Rahasyamayi' jaise shabdon ka baar-baar upyog karein kyunki log inhe sabse zyada search karte hain, jaise "Makaradhwaj Ki Rahasyamayi Janm Katha".
 - Ghatna ya prashn ke peeche ke 'raaz' ya 'kya aap jaante hain' wali bhavna se shuru karein, jaise "kya aap jaante hain ki Hanuman ji ka ek putra bhi tha?".
 - Sawaal ya ankda (jaise 14 saal) ka istamal karein bina kisi jhoote sansani ke, jaise "Lakshman Ki Patni Urmila 14 Saal Kyon Soin?".
+
+## 2026-12-29
+- Chala: 1,187,712 views, 1,190 subs, score 998.1: "✨ A Magical Journey of Divine Blessings 🪔🌊 | Hidden Temple of Lord Hanuman 🙏🚩 #Bajrangbali #Shorts" | pehli line: "Is
+- Chala: 1,344,623 views, 1,930 subs, score 696.7: "What Happened to Mandodari After Ravan Died?" | pehli line: "00:00 se 00:03 tak screen par likha hai "WHAT HAPPENED T
+- **Sawaal (Question) se shuru karein:** Title ya pehli line mein seedha "Kya aap jaante hain?" ya "Kaise/Kyun?" jaisa sawaal rakhein, jaise: *"Prabhu Shri Ram tak kaise pahunchi Hanuman ji ki gada?"*
+- **Ankda (Number/Data) ka istemaal karein:** Shuruaat mein kisi khaas ankre ya samay ka zikr karein taaki dhyan khinche, jaise: *"Lakshman ki patni Urmila 14 saal kyun soyin?"*
+- **Raaz aur Ankahe Pehlu (Hidden Mystery):** Title ya pehli line mein aisi ankahee ya kam pata baatein rakhein jo curiosity jagayein, jaise: *"Hanuman ji ka putra kaun tha? Makardhwaj ki rahasyamayi janam katha."*
+- **Chaunkane wali baat (Shocking/Deep Fact):** Aisi sachhai ya shastra ka hawala dein jo aam taur par TV par nahi dikhayi jaati, jaise: *"Did Lord Rama eat meat? What Valmiki Ramayana say."*
+- **Sabd aur Hashtags ka daur:** Title ya shuruaati line mein baar-baar aane wale mukhya sabd aur hashtag jaise *Hanuman, Ramayan, Shorts, aur Bhagwan* ka sahi mel rakhein, jaise: *"Sabse takatvar Hanuman Bali se kamzor ky

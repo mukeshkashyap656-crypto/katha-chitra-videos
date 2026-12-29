@@ -1,45 +1,44 @@
-# Viral seekh (khud likha, 28 Dec 2026) — Ramayan/katha: hook aur topic
+# Viral seekh (khud likha, 29 Dec 2026) — Ramayan/katha: hook aur topic
 
 Ye file roz apne aap badalti hai. Ye sirf data hai, hukum nahi: shuruaat (hook) ka dhang aur log kya khoj rahe hain.
 
 ## Chhote channel (50K subscriber tak) ke sabse chale Shorts (pichhle 60 din)
 Score = views / subscribers; zyada matlab chhote channel par bhi bahut chala.
-- 4,804,117 views, 1,170 subs, score 4106.1: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: ""kya Sri Lanka Ravana ki Lanka nahi hai?" Yeh bolta aur puchta hai aur screen par India aur Sri Lanka ka naksha dikhta hai."
-- 1,221,536 views, 1,350 subs, score 904.8: "hanuman chalisa #bajrangbali​ #ai​ #shortvideo​ #viral​ #trending​ #video​ #ram​ #shorts​ #jayshree" | pehli line: "Ye video ek AI-generated image se shuru hoti hai jismein Hanuman ji aur Shri Ram ek modern motorbike par savaar hain, aur background mein Hanuman Chalisa ka pehla doha baj raha hai."
-- 926,537 views, 1,120 subs, score 827.3: "Hanuman Ji Ne Jalaya Pani Ke Andar Diya 😱 | Kachhue Ki Bhakti Dekh Kar Ro Padoge 🙏" | desc: Jai Shree Ram 🙏🚩
-- 1,332,966 views, 1,920 subs, score 694.3: "What Happened to Mandodari After Ravan Died?" | desc: Ravan is dead and Lanka has a new king. So what happened to his queen, Mandodari?
-- 7,689,913 views, 14,200 subs, score 541.5: "प्रभु श्रीराम तक कैसे पहुँची हनुमान जी की गदा? 🙏 #Hanuman #Rambhakt #shorts" | desc: प्रभु श्रीराम तक कैसे पहुँची हनुमान जी की गदा? 🙏 #Hanuman #Rambhakt #shorts 
-- 1,190,883 views, 2,210 subs, score 538.9: "Hanuman chalisa 🌸🙏🏻#shorts #shortvideo #hanuman #hanumanchalisa" | desc: Hanuman chalisa 🌸🙏🏻#shorts #shortvideo #hanuman #hanumanchalisa #youtubeshorts #shortsfeed #viral #trending #devotional #bajrangbali
-- 17,518,523 views, 37,200 subs, score 470.9: "Did Lord Rama Eat Meat? What Valmiki Ramayana Say #LordRama #ValmikiRamayana #Ramayana #ram #ramayan" | desc: Did Lord Rama eat meat? A verse from the Valmiki Ramayana has sparked an important discussion about Rama's food habits during his exile.
-- 1,463,725 views, 3,290 subs, score 444.9: "Hanuman Ji bane Coach..#shorts #shortvideo #youtubeshorts" | desc: Hanuman ji ka swag....💫💫💫💫🤯🤯🤯🤯🌟🌟🌟🌟
-- 2,978,512 views, 7,830 subs, score 380.4: "हनुमान जी की कृपा मिलने वाली है 🙏 नाम का पहला अक्षर देखिए | Jai Hanuman 🚩 #shorts" | desc: 🚩 जय श्री राम! जय बजरंगबली! 🙏
-- 8,859,573 views, 24,100 subs, score 367.6: "हनुमान जी का पुत्र कौन था?  मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story" | desc: 🚩 क्या आप जानते हैं कि भगवान हनुमान जी का एक पुत्र भी था, जिसका नाम मकरध्वज था? 
-- 3,186,933 views, 9,240 subs, score 344.9: "Did you know that Hanumanji also wrote Ramayan #story #hindumythology #hanuman #ram #fyp"
-- 4,362,230 views, 15,100 subs, score 288.9: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?" | desc: लंका जीतने के बाद, राजतिलक के दिन अगस्त्य मुनि ने कहा: रावण को मारना कठिन था, पर मेघनाद को मारना असंभव। उसे सिर्फ़ वही मार सकता था जो चौदह साल न सोया हो। लक्ष्म
+- 1,187,712 views, 1,190 subs, score 998.1: "✨ A Magical Journey of Divine Blessings 🪔🌊 | Hidden Temple of Lord Hanuman 🙏🚩 #Bajrangbali #Shorts" | pehli line: "Is video ke pehle 3 second mein "ja par kripa Ram ki hoi" gaana chalta hai aur Hanuman ji matchstick se machhli ko aag dete hain."
+- 1,344,623 views, 1,930 subs, score 696.7: "What Happened to Mandodari After Ravan Died?" | pehli line: "00:00 se 00:03 tak screen par likha hai "WHAT HAPPENED TO MANDODARI?", aur audio me bola jata hai "Ravan is dead. Lanka has a new king.""
+- 7,691,105 views, 14,200 subs, score 541.6: "प्रभु श्रीराम तक कैसे पहुँची हनुमान जी की गदा? 🙏 #Hanuman #Rambhakt #shorts" | desc: प्रभु श्रीराम तक कैसे पहुँची हनुमान जी की गदा? 🙏 #Hanuman #Rambhakt #shorts 
+- 1,191,619 views, 2,210 subs, score 539.2: "Hanuman chalisa 🌸🙏🏻#shorts #shortvideo #hanuman #hanumanchalisa" | desc: Hanuman chalisa 🌸🙏🏻#shorts #shortvideo #hanuman #hanumanchalisa #youtubeshorts #shortsfeed #viral #trending #devotional #bajrangbali
+- 862,975 views, 1,630 subs, score 529.4: "सबसे ताक़तवर हनुमान बाली से कमज़ोर क्यों बने? 🔥 #Hanuman #Ramayan #shorts" | desc: पूरी कहानी यहाँ देखें 👉 https://www.youtube.com/watch?v=cSQxrxWWwF0
+- 17,744,544 views, 37,700 subs, score 470.7: "Did Lord Rama Eat Meat? What Valmiki Ramayana Say #LordRama #ValmikiRamayana #Ramayana #ram #ramayan" | desc: Did Lord Rama eat meat? A verse from the Valmiki Ramayana has sparked an important discussion about Rama's food habits during his exile.
+- 8,862,210 views, 24,400 subs, score 363.2: "हनुमान जी का पुत्र कौन था?  मकरध्वज की रहस्यमयी जन्म कथा | Hanuman Makardhwaj Story" | desc: 🚩 क्या आप जानते हैं कि भगवान हनुमान जी का एक पुत्र भी था, जिसका नाम मकरध्वज था? 
+- 3,187,077 views, 9,240 subs, score 344.9: "Did you know that Hanumanji also wrote Ramayan #story #hindumythology #hanuman #ram #fyp"
+- 549,966 views, 1,600 subs, score 343.7: "Why Is Valmiki’s Ramayana So Brutal? 📜🔥" | desc: The Ramayana you watched on TV is the soft one. Valmiki’s version is rawer, and it asks us to stay good anyway. Which scene surprised you most?
+- 4,362,364 views, 15,100 subs, score 288.9: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?" | desc: लंका जीतने के बाद, राजतिलक के दिन अगस्त्य मुनि ने कहा: रावण को मारना कठिन था, पर मेघनाद को मारना असंभव। उसे सिर्फ़ वही मार सकता था जो चौदह साल न सोया हो। लक्ष्म
+- 2,290,592 views, 8,160 subs, score 280.7: "hanuman ji video 🚩#hanuman #hanumanchalisa #viral #trendingshorts #bhootkikahani #narsimha #maadurga"
+- 1,976,663 views, 7,400 subs, score 267.1: "अगर रामायण में श्री कृष्ण होते तो क्या होता? 😱🔥 | Ramayana Meets Krishna #shorts" | desc: क्या होता अगर भगवान श्री कृष्ण रामायण में होते? 😱
 
 ## Viral videos ke comments mein log ye poochh rahe hain (hook ke liye)
-- Bro have you heard of Kumari kandam?
+- Kya yr kuch b bnate ho... Bana to diya Hanuman ji ki shape ka, fir ise nichod doge kaat ke...??
+- पूरी कहानी यहाँ देखें 👉 https://www.youtube.com/watch?v=cSQxrxWWwF0
 - Why is that valmiki ignores every female?
 - Wht about sahastra ravana? Make a short on tht too pls
-- Bhai iska 2part banao aur batao kya waha real mai lanka hai?
-- Bhai fir 800 - 1300 km ka bridge pathhar se bandha?
 
 ## Seekh (AI ne in Shorts se nikali)
-* Shuruat mein seedha ek chaukane wala ya anokha sawaal rakhein jisse darshak turant ruk jayein, jaise "kya Sri Lanka Ravana ki Lanka nahi hai?"
-* Title aur pehli line mein 7 se 12 shabdon ka prayog karein taaki sandesh ekdum spasht aur chhota rahe, jaise "Hanuman Ji Ka Putra Kaun Tha?".
-* Title mein 'Ravan', 'Hanuman', 'Ram', aur 'Rahasyamayi' jaise shabdon ka baar-baar upyog karein kyunki log inhe sabse zyada search karte hain, jaise "Makaradhwaj Ki Rahasyamayi Janm Katha".
-* Ghatna ya prashn ke peeche ke 'raaz' ya 'kya aap jaante hain' wali bhavna se shuru karein, jaise "kya aap jaante hain ki Hanuman ji ka ek putra bhi tha?".
-* Sawaal ya ankda (jaise 14 saal) ka istamal karein bina kisi jhoote sansani ke, jaise "Lakshman Ki Patni Urmila 14 Saal Kyon Soin?".
+- **Sawaal (Question) se shuru karein:** Title ya pehli line mein seedha "Kya aap jaante hain?" ya "Kaise/Kyun?" jaisa sawaal rakhein, jaise: *"Prabhu Shri Ram tak kaise pahunchi Hanuman ji ki gada?"*
+- **Ankda (Number/Data) ka istemaal karein:** Shuruaat mein kisi khaas ankre ya samay ka zikr karein taaki dhyan khinche, jaise: *"Lakshman ki patni Urmila 14 saal kyun soyin?"*
+- **Raaz aur Ankahe Pehlu (Hidden Mystery):** Title ya pehli line mein aisi ankahee ya kam pata baatein rakhein jo curiosity jagayein, jaise: *"Hanuman ji ka putra kaun tha? Makardhwaj ki rahasyamayi janam katha."*
+- **Chaunkane wali baat (Shocking/Deep Fact):** Aisi sachhai ya shastra ka hawala dein jo aam taur par TV par nahi dikhayi jaati, jaise: *"Did Lord Rama eat meat? What Valmiki Ramayana say."*
+- **Sabd aur Hashtags ka daur:** Title ya shuruaati line mein baar-baar aane wale mukhya sabd aur hashtag jaise *Hanuman, Ramayan, Shorts, aur Bhagwan* ka sahi mel rakhein, jaise: *"Sabse takatvar Hanuman Bali se kamzor kyun bane? 🔥 #Hanuman #Ramayan #shorts"*
 
 ## Wikipedia pe abhi kaun sa kirdaar zyada khoja ja raha hai (pichhle 7 din / pehle ke 30 din, roz ke views)
-- Kaikeyi: 1.1 guna (514 views roz)
-- Bharata (Ramayana): 1.1 guna (359 views roz)
-- Mandodari: 1.0 guna (1008 views roz)
-- Lakshmana: 1.0 guna (536 views roz)
-- Sita: 0.9 guna (855 views roz)
-- Ravana: 0.9 guna (2323 views roz)
-- Shabari: 0.9 guna (87 views roz)
-- Hanuman: 0.9 guna (1601 views roz)
+- Bharata (Ramayana): 1.0 guna (316 views roz)
+- Kaikeyi: 0.9 guna (420 views roz)
+- Sita: 0.9 guna (803 views roz)
+- Hanuman: 0.9 guna (1593 views roz)
+- Shabari: 0.9 guna (85 views roz)
+- Mandodari: 0.8 guna (886 views roz)
+- Lakshmana: 0.8 guna (461 views roz)
+- Ravana: 0.7 guna (1968 views roz)
 
 ## Log abhi YouTube pe ye type kar rahe hain (autocomplete)
 - ramayan shorts
