@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-24
-- Chala: 4,742,986 views, 1,170 subs, score 4053.8: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | desc: Is Sri Lanka not the real Ravan's Lanka?
-- Chala: 4,716,849 views, 3,200 subs, score 1474.0: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Is video mein Hanuman ji ki 
-- **Sawaal se shuruwat:** Pehli line mein seedha "Kya aap jaante hain" ya "Kyu/Kaise" wala prashn poochhein (Ex: "Did you know that Hanumanji also wrote Ramayan?").
-- **Ghatna ke baad ka raaz:** Kathanak ke kisi pramukh mod ke baad kya hua, us rahasya se hook banayein (Ex: "What Happened to Mandodari After Ravan Died?").
-- **Shabd sankhya ki seema:** Hook ya title ko hamesha 6 se 10 shabdon ke beech chhota aur spasht rakhein taaki 2 second mein samajh aaye (Ex: "लक्ष्मण की पत्नी उर्मिला 14 साल क्यों सोईं?").
-- **Bar-bar aane wale trigger shabd:** Title aur pehli line mein "Kyu", "Kaise", "Rahasya", "Katha" aur "Valmiki Ramayana" jaise shabdon ka istemaal karein (Ex: "हनुमान जी का पुत्र कौन था? मकरध्वज की रहस्यमयी जन्म कथा").
-- **Pramanik chaunkane wala tathya:** Shastra ke kisi satya aur an-sune prashn se darshako ko chaunkayein (Ex: "Did Lord Rama Eat Meat? What Valmiki Ramayana Say").
-
 ## 2026-12-25
 - Chala: 4,754,033 views, 1,170 subs, score 4063.3: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "video ke shuru mein speaker poochhta hai ki kya Sri L
 - Chala: 4,718,485 views, 3,260 subs, score 1447.4: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Hanumanji laddu khate hue gi
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Shuruaat mein hi anka (numbers) ya samay (jaise "Pehle 3 second", "14 saal") ka zikr karein taaki Short mein weight aur clarity aaye.
 - Title ya hook mein Ramayan, Hanuman, aur Sita jaise mukhya paatron ke naam aur 'Valmiki Ramayana' jaise pramaanik shabdon ko shamil karein.
 - Kahani ya granth ke mool roop ko kabhi na badlein, sirf shashtrasammat aur mool katha ke anka ya ankahe pehluon ko hi highlight karein.
+
+## 2026-12-31
+- Chala: 4,810,065 views, 1,170 subs, score 4111.2: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Sri Lanka Ravan ki Lanka nahi hai.
+- Chala: 2,656,098 views, 3,770 subs, score 704.5: "Bal Hanuman vs Rahu & Indra" | pehli line: "Video ke pehle 3 second mein Hanuman ji ke bachpan ki mastiyan dikhti hai
+- Shuruat seedhe ek chaukane wale ya vichitra sawaal se karein jo darshak ke purane gyan ko chunauti de, jaise: "Sri Lanka Ravan ki Lanka nahi hai."
+- Title ya pehli line mein 5 se 10 shabdon ka istemal karein taaki vishay turant aur asani se samajh aa sake, jaise: "Laxman ki patni Urmila 14 saal kyon soi?"
+- Paatron aur grantho ke naam jaise "Hanuman", "Ramayan", aur "Valmiki" jaise shabdon ko baar-baar title aur shuruat mein rakhein kyunki log inhe sabse zyada search karte hain.
+- Shuruat mein hi kisi anka, samay (jaise 14 saal), ya sthan ki visheshta ka zikr karein jo curiousity jagaye, jaise: "Hanuman ji ka putra kaun tha?"
+- Kahani ya paatron ke sath koi chhed-chhad na karte hue sirf unhi rochak aur kam-jani ghatnao ko chunen jo purano mein di gayi hain, jaise: "Maya Sita ka untell story."
