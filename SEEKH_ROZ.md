@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-25
-- Chala: 4,754,033 views, 1,170 subs, score 4063.3: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "video ke shuru mein speaker poochhta hai ki kya Sri L
-- Chala: 4,718,485 views, 3,260 subs, score 1447.4: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Hanumanji laddu khate hue gi
-- Sawaal ya raaz se shuru karein jaise "Kya aap jaante hain..." ya "Where is..." taaki pehle hi 8 se 12 shabdon mein dhyan kheench sakein.
-- Title aur pehli line mein 'Ram', 'Hanuman', aur 'Ravan jaise mukhya shabdon ka baar-baar istemaal karein taaki vishay turant samajh aaye.
-- Anmol ya kam suni gayi kathaon ka zikr karein jaise "Hanuman ji ka putra kaun tha?" taaki darshkon ki jigyasa bani rahe.
-- Seedhe aur sachhe prasang rakhein bina kisi badlav ke, jaise Valmiki Ramayan ke sandarbh ya sthaan ki satya 10 se 15 shabdon mein batana.
-- Chaukane wale ya vichar-uttejak sawaal poochein jaise "Kya Ravan ki Lanka wahi hai?" jo lagbhag 10 shabdon mein naye sanket de.
-
 ## 2026-12-26
 - Chala: 4,785,753 views, 1,170 subs, score 4090.4: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ki shuruat mein **"kya Sri Lanka Ravan ki Lanka
 - Chala: 4,719,901 views, 3,310 subs, score 1426.0: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Is video ke shuruat mein "Sa
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Paatron aur grantho ke naam jaise "Hanuman", "Ramayan", aur "Valmiki" jaise shabdon ko baar-baar title aur shuruat mein rakhein kyunki log inhe sabse zyada search karte hain.
 - Shuruat mein hi kisi anka, samay (jaise 14 saal), ya sthan ki visheshta ka zikr karein jo curiousity jagaye, jaise: "Hanuman ji ka putra kaun tha?"
 - Kahani ya paatron ke sath koi chhed-chhad na karte hue sirf unhi rochak aur kam-jani ghatnao ko chunen jo purano mein di gayi hain, jaise: "Maya Sita ka untell story."
+
+## 2027-01-01
+- Chala: 4,810,630 views, 1,170 subs, score 4111.6: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "00:00 se 00:03 tak screen par "SRI LANKA" aur "NOT RA
+- Chala: 1,365,107 views, 1,950 subs, score 700.1: "What Happened to Mandodari After Ravan Died?" | pehli line: "Pehle 3 second mein "Ravan is dead. Lanka has a new king
+- Shuruat mein seedhe ek chaukane wala ya anokha sawaal poochhein (jaise: "kya Sri Lanka Ravan ki Lanka nahi hai?").
+- Title aur pehli line mein aam aur aakarshak shabd jaise 'Ravan', 'Hanuman', 'Ramayan', aur 'Kahaani' ka baar-baar istemal karein.
+- Shuruat mein hi 10 se 20 sabdon ke andar kisi aisi ghatna ya rahasya ko samne rakhein jo aam taur par logon ko pata na ho.
+- 3 se 5 sabdon ke chhote aur seedhe titles rakhein jo darshakon ke mann mein turant jigiyaasa paida kar dein.
+- Kathayein ya tathya purey niyam aur parampara ke anusar rakhein, bina kisi badlav ya kalpanik rang ke.
