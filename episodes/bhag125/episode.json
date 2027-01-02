@@ -1,0 +1,459 @@
+{
+ "NAME": "Katha125_Raja_Shibi_ka_Tyaag",
+ "COVER_NAME": "Katha125_Cover",
+ "BHAG": 125,
+ "VERSION": 5,
+ "TAG": "महाभारत (वन पर्व)",
+ "STYLE": "full",
+ "QUESTION": "राजा ने अपना माँस क्यों दिया?",
+ "LINES": {
+  "n1": [
+   "राजा शिबि ने एक छोटे कबूतर के लिए अपना माँस क्यों काटा?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "एक दिन राजा शिबि के दरबार में एक कबूतर उड़ता हुआ शरण माँगने आया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n3": [
+   "पीछे से एक बाज आया और बोला: यह कबूतर मेरा भोजन है, इसे मुझे सौंप दो।",
+   "+0%",
+   "+0Hz"
+  ],
+  "shibi1": [
+   "शरणागत की रक्षा मेरा धर्म है। इसके बदले तुम मुझसे कोई अन्य मांस ले लो।",
+   "-8%",
+   "-10Hz"
+  ],
+  "n4": [
+   "बाज ने शर्त रखी कि कबूतर के बराबर वजन का राजा का स्वयं का मांस चाहिए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "दयालु राजा शिबि ने तुरंत तराजू मँगवाया और अपना मांस काटकर रखने लगे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "लेकिन कबूतर का पलड़ा भारी ही रहा। अंत में राजा स्वयं तराजू पर बैठ गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n7": [
+   "यह देखकर बाज और कबूतर अपने असली रूप इंद्र देव और अग्नि देव में प्रकट हो गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "indra1": [
+   "हे राजन, हम आपकी धर्मनिष्ठा की परीक्षा ले रहे थे।",
+   "-15%",
+   "-25Hz"
+  ],
+  "n8": [
+   "धर्म और दया ही मनुष्य का सच्चा गहना है। कमेंट में लिखिए! जय श्री राम। कथा चित्रा को सब्सक्राइब करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "shibi1": "raja_shibi",
+  "indra1": "indra_dev"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "राजा",
+   "माँस"
+  ],
+  "n2": [
+   "शिबि",
+   "कबूतर"
+  ],
+  "n3": [
+   "बाज",
+   "भोजन"
+  ],
+  "shibi1": [
+   "रक्षा",
+   "धर्म"
+  ],
+  "n4": [
+   "मांस",
+   "बराबर"
+  ],
+  "n5": [
+   "तराजू",
+   "काट"
+  ],
+  "n6": [
+   "राजा",
+   "बैठ"
+  ],
+  "n7": [
+   "इंद्र",
+   "अग्नि"
+  ],
+  "indra1": [
+   "परीक्षा"
+  ],
+  "n8": [
+   "जय श्री राम",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "raja_shibi": {
+   "name": "राजा शिबि",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#e0a878",
+   "hair": "#2a1a10",
+   "tunic": "#9e2a2b",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#9e2a2b",
+   "hem": "#f2c230",
+   "skirt": 1.4,
+   "age": 1
+  },
+  "indra_dev": {
+   "name": "इंद्र देव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#f4c430",
+   "hair": "#1a0f0a",
+   "tunic": "#e8f0f6",
+   "sash": "#d4af37",
+   "upper": "#e8f0f6",
+   "lower": "#e8f0f6",
+   "hem": "#d4af37",
+   "skirt": 1.5
+  },
+  "agni_dev": {
+   "name": "अग्नि देव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#e85a2a",
+   "hair": "#1a0f0a",
+   "tunic": "#ffaa44",
+   "sash": "#d9342b",
+   "upper": "#f6f0e2",
+   "lower": "#ffaa44",
+   "hem": "#d9342b",
+   "skirt": 1.5
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "wonder",
+   "chip": "त्याग की कथा",
+   "src": "महाभारत (वन पर्व)",
+   "show": "Raja Shibi standing heroically in his royal court with a resolute expression",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "none",
+   "show": "Raja Shibi looking towards court entrance as a frightened pigeon flies in seeking refuge",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "neutral"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "at_word": "शरण",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "fear",
+   "show": "Raja Shibi showing deep worry and compassion for the helpless pigeon",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "talk",
+     "face": "worry"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "fear",
+   "show": "Raja Shibi shocked as a fierce hawk swoops in demanding the pigeon as food",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "at_word": "भोजन",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "anger",
+   "show": "Raja Shibi standing defensively to protect the pigeon from the hawk",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "angry",
+     "face": "stern"
+    }
+   ]
+  },
+  {
+   "line": "shibi1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "none",
+   "show": "Raja Shibi firmly explaining his royal vow of protecting any refuge seeker",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "talk",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "anger",
+   "show": "Raja Shibi listening to the hawk's harsh condition of equal weight flesh on the weighing scale",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "stern"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "sorrow",
+   "show": "Raja Shibi ordering the weighing scale (taraaju) to be brought to the court",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "point",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "at_word": "मांस",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "sorrow",
+   "show": "Raja Shibi courageously cutting his own flesh with great pain to place on the scale pan opposite the pigeon",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "dukh",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "palace",
+   "cam": "wide",
+   "mood": "wonder",
+   "show": "Raja Shibi watching in amazement as the pigeon's scale pan stays heavier",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "at_word": "स्वयं",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "wonder",
+   "show": "Raja Shibi stepping onto the scale pan himself with complete devotion and supreme sacrifice",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "sit",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n7",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "chip": "दिव्य रूप",
+   "show": "The hawk and pigeon transforming into celestial forms of Indra dev and Agni dev in glowing light",
+   "cast": [
+    {
+     "who": "indra_dev",
+     "x": 450,
+     "pose": "stand",
+     "face": "smile"
+    },
+    {
+     "who": "agni_dev",
+     "x": 900,
+     "pose": "stand",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "n7",
+   "at_word": "प्रकट",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "wonder",
+   "show": "Indra dev and Agni dev showering divine blessings on Raja Shibi",
+   "cast": [
+    {
+     "who": "indra_dev",
+     "x": 450,
+     "pose": "bless",
+     "face": "joy"
+    },
+    {
+     "who": "agni_dev",
+     "x": 900,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "indra1",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "joy",
+   "show": "Indra dev praising King Shibi for his unmatched sacrifice and devotion to righteousness with Agni dev beside him",
+   "cast": [
+    {
+     "who": "indra_dev",
+     "x": 450,
+     "pose": "talk",
+     "face": "joy"
+    },
+    {
+     "who": "agni_dev",
+     "x": 900,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n8",
+   "bg": "divine",
+   "cam": "wide",
+   "mood": "joy",
+   "chip": "धर्म और दया",
+   "show": "Indra dev and Agni dev blessing Raja Shibi who stands with respect",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 300,
+     "pose": "namaste",
+     "face": "smile"
+    },
+    {
+     "who": "indra_dev",
+     "x": 680,
+     "pose": "bless",
+     "face": "joy"
+    },
+    {
+     "who": "agni_dev",
+     "x": 1060,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n8",
+   "at_word": "जय श्री राम",
+   "bg": "divine",
+   "cam": "two",
+   "mood": "joy",
+   "chip": "जय श्री राम",
+   "show": "Raja Shibi bowing down in deep reverence as divine blessings pour on him",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 380,
+     "pose": "bow",
+     "face": "smile"
+    },
+    {
+     "who": "indra_dev",
+     "x": 980,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "palace",
+  "tag": "राजा का महान त्याग!",
+  "cast": [
+   {
+    "who": "raja_shibi",
+    "x": 680,
+    "pose": "namaste",
+    "face": "firm"
+   }
+  ]
+ }
+}

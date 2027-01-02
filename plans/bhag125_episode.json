@@ -1,0 +1,331 @@
+{
+ "NAME": "Katha125_Raja_Shibi_ka_Tyaag",
+ "COVER_NAME": "Katha125_Cover",
+ "BHAG": 125,
+ "VERSION": 1,
+ "TAG": "महाभारत (वन पर्व)",
+ "STYLE": "full",
+ "QUESTION": "राजा ने अपना माँस क्यों दिया?",
+ "LINES": {
+  "n1": [
+   "राजा शिबि ने एक छोटे कबूतर के लिए अपना माँस क्यों काटा?",
+   "+0%",
+   "+0Hz"
+  ],
+  "n2": [
+   "एक दिन राजा शिबि के दरबार में एक कबूतर उड़ता हुआ शरण माँगने आया।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n3": [
+   "पीछे से एक बाज आया और बोला: यह कबूतर मेरा भोजन है, इसे मुझे सौंप दो।",
+   "+0%",
+   "+0Hz"
+  ],
+  "shibi1": [
+   "शरणागत की रक्षा मेरा धर्म है। इसके बदले तुम मुझसे कोई अन्य मांस ले लो।",
+   "-8%",
+   "-10Hz"
+  ],
+  "n4": [
+   "बाज ने शर्त रखी कि कबूतर के बराबर वजन का राजा का स्वयं का मांस चाहिए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n5": [
+   "दयालु राजा शिबि ने तुरंत तराजू मँगवाया और अपना मांस काटकर रखने लगे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n6": [
+   "लेकिन कबूतर का पलड़ा भारी ही रहा। अंत में राजा स्वयं तराजू पर बैठ गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n7": [
+   "यह देखकर बाज और कबूतर अपने असली रूप इंद्र देव और अग्नि देव में प्रकट हो गए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "indra1": [
+   "हे राजन, हम आपकी धर्मनिष्ठा की परीक्षा ले रहे थे। आपका यश सदैव अमर रहेगा।",
+   "-15%",
+   "-25Hz"
+  ],
+  "n8": [
+   "धर्म और दया ही मनुष्य का सच्चा गहना है। कमेंट में लिखिए: जय श्री राम। और कथा चित्रा को सब्सक्राइब करें।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "shibi1": "raja_shibi",
+  "indra1": "indra_dev"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "राजा",
+   "माँस"
+  ],
+  "n2": [
+   "शिबि",
+   "कबूतर"
+  ],
+  "n3": [
+   "बाज",
+   "भोजन"
+  ],
+  "shibi1": [
+   "रक्षा",
+   "धर्म"
+  ],
+  "n4": [
+   "मांस",
+   "बराबर"
+  ],
+  "n5": [
+   "तराजू",
+   "काट"
+  ],
+  "n6": [
+   "राजा",
+   "बैठ"
+  ],
+  "n7": [
+   "इंद्र",
+   "अग्नि"
+  ],
+  "indra1": [
+   "परीक्षा",
+   "अमर"
+  ],
+  "n8": [
+   "जय श्री राम",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "raja_shibi": {
+   "name": "राजा शिबि",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#e0a878",
+   "hair": "#2a1a10",
+   "tunic": "#9e2a2b",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#9e2a2b",
+   "hem": "#f2c230",
+   "skirt": 1.4,
+   "age": 1
+  },
+  "indra_dev": {
+   "name": "इंद्र देव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#f4c430",
+   "hair": "#1a0f0a",
+   "tunic": "#e8f0f6",
+   "sash": "#d4af37",
+   "upper": "#e8f0f6",
+   "lower": "#e8f0f6",
+   "hem": "#d4af37",
+   "skirt": 1.5
+  },
+  "agni_dev": {
+   "name": "अग्नि देव",
+   "kind": "m",
+   "big": true,
+   "glow": "gold",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#e85a2a",
+   "hair": "#1a0f0a",
+   "tunic": "#ffaa44",
+   "sash": "#d9342b",
+   "upper": "#f6f0e2",
+   "lower": "#ffaa44",
+   "hem": "#d9342b",
+   "skirt": 1.5
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "palace",
+   "mood": "wonder",
+   "chip": "त्याग की कथा",
+   "src": "महाभारत (वन पर्व)",
+   "show": "Raja Shibi standing heroically in his grand palace",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "palace",
+   "mood": "fear",
+   "show": "Raja Shibi listening attentively to the scared pigeon",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "talk",
+     "face": "worry"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "palace",
+   "mood": "none",
+   "show": "Raja Shibi shocked by the demands of the hawk",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "line": "shibi1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "none",
+   "show": "Raja Shibi firmly explaining his royal pledge of protection",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "talk",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "palace",
+   "mood": "anger",
+   "show": "Raja Shibi sternly accepting the extreme condition",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "stand",
+     "face": "stern"
+    }
+   ]
+  },
+  {
+   "line": "n5",
+   "bg": "palace",
+   "mood": "sorrow",
+   "show": "Raja Shibi offering his sacrifice with resolute heart",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "dukh",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n6",
+   "bg": "palace",
+   "mood": "wonder",
+   "show": "Raja Shibi stepping onto the scale himself with complete devotion",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 680,
+     "pose": "namaste",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "n7",
+   "bg": "divine",
+   "mood": "wonder",
+   "chip": "दिव्य रूप",
+   "show": "Indra dev and Agni dev appearing in golden celestial light",
+   "cast": [
+    {
+     "who": "indra_dev",
+     "x": 450,
+     "pose": "bless",
+     "face": "smile"
+    },
+    {
+     "who": "agni_dev",
+     "x": 900,
+     "pose": "bless",
+     "face": "smile"
+    }
+   ]
+  },
+  {
+   "line": "indra1",
+   "bg": "divine",
+   "cam": "speaker",
+   "mood": "joy",
+   "show": "Indra dev praising King Shibi for his supreme test of righteousness",
+   "cast": [
+    {
+     "who": "indra_dev",
+     "x": 680,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  },
+  {
+   "line": "n8",
+   "bg": "divine",
+   "mood": "joy",
+   "chip": "जय श्री राम",
+   "show": "Indra dev blessing while King Shibi bows in reverence",
+   "cast": [
+    {
+     "who": "raja_shibi",
+     "x": 380,
+     "pose": "namaste",
+     "face": "smile"
+    },
+    {
+     "who": "indra_dev",
+     "x": 980,
+     "pose": "bless",
+     "face": "joy"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "palace",
+  "tag": "राजा का महान त्याग!",
+  "cast": [
+   {
+    "who": "raja_shibi",
+    "x": 680,
+    "pose": "namaste",
+    "face": "firm"
+   }
+  ]
+ }
+}
