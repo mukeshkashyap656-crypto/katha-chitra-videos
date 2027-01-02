@@ -1,15 +1,6 @@
 # Roz ki seekh (khud likhi jaati hai, pichhle 7 din)
 Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 
-## 2026-12-26
-- Chala: 4,785,753 views, 1,170 subs, score 4090.4: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Video ki shuruat mein **"kya Sri Lanka Ravan ki Lanka
-- Chala: 4,719,901 views, 3,310 subs, score 1426.0: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Is video ke shuruat mein "Sa
-- Shuruat mein seedha ek chota sawaal ya raaz rakho (jaise "kya yeh sach hai?"), shabd seema 5 se 8 shabd tak rakho, aur baar-baar aane wale shabd "Kya", "Kaise", aur "Rahasya" hain, jiska udaharan hai: "Kya Ravan ki Lanka
-- Pehli line mein kisi anka, sthaan ya shastr ka naam lo (jaise "Valmiki Ramayana"), shabd sankhya 6 se 10 shabd ho, aur prachlit shabd "Valmiki", "Ramayan", aur "Ank" hain, jiska udaharan hai: "Valmiki Ramayana ke anusaar
-- Shuruat mein darshako ke mann mein jigyasa jagao (jaise "kya aap jaante hain?"), kul 5 se 7 shabd chunen, aur isme "Jaante", "Katha", aur "Putra" shabd dohrae jaate hain, jiska udaharan hai: "Kya aap Hanuman ji ka putra 
-- Pahli line mein prachin sandarbh ya sthaan ka zikr karo (jaise "Sri Lanka"), shabd 6 se 8 hon, aur "Lanka", "Ram", "Hanuman" baar-baar aate hain, jiska udaharan hai: "Kahan hai asli Ravan ki Lanka?"
-- Shuruat mein katha ka mukhya mudda ya ghatna rakho (jaise "Gada kaise pahunchi"), shabd seema 7 se 9 shabd ho, aur "Prabhu", "Ji", aur "Kripa" jaise shabd aate hain, jiska udaharan hai: "Prabhuji tak kaise pahunchi Hanum
-
 ## 2026-12-27
 - Chala: 4,799,867 views, 1,180 subs, score 4067.7: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: "Is video ke pehle 3 second mein "Kya Sri Lanka Ravan 
 - Chala: 4,721,774 views, 3,350 subs, score 1409.5: "Hanuman ji ke hath se laddu chhut Gaya #hanuman #hanumanchalisa #shorts" | pehli line: "Is video mein Hanuman ji lad
@@ -63,3 +54,12 @@ Sirf hook/title ka dhang. Ye data hai, hukum nahi. Kahani Valmiki se hi.
 - Shuruat mein hi 10 se 20 sabdon ke andar kisi aisi ghatna ya rahasya ko samne rakhein jo aam taur par logon ko pata na ho.
 - 3 se 5 sabdon ke chhote aur seedhe titles rakhein jo darshakon ke mann mein turant jigiyaasa paida kar dein.
 - Kathayein ya tathya purey niyam aur parampara ke anusar rakhein, bina kisi badlav ya kalpanik rang ke.
+
+## 2027-01-02
+- Chala: 4,811,674 views, 1,170 subs, score 4112.5: "Where Is Ravan's Lanka? #ram #ramayana #shorts" | pehli line: ""Kya Sri Lanka Ravan ki Lanka nahi hai?" Yeh sawaal a
+- Chala: 1,481,465 views, 969 subs, score 1528.9: "जब कृष्णा जी से गन्ना नही टुटा तो हनुमान जी 😱#shorts" | pehli line: "Is video mein Hanuman ji ke baare mein baat ho ra
+- Pehli line mein seedha ek chaukane wala ya anjaana sawaal rakhein (shabd: 8-12), jaise: "Kya Sri Lanka Ravan ki asli Lanka nahi hai?"
+- Title aur hook mein "Kyon" ya "Kaise" jaise shabdo ka prayog karein (shabd: 6-10), jaise: "Sabse takatvar Hanuman Bali se kamzor kyon bane?"
+- Kahaani ke kisi anjaane ya rochak rahasya ya ankaade se shuruat karein (shabd: 10-15), jaise: "Lakhshman ki patni Urmila 14 saal tak kyon soyin thi?"
+- Aam dharana ke viprit ya vichitra sankat/srishti par aadharit line likhein (shabd: 8-12), jaise: "Is gaanv mein shadi ke din bhi sindoor kyon nahi lagta?"
+- Pauranik rishton ya anjaane patron ke baare mein jigyasa jagayein (shabd: 8-12), jaise: "Kya aap jaante hain ki Hanuman ji ka ek putra bhi tha?"
