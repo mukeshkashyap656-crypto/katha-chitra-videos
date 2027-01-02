@@ -1,0 +1,320 @@
+{
+ "NAME": "Ramayan_Bhag17_Dasharatha_Dehant_aur_Bharat",
+ "COVER_NAME": "Ramayan_Bhag17_Cover",
+ "BHAG": 17,
+ "VERSION": 2,
+ "TAG": "रामायण कथा",
+ "QUESTION": "भरत ने राजसिंहासन क्यों ठुकराया?",
+ "LINES": {
+  "n1": [
+   "पुत्र वियोग में राजा दशरथ ने प्राण क्यों त्याग दिए?",
+   "+0%",
+   "+0Hz"
+  ],
+  "dash1": [
+   "हा राम! श्रवण कुमार की पुरानी कथा आज सत्य हो गई!",
+   "-8%",
+   "-10Hz"
+  ],
+  "n2": [
+   "राम के वियोग में महाराज दशरथ ने अपने प्राण त्याग दिए।",
+   "+0%",
+   "+0Hz"
+  ],
+  "n3": [
+   "समाचार पाकर भरत और शत्रुघ्न दुखी होकर अयोध्या लौटे।",
+   "+0%",
+   "+0Hz"
+  ],
+  "bharat1": [
+   "यह अयोध्या इतनी शांत क्यों है? हमारे पिता कहाँ हैं?",
+   "+0%",
+   "+2Hz"
+  ],
+  "vas1": [
+   "वत्स भरत, धीरज रखो। अब तुम्हें यह राजसिंहासन संभालना होगा।",
+   "-12%",
+   "-16Hz"
+  ],
+  "bharat2": [
+   "कदापि नहीं! इस सिंहासन पर केवल भैया राम का अधिकार है!",
+   "+0%",
+   "+4Hz"
+  ],
+  "n4": [
+   "क्या भरत श्रीराम को लौटा लाएंगे? कमेंट में लिखिए: जय श्री राम और सब्सक्राइब कीजिए।",
+   "+0%",
+   "+0Hz"
+  ]
+ },
+ "SPEAKER": {
+  "dash1": "dasharatha",
+  "bharat1": "bharat",
+  "vas1": "vasishtha",
+  "bharat2": "bharat"
+ },
+ "KEYWORDS": {
+  "n1": [
+   "दशरथ",
+   "प्राण"
+  ],
+  "dash1": [
+   "श्रवण कुमार"
+  ],
+  "n2": [
+   "वियोग"
+  ],
+  "n3": [
+   "भरत",
+   "शत्रुघ्न"
+  ],
+  "bharat1": [
+   "अयोध्या",
+   "पिता"
+  ],
+  "vas1": [
+   "राजसिंहासन"
+  ],
+  "bharat2": [
+   "सिंहासन",
+   "राम"
+  ],
+  "n4": [
+   "श्रीराम",
+   "सब्सक्राइब"
+  ]
+ },
+ "NEW_CHARS": {
+  "bharat": {
+   "name": "भरत",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#cca070",
+   "hair": "#140c08",
+   "tunic": "#c85a17",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#c85a17",
+   "hem": "#f2c230",
+   "skirt": 1.4
+  },
+  "shatrughna": {
+   "name": "शत्रुघ्न",
+   "kind": "m",
+   "crown": true,
+   "jewel": true,
+   "bare": true,
+   "skin": "#e8b887",
+   "hair": "#140c08",
+   "tunic": "#2f6b9a",
+   "sash": "#f2c230",
+   "upper": "#f6f0e2",
+   "lower": "#2f6b9a",
+   "hem": "#f2c230",
+   "skirt": 1.4
+  }
+ },
+ "SHOTS": [
+  {
+   "line": "n1",
+   "bg": "palace",
+   "mood": "sorrow",
+   "chip": "पुत्र वियोग",
+   "show": "महल में महाराज दशरथ अत्यंत व्याकुल होकर छाती पर हाथ रखे शोक में डूबे हैं।",
+   "cast": [
+    {
+     "who": "dasharatha",
+     "x": 680,
+     "pose": "dukh",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "dash1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "sorrow",
+   "show": "दशरथ श्रवण कुमार का स्मरण करते हुए पीड़ा से राम को पुकार रहे हैं, वशिष्ठ जी दुखी खड़े हैं।",
+   "cast": [
+    {
+     "who": "dasharatha",
+     "x": 500,
+     "pose": "talk",
+     "face": "sad"
+    },
+    {
+     "who": "vasishtha",
+     "x": 860,
+     "pose": "stand",
+     "face": "worry"
+    }
+   ]
+  },
+  {
+   "line": "n2",
+   "bg": "palace",
+   "mood": "sorrow",
+   "show": "वशिष्ठ जी और मंत्री महाराज दशरथ के देहांत पर अत्यंत शोक में सिर झुकाए खड़े हैं।",
+   "cast": [
+    {
+     "who": "vasishtha",
+     "x": 480,
+     "pose": "dukh",
+     "face": "sad"
+    },
+    {
+     "who": "mantri",
+     "x": 880,
+     "pose": "bow",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "n3",
+   "bg": "palace",
+   "mood": "sorrow",
+   "chip": "भरत की वापसी",
+   "show": "भरत और शत्रुघ्न ननिहाल से व्याकुल होकर अयोध्या राजमहल में प्रवेश करते हैं।",
+   "cast": [
+    {
+     "who": "bharat",
+     "x": 440,
+     "pose": "walk",
+     "to_x": 480,
+     "face": "worry"
+    },
+    {
+     "who": "shatrughna",
+     "x": 840,
+     "pose": "walk",
+     "to_x": 800,
+     "face": "worry"
+    }
+   ]
+  },
+  {
+   "line": "bharat1",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "sorrow",
+   "show": "भरत हाथ जोड़कर कांपते मन से गुरु वशिष्ठ से अयोध्या की खामोशी और पिता के बारे में पूछते हैं।",
+   "cast": [
+    {
+     "who": "bharat",
+     "x": 440,
+     "pose": "namaste",
+     "face": "worry"
+    },
+    {
+     "who": "vasishtha",
+     "x": 880,
+     "pose": "stand",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "vas1",
+   "bg": "palace",
+   "cam": "two",
+   "mood": "sorrow",
+   "show": "गुरु वशिष्ठ भारी हृदय से भरत को पिता की मृत्यु बताकर राजसिंहासन संभालने का आदेश देते हैं।",
+   "cast": [
+    {
+     "who": "vasishtha",
+     "x": 820,
+     "pose": "talk",
+     "face": "sad"
+    },
+    {
+     "who": "bharat",
+     "x": 420,
+     "pose": "stand",
+     "face": "shock"
+    }
+   ]
+  },
+  {
+   "line": "bharat2",
+   "bg": "palace",
+   "cam": "speaker",
+   "mood": "anger",
+   "show": "भरत दृढ़ता और रोष के साथ राजसिंहासन ठुकराते हुए उस पर केवल श्रीराम का अधिकार बताते हैं।",
+   "cast": [
+    {
+     "who": "bharat",
+     "x": 440,
+     "pose": "angry",
+     "face": "firm"
+    },
+    {
+     "who": "vasishtha",
+     "x": 880,
+     "pose": "stand",
+     "face": "sad"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "bg": "palace",
+   "mood": "wonder",
+   "chip": "अगला भाग",
+   "cam": "wide",
+   "show": "भरत और शत्रुघ्न संकल्प के साथ खड़े हैं और श्रीराम की वापसी का आह्वाहन करते हैं।",
+   "cast": [
+    {
+     "who": "bharat",
+     "x": 480,
+     "pose": "namaste",
+     "face": "firm"
+    },
+    {
+     "who": "shatrughna",
+     "x": 840,
+     "pose": "stand",
+     "face": "firm"
+    }
+   ]
+  },
+  {
+   "line": "n4",
+   "at_word": "जय",
+   "bg": "palace",
+   "mood": "wonder",
+   "chip": "सब्सक्राइब",
+   "cam": "speaker",
+   "show": "भरत हाथ जोड़कर जय श्रीराम और सब्सक्राइब का संदेश देते हैं।",
+   "cast": [
+    {
+     "who": "bharat",
+     "x": 680,
+     "pose": "namaste",
+     "face": "firm"
+    }
+   ]
+  }
+ ],
+ "COVER": {
+  "bg": "palace",
+  "tag": "दशरथ का देहांत!",
+  "cast": [
+   {
+    "who": "bharat",
+    "x": 420,
+    "pose": "dukh",
+    "face": "sad"
+   },
+   {
+    "who": "vasishtha",
+    "x": 860,
+    "pose": "talk",
+    "face": "sad"
+   }
+  ]
+ }
+}
